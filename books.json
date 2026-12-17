@@ -1,6 +1,422 @@
 {
-  "updated": "2026-12-17T19:47:14Z",
+  "updated": "2026-12-17T20:02:26Z",
   "shelves": [
+    {
+      "name": "Books",
+      "shelves": [
+        {
+          "name": "English",
+          "books": [
+            {
+              "title": "A Monster Calls",
+              "link": "https://drive.google.com/file/d/1q0iNfXDl1__5FVpQcHnwVjHCRDLhelGJ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "a-monster-calls-",
+              "link": "https://drive.google.com/file/d/1CsWx_D_Ws_KRp85TVtn6_Nw_H4YydOGE/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Alice in quantum land",
+              "link": "https://drive.google.com/file/d/1ndDCdjVcEZHoUDM5L_I0DypPXg-gupH3/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "APT tunes 2017",
+              "link": "https://drive.google.com/file/d/14rfKgyFmIRJtZXh6IZ5x_OHrciZq1BGI/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "APT tunes 2018",
+              "link": "https://drive.google.com/file/d/13VCmtCKMviU5Yf_JhX6Yjw-JhOMecKy0/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "born-a-crime-trevor-noah",
+              "link": "https://drive.google.com/file/d/1CqQBnV8BhtVQNnrfn5mywh4e0Y08r9Od/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Cosmos- Carl sagan",
+              "link": "https://drive.google.com/file/d/1PByw9qUUrbouQOSEjzYQitnuvYIfkHq7/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Dean Koontz - (1981) - The Eyes Of Darkness",
+              "link": "https://drive.google.com/file/d/1ZJEMkLYKoWSZFh7LrJ4tEb4o7IHwYvFh/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Dracula",
+              "link": "https://drive.google.com/file/d/1oZHPWy8iQO7Y3f87MdGYvd84etFqoHyQ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Elon Musk_ Tesla, SpaceX, and the Quest for a Fantastic Future",
+              "link": "https://drive.google.com/file/d/108ZOsPCQ8G7QefXlBnTv3kTYGa44_D9U/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "emotions-revealed-by-paul-ekman1",
+              "link": "https://drive.google.com/file/d/1RcvpaXeV4jiOGaXVejhQYfVq3jeJ4YN3/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "ETHIOPIA_THE_LIGHT_OF_THE WORLD_MESSAGE_1-3",
+              "link": "https://drive.google.com/file/d/1q7hBVWg-wv6MMPhf8Tokc1mR2Zv7iNJS/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Fahrenheit 451",
+              "link": "https://drive.google.com/file/d/188pyHOnFJEU8ykCyLo0wzqG3iyyHG-d8/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "from earth to moon- jurles verne",
+              "link": "https://drive.google.com/file/d/19CZka5cfz0nISqPPaNRAaMoRD0vvZRV4/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "hoyle-fred_the-black-cloud",
+              "link": "https://drive.google.com/file/d/1FCvdvpdtkvJU3zT14HVNzFGmvNH8ltNC/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Ignited Minds - Kalam, A.P.J. Abdul",
+              "link": "https://drive.google.com/file/d/1FtdQDHS9rNRA4fS7BOpYcJeFaDCPT9GB/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Invisible eagle",
+              "link": "https://drive.google.com/file/d/1tlhNmLMYDWCxJA40VuktQMpvL7YN5Nli/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "King-Stephen-The-Mist",
+              "link": "https://drive.google.com/file/d/1BeXcnxZOfy1azyFqNIC1InViO9PbXRvf/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Kite runner",
+              "link": "https://drive.google.com/file/d/1smLQ5XNw8PwEhXuVr3SwqorBj1pHR2zg/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NLPforBeginners",
+              "link": "https://drive.google.com/file/d/1CzwKeTPpl-CfsK2Ue7Pc2w4zmiBAtEHe/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Pale blue dot- carl sagan",
+              "link": "https://drive.google.com/file/d/1EoJYD1SGQ7rfXIDQGDXCVHfXoIbiI1g3/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Peak_ How to Master Almost Anything",
+              "link": "https://drive.google.com/file/d/1f-B9iLhBOwWmroI8mPlxB4xXQcUjb1Wp/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Physics for entertainment",
+              "link": "https://drive.google.com/file/d/1SMHlzhnTutQ-CdJQxGtyIx-cQA9cMNmg/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Re entry mission book",
+              "link": "https://drive.google.com/file/d/1KKwBFx2PBhJlYVWLIF9WpVASKWaeo4yb/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Sapiens_ A Brief History of Humankind",
+              "link": "https://drive.google.com/file/d/1CeqpEXPXu7LhH_8UN6oy7n56JKaY8cQq/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Skill_genie",
+              "link": "https://drive.google.com/file/d/1IsZ-kSGvZysCFM2haejFlhvtG_WWr9qW/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "The Curious Case of Benjamin Button and Six Other Stories",
+              "link": "https://drive.google.com/file/d/1SwUmw1VHVJuGwSqvDbeWkth7ugm-gWRc/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "The Hidden Staircase",
+              "link": "https://drive.google.com/file/d/1Nhu6jHOmP_PjX0H_lUbckkv89V3Laq3D/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "The New World of Mr Tompkins_ George Gamow's Classic Mr Tompkins",
+              "link": "https://drive.google.com/file/d/1PEuu8t0RmghCcxpBKWKp0xoOlJZ-msev/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "the-time-machine",
+              "link": "https://drive.google.com/file/d/1wwxFC6rsW2mA74ZoZqpBRqNuy5tjJPk6/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "The_Lost_World_- arthur conan doyle",
+              "link": "https://drive.google.com/file/d/17Sx_TGgFBhDmeySgXJXucav8klSjgEFe/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "the_secret_of_the_old_mill",
+              "link": "https://drive.google.com/file/d/1qSWaUNSqFQqtADNPEUR4cf4arkzwyy1V/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Tompkins in Wonderland - George Gamow",
+              "link": "https://drive.google.com/file/d/1oTZgHJl7v0BKh2K3o4qwS832xxh_2rqf/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "Harry Potter",
+          "books": [
+            {
+              "title": "Harry Potter and the Chamber of Secrets ",
+              "link": "https://drive.google.com/file/d/1Am5qwAJpOgc6Yhtb8lPsuOzjtEEQqy0B/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Harry Potter and the Deathly Hallows (Harry Potter ",
+              "link": "https://drive.google.com/file/d/1MsBRllu-oxfYecuWWCEIndN9b7Wkifvg/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Harry Potter and the Goblet of Fire (UK)",
+              "link": "https://drive.google.com/file/d/1mPkpp7qKyxMpbIuo_yNfZjncnrYjJdVq/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Harry Potter and the Half-Blood Prince ",
+              "link": "https://drive.google.com/file/d/1YYN2e_QELBNtxZRuPplbLfqjyjp3_UJS/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Harry Potter and the Prisoner of Azkaban",
+              "link": "https://drive.google.com/file/d/1Ut9KhdJEAyOeqaNUQWpopmN8huHoo1bz/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Harry Potter and the Sorcerers Stone ",
+              "link": "https://drive.google.com/file/d/1oyE5y5aUy09HMzYgcT_jguVQpjNNJA_g/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "harry_potter_and_the_order_of_the_phoenix",
+              "link": "https://drive.google.com/file/d/1gQtmU0ZgBC3admEGkv0zEZsT_WQnqP9o/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "Malayalam",
+          "books": [
+            {
+              "title": "Aadu jeevitham",
+              "link": "https://drive.google.com/file/d/1D4uLEE6RcrmMCfv2m-sdtXXgvOHx-DVb/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Aarachaar_MALAYALAM_by_K_R_Meera",
+              "link": "https://drive.google.com/file/d/1JogrvShQlbfcNNvN3ZenwpXhbrnfMwYR/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Alchemist",
+              "link": "https://drive.google.com/file/d/1nCSL6ioTaw0eMoy57WAGE8oH7cnaOx1M/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Alibaba 41 thief",
+              "link": "https://drive.google.com/file/d/1-fKar2dKZQxiAmNRFmEM0b65qh6JiYJU/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Balarama_Magazine [29 February 2020]",
+              "link": "https://drive.google.com/file/d/16XwOfxdZYPemW551qGKgydZDvGpgR6ZC/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "balarama_magazine[sept 21]",
+              "link": "https://drive.google.com/file/d/1hOVec8nTv720KxYjtj3CIVUGM0INHJQF/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Communist manifesto",
+              "link": "https://drive.google.com/file/d/1nwZ4xH4P2-bP_KgwO6OPQo907XnhSIJ7/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Kappirikalide nattil- S K pottakkad",
+              "link": "https://drive.google.com/file/d/1Y2SfKtAzNFvFBcMpoVYOUzI6XXb_4vi3/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Katha parayum nakshathrangal",
+              "link": "https://drive.google.com/file/d/1e1gIbQhaACqxF4-tQQddX1Z1yjdM7LeF/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Khasakkinte ithihasam",
+              "link": "https://drive.google.com/file/d/1Ml6MDRuYGn805T4QxMnWZ9eD32X5mX5Y/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Mamaukkoya",
+              "link": "https://drive.google.com/file/d/1Q2p9BuxSlqgTlpcJFyBLVXux_EXvBR1y/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Manthrika poocha -basheer",
+              "link": "https://drive.google.com/file/d/120LllCCOzs3wqGJM2kmLRgnCwNOl57yM/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Meloohayile chiranjeevikal -ameesh",
+              "link": "https://drive.google.com/file/d/1a6MjlERZTZXKk9C-BG9pzMTfLXHS_G2Z/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Naganmarude rahasyam -ameesh",
+              "link": "https://drive.google.com/file/d/1-KjYDWrA7HYMQeRilgVmdUdVzQJ8jFX5/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "prema lekhanam",
+              "link": "https://drive.google.com/file/d/19zf0nWTh6usppIMMnkxugWQM2-w3ILcJ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Sherlock holmes malayalam 1",
+              "link": "https://drive.google.com/file/d/1t0V_09LPfOwgfMp0Zx7N877lwpF6pWHe/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Sherlock holmes malayalam 2",
+              "link": "https://drive.google.com/file/d/1JR6zSiIlIbcJOYWG3EzM53r3L9qNlw9G/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Soothran and Sheru 2",
+              "link": "https://drive.google.com/file/d/1svoO2yX0p-_8ihO9B11zK8Wujng6lmcD/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Soothranum-Sheruvum",
+              "link": "https://drive.google.com/file/d/1O8Kw0X0fEyiNUQVOzkOUsMgG3V6VRsZn/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Surgeon diary",
+              "link": "https://drive.google.com/file/d/1U9qCqxs2U0NiMKzB9JUX5nzLcc_ApUgH/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Vayu puthranmarude shapadham- ameesh",
+              "link": "https://drive.google.com/file/d/1LKuERixUI9tfQSGYSBbZpmnbGnsL34EH/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Vellapokkathil -thakazhi",
+              "link": "https://drive.google.com/file/d/1OHFytJntlbgz61ZZBCh-iroeWuLhkwAW/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Yakshi",
+              "link": "https://drive.google.com/file/d/1kq108_aHJk64ncFh-nelSoAwdjSnaOsg/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "ബാലരമ Mar 7 2020 For Group Contact us +91 9746065242 .pdf",
+              "link": "https://drive.google.com/file/d/1qVGwh9nl325WDt6SWLMTfBDV-PQB9J94/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "മായാവി ....",
+              "link": "https://drive.google.com/file/d/1m67cJY0xQ2o1CTpka04ta0--kqyWigB4/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "സൂത്രന്‍ സൂത്രന്‍ - Soothran - 2",
+              "link": "https://drive.google.com/file/d/1kmofI_krY2EjfiouHMJh9hoa_PTyOUKX/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Miscellaneous",
       "books": [
