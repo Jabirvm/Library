@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:27:07Z",
+  "updated": "2026-12-17T21:08:11Z",
   "shelves": [
     {
       "name": "Books",
@@ -2319,6 +2319,120 @@
       ]
     },
     {
+      "name": "Latex",
+      "books": [
+        {
+          "title": "Book_LaTeXIn24Hours",
+          "link": "https://drive.google.com/file/d/183NPqE70p-vEmk_nzkFERd7EEyZfsK-N/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Color_Codes_1",
+          "link": "https://drive.google.com/file/d/18PYjtMNfumHhQcuuAFqPfobCO2loK0SD/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "fontawesome",
+          "link": "https://drive.google.com/file/d/1whuuZR4Dw1O_84rQ_7-JrLJKoVW5lb6L/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "fontawesome5",
+          "link": "https://drive.google.com/file/d/1TMLj7DZEUH2hHwgUfPq9t5UbUjrsD3pj/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "intro_latex",
+          "link": "https://drive.google.com/file/d/1YIU2MFfT5xLlSoiNZyyvcObuiTlQt0Mi/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "latex",
+          "link": "https://drive.google.com/file/d/1O2nVD7WAfd1sGB99YEob0rrk4ULDKSmy/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "LaTeX - User's Guide and Reference Manual-lamport94",
+          "link": "https://drive.google.com/file/d/11hSCa8elZhVagmpZPoVzJ23CG79tXfhA/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "latex2e",
+          "link": "https://drive.google.com/file/d/1y_Iqt2gm6ehV9SE8km6bAwPbv0esjQU9/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "LaTeX_ Beginner's Guide_ Create high-quality and professional-looking texts, articles, and books for business and science using LaTeX ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1aAcfTCUOtHv04M4L584nCMZs4oFr0_iR/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "latex_tutorila_jeff_clark",
+          "link": "https://drive.google.com/file/d/1kGZNbt7rSkWAzn9FOEHT4XvoeRkDLvsy/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "ltxprimer-1.0",
+          "link": "https://drive.google.com/file/d/1UJpBmRGq4h5ZnMKtq2jaQnaABSBue2t6/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "moderncv_userguide",
+          "link": "https://drive.google.com/file/d/1TqVUj8gAWcbtoJ2x1onIUfLZm5rCxMw3/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "new-latex",
+          "link": "https://drive.google.com/file/d/1-AKfzC4lPb3xcnBk74xpkPbkrydrtVRU/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "rgb",
+          "link": "https://drive.google.com/file/d/1nw-5HvwD3Yw_77njKh8b91tPE8UQcTS6/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "RGB-ColourNamesHex",
+          "link": "https://drive.google.com/file/d/1wlSxF8RxEzyTQkTenpToSnD4g8TswBOL/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "RGBHTMLColorCodes",
+          "link": "https://drive.google.com/file/d/15CBRDxJeDnFwfNieDC9FpXW2K5U6P-Tt/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        }
+      ],
+      "shelves": [
+        {
+          "name": "General Relativity",
+          "books": [
+            {
+              "title": "main",
+              "link": "https://drive.google.com/file/d/1-Pw5ccNIwv7_bwMkZj_QH5Ybi4483qfI/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Miscellaneous",
       "books": [
         {
@@ -2626,6 +2740,601 @@
           "link": "https://drive.google.com/file/d/1_ladNtL0e907cf6aCsYJ-rYq7p6_uotx/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Python",
+      "books": [
+        {
+          "title": "Beginning Programming with Python for Dummies ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1XY8soh95VqJNl4lDsN0CGEYeSV-H2r7m/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Book_ThePythonWorkbook",
+          "link": "https://drive.google.com/file/d/16_Hg0Fgoyy5EL_2YagQGCwHVYwAeggSe/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Head First Python  A Brain-Friendly Guide ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1gYQ-LklWedwZ8qfYow9Llp9R2mKbK632/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "python 50 examples",
+          "link": "https://drive.google.com/file/d/1mCed2rPwwi_UV7NyUeJMT6jadHujginB/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Python Crash Course.pdf ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1rjMAljiHNfVw6ibHJujTWi0JIez1EOGx/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Python for Data Science For Dummies ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1mZdxf3n53edmEao3W8b1i0NsJO0k7ALR/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "python-practice-book",
+          "link": "https://drive.google.com/file/d/1ndf9O99AC1dut-DlG01rrYSBPakzstjO/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Python_for_Dummies_(2006)",
+          "link": "https://drive.google.com/file/d/17P018ho6XfpMnxEFhpIQ-VY9dfoeXUn_/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "PythonProgrammingFundamentals",
+          "link": "https://drive.google.com/file/d/1ehQMyfH8WE3kvJfJBfYpFkdT9ZzjP3q5/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Subject References",
+      "books": [
+        {
+          "title": "refernce",
+          "link": "https://docs.google.com/document/d/1uZI6P2eEG_ZTuyqauEj4gMNZeH0ON2j9/edit?usp=drivesdk&ouid=114106659366489921147&rtpof=true&sd=true",
+          "type": "doc",
+          "added": "2026-12-17"
+        }
+      ],
+      "shelves": [
+        {
+          "name": "atomic&molecular",
+          "books": [
+            {
+              "title": "Fundamental of Molecular spectroscopy",
+              "link": "https://drive.google.com/file/d/1TIMrrgudTF5Tijtb8429GsTVjisJWiLX/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Introduction to Atomic Spectra by white",
+              "link": "https://drive.google.com/file/d/1adyEqVZ5TM02Izc5NLV-0Qb6Q4wmBDzQ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Physics of atoms and molecules -",
+              "link": "https://drive.google.com/file/d/1M5fijvaG4hYMbz16HvkvFhLP70TvY8Cc/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "raj-kumar-atomic-molecular-spectra_-laser-ilovepdf-compressed",
+              "link": "https://drive.google.com/file/d/1PFDbaUMEpYeuNg-NUxDjxjcoSdpmvVot/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "codensed matter physics",
+          "books": [
+            {
+              "title": "Introduction to Solid State Physics kittel",
+              "link": "https://drive.google.com/file/d/1F4sBq9xeZhYjxKv2qc8M2rTe0tkpLEqV/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "electricity&magnetism",
+          "books": [
+            {
+              "title": "ED solution manual",
+              "link": "https://drive.google.com/file/d/1cw2A5PTrslNN2h9mOtGeG1rsR0DIyfSE/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GREINER - Classical electrodynamics",
+              "link": "https://drive.google.com/file/d/1zo2ATehsKXNZFNmOQdq7J0LU4MGzZG_7/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Griffiths-Electrodynamics-4ed",
+              "link": "https://drive.google.com/file/d/1_RKtfL2JBF0q2MZsDXZTTyZnpIW6hVg7/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Introduction-to-electrodynamics-solution-manual",
+              "link": "https://drive.google.com/file/d/1-ddSllxTlKUnDtOHYoJyxv2EIIUG7nHA/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "electronics",
+          "books": [
+            {
+              "title": "Digital Principles And Application By Malvino And Leach",
+              "link": "https://drive.google.com/file/d/1fdRamwabBiSYlojMi8LpgYM-TQ4sRJdL/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Electronic Devices and Circuit Theory - Boylestad and Nashelsky (1)",
+              "link": "https://drive.google.com/file/d/1nWOJ_C5xhfxmaj_S1Z_y-AlLG6jXvF-w/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Emailing millman-halkias-integrated-electronics",
+              "link": "https://drive.google.com/file/d/1nLXjWuiqY0yk-WRfNc4nwCTwZwCeZBRy/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Principles of electronics",
+              "link": "https://drive.google.com/file/d/1la9hLVkGrmgdjdFGL-2TqNhko1m_D4Sq/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "mathematical physics",
+          "books": [
+            {
+              "title": "[Charlie_Harper]_Introduction_to_mathematical",
+              "link": "https://drive.google.com/file/d/1Oq7f5XiErY6FcxOI_hAnfVz6MBOMlMtf/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Advanced Engineering Mathematics 10th Edition",
+              "link": "https://drive.google.com/file/d/1uurnRNMukDoWx-Gsnhy-SOKxQM1aXfzY/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Mathematical Methods by Paul Goldbarts",
+              "link": "https://drive.google.com/file/d/1H2mt-3BizIgm8G4owA_isRfZeIJJCIgi/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Mathematical Methods for Physicists (7th Ed)(gnv64) ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1y-ZCd0n1Tg97TooAFx0l3tfGjajgu-9X/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Mathematical Methods In The PhysicS",
+              "link": "https://drive.google.com/file/d/1WqEYzes3-dx72cTgNLzf2bKSSDPUARFD/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Mathematical-Physics by  BD Guptha",
+              "link": "https://drive.google.com/file/d/1E3aNcLNLHxAlvSAoyusPnapDSBXuQiZ4/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "mathematical-physics H K DAS",
+              "link": "https://drive.google.com/file/d/1-pHKszhlNgHnNhvhFEvM8AD00kzp664x/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Mathematical_Methods_for_Physics_and_Engineers_riley_hobson_",
+              "link": "https://drive.google.com/file/d/1W0nbalGKYgFtVl-HJrtpN1K1wMYCamtQ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "mathematicl methos of_physicist T.L. CHOW",
+              "link": "https://drive.google.com/file/d/10IytF6xX2RNEQzSU43bOtb1znP450ESZ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Methods in Mathematical Physics- By Jeffrey Herold 031187mbp",
+              "link": "https://drive.google.com/file/d/1hq2DdkftXDTkUiIX-aGKf5Nmrsxsi2ny/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "solution Arfken 7th",
+              "link": "https://drive.google.com/file/d/1xxDty0KvwXIh3PhMf9z96U1r_B6Jk08n/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "mechanics",
+          "books": [
+            {
+              "title": "1_Mechanics_Kittel_BPC",
+              "link": "https://drive.google.com/file/d/1Nejub2pKq53QrVo-UKoGbc1FyNS2t7vt/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Classical Mechanics",
+              "link": "https://drive.google.com/file/d/1BNj7Zh9MvG5Agb4Ukixxv3q8okpuntAa/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Classical Mechanics By Shapiro",
+              "link": "https://drive.google.com/file/d/11yffBpcg5cHMNF3XJeKIRwvGWFAXLDvp/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Classical_Mechanics_Goldstein_3ed",
+              "link": "https://drive.google.com/file/d/15a6Ws216k8AjoUQc7zImV_uPvVG7CJ3A/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Concepts of Physics HC Verma Volume1",
+              "link": "https://drive.google.com/file/d/11dt65O9YnkOprQdyucqZy4djE5O0SfAr/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Kleppner-2ed",
+              "link": "https://drive.google.com/file/d/1eik8WDO2klcwRm2uoXwEplToVFGLjuwe/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "SOLUTION HC VERMA(2)",
+              "link": "https://drive.google.com/file/d/1HGocVEO9rGxXNqGvAaPN-38GlC-ZLh70/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Solutions To H C Verma's Concepts Of Physics 2",
+              "link": "https://drive.google.com/file/d/1MG8lD_CQ5AyXgt3kgbnZ3GZX1RZXMN--/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "VOLUME 2 - CONCEPTS OF PHYSICS BY HC VERMA",
+              "link": "https://drive.google.com/file/d/1yMAlycXd8BFrCuOfFCLbsbCuh23oQ47A/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "nuclear physics",
+          "books": [
+            {
+              "title": "Emailing krane-introductory-nuclear-physics",
+              "link": "https://drive.google.com/file/d/1dEAQf3XxMh6TjhHZTIQldNO6-2HqoOiB/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Griffith Nuclear  physics",
+              "link": "https://drive.google.com/file/d/18cvALDgZXrOs90Beylls-Ae2jGgio_Zr/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "griffiths Nuclear phy solution",
+              "link": "https://drive.google.com/file/d/1FnxyVFCN-LspTH2rCyyO7C_n0MiYXo0a/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "optics waves and oscillations",
+          "books": [
+            {
+              "title": "ajoy ghatak optics.pdf ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1zmS0Lgpq65l3SASvw0GEfvx_2HnVYmA-/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Vibrations and Waves (The M.I.T. Introductory Physics Series)   ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/11hNNfOBjLOxhWFYl7ttT2tKOtOEjzjXI/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "quantum mechanics",
+          "books": [
+            {
+              "title": "Emailing quantum mechanics",
+              "link": "https://drive.google.com/file/d/1CZzeloaoa6z12KW8IR1CWYqnYXDk--jm/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "G. Aruldhas - Quantum Mechanics-PHI",
+              "link": "https://drive.google.com/file/d/1jN-iW4-roUGu4T6Yblo7sFNOhtclNaeM/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Griffiths  quantum mechanics_2",
+              "link": "https://drive.google.com/file/d/10euT2GVzvjqs5WMWQpXjcg519UGlzr93/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Griffiths  Quantum Solutions",
+              "link": "https://drive.google.com/file/d/1o4YjaxDpjmoMzM6YT1FRQRR7Sr2OvBU2/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Qantum Mechanics By Merzbacher",
+              "link": "https://drive.google.com/file/d/1lePvahbkwZUsYCNoSAR1zwkvdjAGYa6o/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Quantum Mechanics By Dirac",
+              "link": "https://drive.google.com/file/d/1np9wNtdfimf9o8I55YcXvZcTOkvfBJHG/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Quantum Mechanics Demystifield (A Self-Teaching Guide) - David McMahon",
+              "link": "https://drive.google.com/file/d/1B97EthdD4GFrAqqxOmZRYA0bXQOfHyNU/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "quantum-physics-by-hc-verma-cmpress",
+              "link": "https://drive.google.com/file/d/1vhz4VoTdMP0iYM0oGHqFrtc7oAxpyyr_/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Quntum zettili",
+              "link": "https://drive.google.com/file/d/19IAqYZeWbEaGSlGCxhXq6lgprWVaH8Qn/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Schiff's Book on Quantum Mechanics",
+              "link": "https://drive.google.com/file/d/16nBBIw5giuv6TIu-z3GAZyTkYQCfTxUE/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "The Picture Book of Quantum Mechanics",
+              "link": "https://drive.google.com/file/d/1yYeBbylLYj9OSAMbp22qDRn7igmM-Y9Y/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "solved pblms",
+          "books": [
+            {
+              "title": "1000-Solved-Problems-in-Classical-Physics-An-Exercise-Book",
+              "link": "https://drive.google.com/file/d/1HnXOtkdNt1MoQYQGhxG_8IiR2SjX-iem/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "1000-solved-problems-in-modern-physics",
+              "link": "https://drive.google.com/file/d/1Cerf8IQSMzX513Yl-06ncrHmotx_BLZ8/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "12 problems in phys",
+              "link": "https://drive.google.com/file/d/18xH0yaS1ZCBXP5UheIfoyn_CVPw8FWdW/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "3000 Solved Problems in Calculus ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1Svuw-TsMWpVYUMDMfpVR0Jd342mN8Z3S/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "7 PoS_2014",
+              "link": "https://drive.google.com/file/d/1ecF9rs5I88ExJr3L6dRO8cYfuYcaxB9a/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "A Guide to Physics Problems, Part 1_ Mechanics, Relativity, and Electrodynamics  (The Language of Science) (Pt. 1) ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1-d9w2lbAJgF4kwDoLeBNcdUD91ZtTpSi/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Classical Mechanics with Problems and Solutions-Solutions Manual david morin",
+              "link": "https://drive.google.com/file/d/1MzK1A7UoY4Iamp3yJ2Aw0CAroC-853cH/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Feynman's Tips on Physics_ Reflections, Advise, Insights, Practice, A Problem-Solving Supplement to the Feynman Lectures on Physics ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1ve5xOc-D550xBpa-mwUoXqxweLD5OWvF/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Introduction to Classical Mechanics with Problems and Solutions ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1lcqYlllS2i5nQ5s_wGF2TKvUQXz5Z2HQ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "irodov-problems_in_general_physics",
+              "link": "https://drive.google.com/file/d/143ZktROwMhfMHPN7O67hrZIhzSbciUYR/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Physics Olympiad - Basic To Advanced Exercises ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1ed0-NORLgCzaN7JPa-cDdr_I_jFyFAdG/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "problems and solutions on  atomic and nuclear physics and particle physics.pdf",
+              "link": "https://drive.google.com/file/d/1rsFnJawkCJ0Yash6j2Q57jMIW3CvZNV1/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Problems and solutions on electromagnetism_ major American University Ph.D. qualifying questions and solutions ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/156CgOeUcx1-T0mAXCikI3HV_JwNc9xcG/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Problems and Solutions on MECHANICS_ Major American Universities Ph. D. Qualifying Questions and Solutions ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1aywb-xDnuS0L4iqGeVdEDUvjSLwhhtKA/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Problems and Solutions on Optics_ Major American Universities Ph. D. Qualifying Questions and Solutions ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1NL4IM8FuKRY6rDApo1UZPh__7_3SFroZ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Problems and Solutions on Quantum Mechanics  ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1Dpzdpa2BGDgqXe6C6_lPnl7TOQI6Q3LI/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Problems and Solutions on Solid State Physics, Relativity and Miscellaneous Topics.(WS, 2003)(358s)",
+              "link": "https://drive.google.com/file/d/1yAW7ffHrZDYxMyRO4ip-5FaA-EKJf8bR/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Problems and Solutions onTHERMAL AND STATI_ Major American Universities Ph. D. Qualifying Questions and Solutions ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1FUotZ6D3yndzSx1uCCvKXnCo7AAtv9_W/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Problems on stat phys",
+              "link": "https://drive.google.com/file/d/1ZixTZIIoMHHRMD7wA-Ug8zU9_n86-fzr/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Schaum's 3,000 Solved Problems in Physics ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1FstpRDTovMxxsgi3UpzHjVndULj0WeIh/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Solutions to I.E. Irodov's problems in general physics. Volume 1 ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1Jkf60UbE2_X7IG6klkZeCs2UxP27H3uc/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Solutions to I.E. Irodov's problems in general physics. Volume 2, Waves, optics, modern physics ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1j8-pnt2ylHAQ9Ii0t0cOSd5J_8uGuiBY/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "statistical_physics__of_particles_Solution_manual",
+              "link": "https://drive.google.com/file/d/1OYu2S9TbeLlYztPacyFtGdAEsQLb6_qZ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Vector Analysis By Murray R. Spiegel-Schaum-s-Outline",
+              "link": "https://drive.google.com/file/d/13_y06agPz1A2fQr6WcoKned8bxlAUj2O/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "thermo&statistical mechanics",
+          "books": [
+            {
+              "title": "6 CONCEPTS IN THERMAL PHYSICS",
+              "link": "https://drive.google.com/file/d/1TaDZndsbZFWkeTLVveAq7ulxJjiIaq_p/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Fundamentals of statistical and thermal physics ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1IbIc3sJOcuiR4BZa_Dwkt9FTc6DS5Zti/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "garg bansal ghosh",
+              "link": "https://drive.google.com/file/d/1JhoqROnkIZCeGv6WKflEFMEdADlI5v4F/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Heat and themodynamics By Mark Waldo Zemansky,Richard Dittman ( PDFDrive.com )",
+              "link": "https://drive.google.com/file/d/1s1xcDcPvcMJoW6dWcdkIWZDZbtv-3-_Z/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "statistical mechanics pathria",
+              "link": "https://drive.google.com/file/d/15pdfALeNStanMmm-K0OXNKT-XVAEr5L2/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
         }
       ]
     }
