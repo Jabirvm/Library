@@ -22,15 +22,30 @@ ROOT_ID = re.split(r"[?/#&\s]", ROOT_ID)[0]
 CREDS = json.loads(os.environ["GOOGLE_SERVICE_ACCOUNT_JSON"])
 
 FOLDER = "application/vnd.google-apps.folder"
-TYPE_OF = {
-    "application/pdf": "pdf",
-    "application/vnd.openxmlformats-officedocument.presentationml.presentation": "slides",
-    "application/vnd.ms-powerpoint": "slides",
-    "application/vnd.google-apps.presentation": "slides",
-    "application/vnd.openxmlformats-officedocument.wordprocessingml.document": "doc",
-    "application/vnd.google-apps.document": "doc",
-    "application/epub+zip": "epub",
+EXT_TYPE = {
+    "pdf": "pdf",
+    "pptx": "slides", "ppt": "slides",
+    "docx": "doc", "doc": "doc",
+    "xlsx": "sheet", "xls": "sheet", "xlsm": "sheet",
+    "epub": "epub",
+    "zip": "zip",
+    "djvu": "djvu", "djv": "djvu",
 }
+MIME_TYPE = {  # fallback for Google-native files (no extension) and common mime types
+    "application/pdf": "pdf",
+    "application/zip": "zip",
+    "application/x-zip-compressed": "zip",
+    "application/epub+zip": "epub",
+    "application/vnd.google-apps.presentation": "slides",
+    "application/vnd.google-apps.document": "doc",
+    "application/vnd.google-apps.spreadsheet": "sheet",
+}
+
+
+def kind_of(f):
+    name = f["name"]
+    ext = name.rsplit(".", 1)[-1].lower() if "." in name else ""
+    return EXT_TYPE.get(ext) or MIME_TYPE.get(f["mimeType"])
 
 creds = service_account.Credentials.from_service_account_info(
     CREDS, scopes=["https://www.googleapis.com/auth/drive.readonly"]
@@ -38,12 +53,12 @@ creds = service_account.Credentials.from_service_account_info(
 drive = build("drive", "v3", credentials=creds, cache_discovery=False)
 
 
-def make_book(f):
-    title = re.sub(r"\.(pdf|pptx?|docx|epub)$", "", f["name"], flags=re.I)
+def make_book(f, kind):
+    title = re.sub(r"\.(pdf|pptx?|docx?|xlsx?|xlsm|epub|zip|djvu?)$", "", f["name"], flags=re.I)
     return {
         "title": title,
         "link": f["webViewLink"],
-        "type": TYPE_OF[f["mimeType"]],
+        "type": kind,
         "added": f["createdTime"][:10],
     }
 
@@ -73,8 +88,10 @@ def scan(folder_id):
             sub = scan(f["id"])
             if sub:
                 shelves.append({"name": f["name"], **sub})
-        elif f["mimeType"] in TYPE_OF:
-            books.append(make_book(f))
+        else:
+            kind = kind_of(f)
+            if kind:
+                books.append(make_book(f, kind))
     books.sort(key=lambda b: b["title"].lower())
     shelves.sort(key=lambda s: s["name"].lower())
     out = {}
