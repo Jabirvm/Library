@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:22:51Z",
+  "updated": "2026-12-17T21:49:08Z",
   "shelves": [
     {
       "name": "Cartoon guide",
@@ -1592,6 +1592,12 @@
           "name": "GATE",
           "books": [
             {
+              "title": "GATE-20",
+              "link": "https://drive.google.com/file/d/1DJAw2TS0oYdUsD91sHzjjzyW0kp92YU5/view?usp=drivesdk",
+              "type": "zip",
+              "added": "2026-12-17"
+            },
+            {
               "title": "GATE-2008",
               "link": "https://drive.google.com/file/d/1wnmkAh4ETzgeVlYJdeYHsCSCARWVlmRk/view?usp=drivesdk",
               "type": "pdf",
@@ -2260,6 +2266,12 @@
           "name": "NET",
           "books": [
             {
+              "title": "NET_",
+              "link": "https://drive.google.com/file/d/1HFLPCTKaAHPNZTxc7a_n3jdmJXb3Wpqg/view?usp=drivesdk",
+              "type": "zip",
+              "added": "2026-12-17"
+            },
+            {
               "title": "NET_DEC-2012",
               "link": "https://drive.google.com/file/d/1N2ozjEENojhocW9DzvDoHbYeitpeGjd6/view?usp=drivesdk",
               "type": "pdf",
@@ -2399,6 +2411,12 @@
           "added": "2026-12-17"
         },
         {
+          "title": "General Relativity",
+          "link": "https://drive.google.com/file/d/1SNdi3HsIkFz0ng-VKANBBBmHSbof37Zw/view?usp=drivesdk",
+          "type": "zip",
+          "added": "2026-12-17"
+        },
+        {
           "title": "intro_latex",
           "link": "https://drive.google.com/file/d/1YIU2MFfT5xLlSoiNZyyvcObuiTlQt0Mi/view?usp=drivesdk",
           "type": "pdf",
@@ -2469,19 +2487,6 @@
           "link": "https://drive.google.com/file/d/15CBRDxJeDnFwfNieDC9FpXW2K5U6P-Tt/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
-        }
-      ],
-      "shelves": [
-        {
-          "name": "General Relativity",
-          "books": [
-            {
-              "title": "main",
-              "link": "https://drive.google.com/file/d/1-Pw5ccNIwv7_bwMkZj_QH5Ybi4483qfI/view?usp=drivesdk",
-              "type": "pdf",
-              "added": "2026-12-17"
-            }
-          ]
         }
       ]
     },
