@@ -1,8 +1,55 @@
 {
-  "updated": "2026-12-17T21:08:11Z",
+  "updated": "2026-12-17T21:22:51Z",
   "shelves": [
     {
-      "name": "Books",
+      "name": "Cartoon guide",
+      "books": [
+        {
+          "title": "CARTOON GUIDE TO THE ENVIRONMENT",
+          "link": "https://drive.google.com/file/d/1DhlZf4uKgMnfTTA5iaP8i4-9okzEkNK9/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The Cartoon Guide to Algebra ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1Y9WnLQyX3SWOCvYDGrxHA_sVhsnf4VWn/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The Cartoon Guide to Calculus ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1QKdWX6QPWv4T4DhR6Xr-P1QElVqS0trQ/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The cartoon guide to chemistry   ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1qC-0sRFqwHDAsusHKDQ-_-amcum7302m/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The Cartoon Guide to Genetics (Updated Edition) ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/17ePTKDXPpp95lkmndJp79wJmwwFAzlYt/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The cartoon guide to statistics ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1BYFf-aLd5okzLD8MG8MKvY1_qMhyvt3L/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The_Cartoon_Guide_To_Physics",
+          "link": "https://drive.google.com/file/d/11psN1Idohkx9MB3CeE0f9RWaYSpD3VCU/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Classics",
       "shelves": [
         {
           "name": "English",
@@ -418,47 +465,53 @@
       ]
     },
     {
-      "name": "cartoon guide",
+      "name": "David tong notes",
       "books": [
         {
-          "title": "CARTOON GUIDE TO THE ENVIRONMENT",
-          "link": "https://drive.google.com/file/d/1DhlZf4uKgMnfTTA5iaP8i4-9okzEkNK9/view?usp=drivesdk",
+          "title": "Classical dynamics",
+          "link": "https://drive.google.com/file/d/1jfvy-YK-1h6fwTsrg31yhV-ZUaD9HfS6/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "The Cartoon Guide to Algebra ( PDFDrive.com )",
-          "link": "https://drive.google.com/file/d/1Y9WnLQyX3SWOCvYDGrxHA_sVhsnf4VWn/view?usp=drivesdk",
+          "title": "Dynamics & Relativity",
+          "link": "https://drive.google.com/file/d/12TDXnfxof91H3IjqiXCRsWkfTvtlrW32/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "The Cartoon Guide to Calculus ( PDFDrive.com )",
-          "link": "https://drive.google.com/file/d/1QKdWX6QPWv4T4DhR6Xr-P1QElVqS0trQ/view?usp=drivesdk",
+          "title": "ED",
+          "link": "https://drive.google.com/file/d/1ovQCIyy3nheodpM76Y3_L29Njel8-4gL/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "The cartoon guide to chemistry   ( PDFDrive.com )",
-          "link": "https://drive.google.com/file/d/1qC-0sRFqwHDAsusHKDQ-_-amcum7302m/view?usp=drivesdk",
+          "title": "ED ex sheet 1",
+          "link": "https://drive.google.com/file/d/1vg99OblbvFVeoK-8d7EX-AHohUYHh5c7/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "The Cartoon Guide to Genetics (Updated Edition) ( PDFDrive.com )",
-          "link": "https://drive.google.com/file/d/17ePTKDXPpp95lkmndJp79wJmwwFAzlYt/view?usp=drivesdk",
+          "title": "ED ex sheet 2",
+          "link": "https://drive.google.com/file/d/1gH2hie9p-3LyT1T24h4yjPj3iX9OUJB2/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "The cartoon guide to statistics ( PDFDrive.com )",
-          "link": "https://drive.google.com/file/d/1BYFf-aLd5okzLD8MG8MKvY1_qMhyvt3L/view?usp=drivesdk",
+          "title": "ED ex sheet 3",
+          "link": "https://drive.google.com/file/d/1OH1ejWeVFeV-QsPFMaXmF9-ZcSMeCPbd/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "The_Cartoon_Guide_To_Physics",
-          "link": "https://drive.google.com/file/d/11psN1Idohkx9MB3CeE0f9RWaYSpD3VCU/view?usp=drivesdk",
+          "title": "QFT",
+          "link": "https://drive.google.com/file/d/1wV4gbwnbQj8__htI4JNGF8DDrJOHsIfT/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "QFT ex sheet",
+          "link": "https://drive.google.com/file/d/1wkEmcVQuZ2oNhDKBIR9Yw6_AKP6m0DGh/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         }
@@ -2797,6 +2850,178 @@
         {
           "title": "PythonProgrammingFundamentals",
           "link": "https://drive.google.com/file/d/1ehQMyfH8WE3kvJfJBfYpFkdT9ZzjP3q5/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "QFT",
+      "books": [
+        {
+          "title": "-Proceedings of Symposia in Pure Mathematics 083- Hisham Sati, Hisham Sati, Urs Schreiber (ed.) - Mathematical Foundations of Quantum Field Theory and Perturbative String Theory (2011, American Mathematical Society) - libgen.lc",
+          "link": "https://drive.google.com/file/d/1an1_mLJmHa4Q6J_VSTGS1rh23kBA9buF/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "An Introduction To Quantum Field Theory by Michael E. Peskin, Dan V. Schroeder (z-lib.org)",
+          "link": "https://drive.google.com/file/d/1eLPMg6waFEll39M10aABsGm4R_VzoETP/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Condensed Matter Field Theory, Second Edition by Altland Alexander, Simons Ben D. (z-lib.org)",
+          "link": "https://drive.google.com/file/d/1wbtPDcVnPnOy6lnZdWZ3BUIiUC9fWn6R/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "F-a-d-d-e-e-v - Mathematical Aspects of the Three-Body Problem in the Quantum Scattering Theory (1965, AMACOM) - libgen.lc(2)",
+          "link": "https://drive.google.com/file/d/1_oCllQ6zGQWLveSju3JJ_lF0FHYGeDe8/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Introduction to Field Theory",
+          "link": "https://drive.google.com/file/d/1TTLh-zvvI2XngaxSoBVIDp7eSMhgkwHl/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "James Glimm, Arthur Jaffe (auth.) - Quantum Physics_ A Functional Integral Point of View-Springer US (1981)",
+          "link": "https://drive.google.com/file/d/1kx67nULr-SmtCAef8jbS6w1Wf7D84xeh/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "QED",
+          "link": "https://drive.google.com/file/d/11g_zQSNnk7TGAPHkMiGXI72ea1j8f-3P/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "QFT I (Path Integrals)",
+          "link": "https://drive.google.com/file/d/18x_yC76bVXSplJ5KbIZ-Z7madsR0d6s4/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "QFT II",
+          "link": "https://drive.google.com/file/d/1GzagyzihwLg2g-JQmu8fLabdETkOky4N/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Quantum Field Theory and Condensed Matter An Introduction - Shankar",
+          "link": "https://drive.google.com/file/d/11YXuacZEyLi-mOE2bs0EkbqGGuES1vRK/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Quantum Field Theory in a Nutshell By A. Zee ",
+          "link": "https://drive.google.com/file/d/1aNbl8M-6Ettpot1hgC7NJsgzrNlt6-au/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Quantum Theory of Many-Particle Systems by Alexander L. Fetter, John Dirk Walecka, Physics (z-lib.org)",
+          "link": "https://drive.google.com/file/d/1Dyq79li5y0ifiv2lWevMqV95KZvyScaS/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Stephen Parrott (auth.) - Relativistic Electrodynamics and Differential Geometry (1987, Springer-Verlag New York) - libgen.lc",
+          "link": "https://drive.google.com/file/d/183i3V3QF7JMziIFPkj-kNr7nkYOQwGgZ/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The Spectral Dimension of the Universe is Scale Dependent",
+          "link": "https://drive.google.com/file/d/1_IbQ30fv3U6QYuFSzcf-B-W3oUSaHZBg/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Tom Lancaster, Stephen J. Blundell - Quantum field theory for the gifted amateur-Oxford University Press (2014)",
+          "link": "https://drive.google.com/file/d/1xV4GZvwvSwznRCxKslqcn3HTUGJmI4Sb/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "vacuum fluctuations and the small scale structure of spacetime",
+          "link": "https://drive.google.com/file/d/1KVLRZiDcaH-J_gV1PoAMaQ3_0qW2hzM8/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Schiff's series",
+      "books": [
+        {
+          "title": "Mechanics,Volume 1 (Course of Theoretical Physics)",
+          "link": "https://drive.google.com/file/d/1Ssow55nXdZZEoS6WOtNjeufbvWpOPcMU/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Volume 1, Mechanics",
+          "link": "https://drive.google.com/file/d/16Y4N6JH9azPVQJUcq85ajfBcoGiVhLZY/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Volume 10, Physical Kinetics",
+          "link": "https://drive.google.com/file/d/1sVflVLphMXVfuokc3lOuWo5jckBRFcA-/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Volume 2, Classical theory of fields",
+          "link": "https://drive.google.com/file/d/1jYGw4L0FGKYzbvO_myYiErWCR0cz6rhm/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Volume 3, Quantum Mechanics",
+          "link": "https://drive.google.com/file/d/1JNUKxSDQ4LtAWkcj3TylIZa9sx6Mn-EX/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Volume 4, Relativistic Quantum Theory",
+          "link": "https://drive.google.com/file/d/1ENsZMahOt34Te-MP5FkbLfyjmfeJE9LV/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Volume 5, Statistical Physics, Part 1",
+          "link": "https://drive.google.com/file/d/1b0bo5YENti0ZJOI1UVdI5Wxq_IZhPVYT/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Volume 6, Fluid Mechanics",
+          "link": "https://drive.google.com/file/d/1zjuXupB8QA15UfY8rWf6ZgyxIVfYf5Se/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Volume 7, Theory of Elasticity",
+          "link": "https://drive.google.com/file/d/1JeuJVuYmTppCJLId1Tmw0ZyV9OyUqeyA/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Volume 8, electrodynamics of continuous media",
+          "link": "https://drive.google.com/file/d/16jB10vhiv58Nb0TAB51ccGLY9pzYyNmF/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Volume 9, Statistical Physics, Part 2",
+          "link": "https://drive.google.com/file/d/1XlwavhxryYWNrrOePYJM55tK_XUzlha8/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         }
