@@ -8,12 +8,17 @@ an "Unsorted" shelf.
 import json
 import os
 import re
+import sys
 from datetime import datetime, timezone
 
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
+from googleapiclient.errors import HttpError
 
-ROOT_ID = os.environ["DRIVE_FOLDER_ID"]
+ROOT_ID = os.environ["DRIVE_FOLDER_ID"].strip()
+if "/folders/" in ROOT_ID:  # a full link was pasted: keep just the ID
+    ROOT_ID = ROOT_ID.split("/folders/")[1]
+ROOT_ID = re.split(r"[?/#&\s]", ROOT_ID)[0]
 CREDS = json.loads(os.environ["GOOGLE_SERVICE_ACCOUNT_JSON"])
 
 FOLDER = "application/vnd.google-apps.folder"
@@ -80,6 +85,20 @@ def scan(folder_id):
     return out
 
 
+print("Service account:", CREDS.get("client_email"))
+print("Folder ID length:", len(ROOT_ID), "(a normal ID is about 33 characters)")
+try:
+    info = drive.files().get(fileId=ROOT_ID, fields="id,name,mimeType", supportsAllDrives=True).execute()
+except HttpError as err:
+    sys.exit(
+        "Cannot open the library folder (" + str(err.resp.status) + ").\n"
+        "Fix: in Google Drive, share the folder with the service account email shown above "
+        "(Viewer), and make sure DRIVE_FOLDER_ID is only the ID from the folder's address "
+        "(the part after /folders/)."
+    )
+if info["mimeType"] != FOLDER:
+    sys.exit("DRIVE_FOLDER_ID points to a file, not a folder. Use the ID of the folder itself.")
+print("Scanning folder:", info["name"])
 root = scan(ROOT_ID)
 shelves = root.get("shelves", [])
 if root.get("books"):
