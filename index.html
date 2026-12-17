@@ -78,6 +78,26 @@ dialog p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
 .shelf.sub h2{font-size:1rem}
 .linkbtn{all:unset;cursor:pointer;color:var(--muted);text-decoration:underline;font-size:.9rem}
 .linkbtn:focus-visible{outline:3px solid #e0a43a;outline-offset:2px}
+.filters{margin:0 0 22px}
+.crumbs{margin:0 0 16px}
+.crumbs:empty{display:none}
+.crumbs a{color:var(--ink)}
+.crumbs span{color:var(--muted);margin:0 8px}
+.h{font-size:1.15rem;margin:0 0 10px;font-weight:700}
+.h small{color:var(--muted);font-weight:400;font-size:.95rem;margin-left:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-bottom:32px}
+.tile{display:block;text-decoration:none;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:8px;padding:14px;transition:transform .15s,border-color .15s}
+.tile:hover,.tile:focus-visible{transform:translateY(-3px);border-color:var(--plank)}
+.tile strong{display:block;font-size:1.05rem;overflow-wrap:anywhere}
+.tile small{color:var(--muted)}
+.mini{display:flex;align-items:flex-end;gap:2px;height:34px;margin-bottom:10px;border-bottom:5px solid var(--plank)}
+.mini i{display:block;width:9px;border-radius:2px 2px 0 0}
+.bar{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:16px}
+.bar button{padding:3px 8px;font-size:.85rem;min-width:30px}
+.more{display:flex;gap:8px;justify-content:center;margin:20px 0 6px}
+.list li a{min-width:0}
+.tag.where{max-width:40%;overflow:hidden;text-overflow:ellipsis}
+@media (prefers-reduced-motion:reduce){.tile{transition:none}}
 </style>
 </head>
 <body>
@@ -95,7 +115,7 @@ dialog p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
       <button id="theme" type="button">Theme</button>
     </div>
   </header>
-  <nav class="chips" id="chips" aria-label="Jump to shelf"></nav>
+  <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
   <div class="filters">
     <div id="types" role="group" aria-label="Filter by type"></div>
     <label>Sort <select id="sort"><option value="az">A–Z</option><option value="new">Newest first</option></select></label>
@@ -105,7 +125,7 @@ dialog p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
 <dialog id="pull"></dialog>
 <script>
 const root = document.getElementById('shelves');
-const chips = document.getElementById('chips');
+const crumbs = document.getElementById('crumbs');
 const typesEl = document.getElementById('types');
 const sortEl = document.getElementById('sort');
 const pull = document.getElementById('pull');
@@ -115,13 +135,13 @@ const store = {
   set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
 const TYPES = { pdf:'PDF', slides:'Slides', doc:'Docs', epub:'EPUB' };
+const PAGE = 40;
 let data = { shelves: [] };
 let view = store.get('lib.view', 'shelves');
-let collapsed = store.get('lib.collapsed', {});
 let recent = store.get('lib.recent', []);
 let favs = store.get('lib.favs', []);
 let sort = store.get('lib.sort', 'az');
-let tf = 'all';
+let tf = 'all', letter = 'all', limit = PAGE;
 
 function hash(s){ let h = 0; for (const c of s) h = (h*31 + c.charCodeAt(0)) >>> 0; return h; }
 function isNew(b){ const t = Date.parse(b.added || ''); return !!t && Date.now() - t < 14 * 864e5; }
@@ -142,11 +162,17 @@ function walk(node, path){
   (node.shelves || []).forEach(s => walk(s, p));
 }
 function flat(node){ return [].concat(node.books || [], ...(node.shelves || []).map(flat)); }
-function prune(node, term, okT, hit){
-  const h = hit || (!!term && node.name.toLowerCase().includes(term));
-  const books = (node.books || []).filter(b => okT(b) && (!term || h || b.title.toLowerCase().includes(term)));
-  const shelves = (node.shelves || []).map(s => prune(s, term, okT, h)).filter(Boolean);
-  return books.length || shelves.length ? { name: node.name, books, shelves } : null;
+function letterOf(b){ const c = b.title.trim().charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : '#'; }
+
+function parse(){
+  try { const h = location.hash.replace(/^#\/?/, ''); return h ? h.split('/').map(decodeURIComponent) : []; }
+  catch(e){ return []; }
+}
+function href(path){ return '#/' + path.map(encodeURIComponent).join('/'); }
+function find(path){
+  let node = { name:'Library', shelves:data.shelves, books:[] };
+  for (const n of path){ node = (node.shelves || []).find(s => s.name === n); if (!node) return null; }
+  return node;
 }
 
 function pullOut(b){
@@ -186,12 +212,13 @@ function bookEl(b, mode){
   return a;
 }
 
-function body(books){
+function body(books, showShelf){
   if (view === 'list'){
     const ul = mk('ul', '', 'list');
     books.forEach(b => {
       const li = document.createElement('li');
       li.append(bookEl(b, 'list'));
+      if (showShelf) li.append(mk('span', b._shelf, 'tag where'));
       if (TYPES[b.type]) li.append(mk('span', TYPES[b.type], 'tag'));
       if (isNew(b)) li.append(mk('span', 'New', 'tag newtag'));
       const st = mk('button', favs.includes(b.link) ? '★' : '☆', 'star');
@@ -209,24 +236,44 @@ function body(books){
   return row;
 }
 
-function shelfEl(node, path, id, forceOpen){
-  const key = path.join('/');
-  const sec = mk('section', '', 'shelf' + (path.length > 1 ? ' sub' : ''));
-  if (id) sec.id = id;
-  const open = forceOpen || !collapsed[key];
-  const n = flat(node).length;
-  const btn = mk('button');
-  btn.type = 'button';
-  btn.setAttribute('aria-expanded', String(open));
-  btn.append(mk('span', '▾', 'caret'), node.name, mk('small', n + (n === 1 ? ' book' : ' books')));
-  btn.addEventListener('click', () => { collapsed[key] = open; store.set('lib.collapsed', collapsed); render(); });
-  const h2 = document.createElement('h2'); h2.append(btn); sec.append(h2);
-  if (open){
-    const direct = node.keep ? node.books : sorted(node.books || []);
-    if (direct.length) sec.append(body(direct));
-    (node.shelves || []).forEach(s => sec.append(shelfEl(s, path.concat(s.name), null, forceOpen)));
+function paged(books, showShelf){
+  const frag = document.createDocumentFragment();
+  frag.append(body(books.slice(0, limit), showShelf));
+  if (books.length > limit){
+    const left = books.length - limit;
+    const more = mk('div', '', 'more');
+    const b1 = mk('button', 'Show ' + Math.min(PAGE, left) + ' more'); b1.type = 'button';
+    b1.addEventListener('click', () => { limit += PAGE; render(); });
+    const b2 = mk('button', 'Show all ' + books.length); b2.type = 'button';
+    b2.addEventListener('click', () => { limit = 1e9; render(); });
+    more.append(b1, b2); frag.append(more);
   }
-  return sec;
+  return frag;
+}
+
+function tile(node, path){
+  const a = mk('a', '', 'tile'); a.href = href(path);
+  const mini = mk('div', '', 'mini');
+  flat(node).slice(0, 6).forEach(b => {
+    const i = document.createElement('i'), h = hash(b.title);
+    i.style.height = (18 + h % 16) + 'px';
+    i.style.background = 'hsl(' + (h % 360) + ' 32% var(--spine-l))';
+    mini.append(i);
+  });
+  const n = flat(node).length, k = (node.shelves || []).length;
+  a.append(mini, mk('strong', node.name),
+    mk('small', n + (n === 1 ? ' book' : ' books') + (k ? ', ' + k + (k === 1 ? ' sub-shelf' : ' sub-shelves') : '')));
+  return a;
+}
+function tiles(nodes, base){
+  const g = mk('div', '', 'tiles');
+  nodes.forEach(s => g.append(tile(s, base.concat(s.name))));
+  return g;
+}
+function strip(title, books){
+  const sec = mk('section', '', 'shelf');
+  sec.append(mk('h2', title, 'h'), body(books.slice(0, 12)));
+  root.append(sec);
 }
 
 function render(){
@@ -249,34 +296,67 @@ function render(){
     ['all'].concat(present).forEach(t => {
       const c = mk('button', t === 'all' ? 'All' : TYPES[t]);
       c.type = 'button'; c.setAttribute('aria-pressed', String(tf === t));
-      c.addEventListener('click', () => { tf = t; render(); });
+      c.addEventListener('click', () => { tf = t; letter = 'all'; limit = PAGE; render(); });
       typesEl.append(c);
     });
   }
 
-  root.replaceChildren(); chips.replaceChildren();
-  let shown = 0;
-  if (!term){
+  root.replaceChildren(); crumbs.replaceChildren();
+
+  if (term){
+    const res = sorted(all.filter(b => okT(b) &&
+      (b.title.toLowerCase().includes(term) || b._shelf.toLowerCase().includes(term))));
+    root.append(mk('h2', res.length + (res.length === 1 ? ' result' : ' results') + ' for "' + q.value.trim() + '"', 'h'));
+    root.append(res.length ? paged(res, true) : mk('p', 'No books match.', 'empty'));
+    return;
+  }
+
+  let path = parse();
+  let node = find(path);
+  if (!node){ path = []; node = find([]); }
+
+  if (path.length){
+    const home = mk('a', 'Library'); home.href = '#/'; crumbs.append(home);
+    path.forEach((n, i) => {
+      crumbs.append(mk('span', '›'));
+      if (i === path.length - 1) crumbs.append(mk('b', n));
+      else { const l = mk('a', n); l.href = href(path.slice(0, i + 1)); crumbs.append(l); }
+    });
+  }
+
+  if (!path.length){
     const byLink = new Map(all.map(b => [b.link, b]));
     const fav = favs.map(l => byLink.get(l)).filter(b => b && okT(b));
-    if (fav.length){ shown++; root.append(shelfEl({ name:'Favorites', books:fav }, ['Favorites'], 'shelf-fav')); }
+    if (fav.length) strip('Favorites', sorted(fav));
     const rec = recent.map(l => byLink.get(l)).filter(b => b && okT(b));
-    if (rec.length){ shown++; root.append(shelfEl({ name:'Recently opened', books:rec, keep:true }, ['Recently opened'], 'shelf-recent')); }
+    if (rec.length) strip('Recently opened', rec);
+    if (data.shelves.length) root.append(mk('h2', 'Shelves', 'h'), tiles(data.shelves, []));
+    else root.append(mk('p', 'No books to show here yet.', 'empty'));
+    return;
   }
-  data.shelves.forEach((s, i) => {
-    const node = prune(s, term, okT, false);
-    if (!node) return;
-    shown++;
-    const id = 'shelf-' + i;
-    root.append(shelfEl(node, [s.name], id, !!term));
-    const c = mk('button', s.name); c.type = 'button';
-    c.addEventListener('click', () => {
-      if (collapsed[s.name]){ collapsed[s.name] = false; store.set('lib.collapsed', collapsed); render(); }
-      document.getElementById(id).scrollIntoView();
-    });
-    chips.append(c);
-  });
-  if (!shown) root.append(mk('p', term ? 'No books match "' + q.value + '".' : 'No books to show here yet.', 'empty'));
+
+  if ((node.shelves || []).length) root.append(mk('h2', 'Sub-shelves', 'h'), tiles(node.shelves, path));
+  const books = sorted((node.books || []).filter(okT));
+  if (books.length){
+    const h = mk('h2', 'Books', 'h');
+    h.append(mk('small', books.length + (books.length === 1 ? ' book' : ' books')));
+    root.append(h);
+    const letters = Array.from(new Set(books.map(letterOf))).sort();
+    if (letter !== 'all' && !letters.includes(letter)) letter = 'all';
+    if (books.length > PAGE){
+      const bar = mk('div', '', 'bar');
+      ['all'].concat(letters).forEach(l => {
+        const c = mk('button', l === 'all' ? 'All' : l); c.type = 'button';
+        c.setAttribute('aria-pressed', String(letter === l));
+        c.addEventListener('click', () => { letter = l; limit = PAGE; render(); });
+        bar.append(c);
+      });
+      root.append(bar);
+    }
+    root.append(paged(letter === 'all' ? books : books.filter(b => letterOf(b) === letter), false));
+  } else if (!(node.shelves || []).length){
+    root.append(mk('p', 'Nothing on this shelf yet.', 'empty'));
+  }
 }
 
 fetch('books.json', { cache: 'no-cache' })
@@ -286,8 +366,9 @@ fetch('books.json', { cache: 'no-cache' })
     root.replaceChildren(mk('p', 'Could not load books.json (' + e.message + '). Check that it sits next to index.html and is valid JSON.', 'err'));
   });
 
-q.addEventListener('input', render);
-sortEl.addEventListener('change', () => { sort = sortEl.value; store.set('lib.sort', sort); render(); });
+window.addEventListener('hashchange', () => { limit = PAGE; letter = 'all'; window.scrollTo(0, 0); render(); });
+q.addEventListener('input', () => { limit = PAGE; render(); });
+sortEl.addEventListener('change', () => { sort = sortEl.value; store.set('lib.sort', sort); limit = PAGE; render(); });
 document.getElementById('vShelves').addEventListener('click', () => { view = 'shelves'; store.set('lib.view', view); render(); });
 document.getElementById('vList').addEventListener('click', () => { view = 'list'; store.set('lib.view', view); render(); });
 document.getElementById('theme').addEventListener('click', () => {
