@@ -1,0 +1,38 @@
+name: Update library index
+
+on:
+  workflow_dispatch:       # runs only when you press "Run workflow"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install google-api-python-client google-auth
+
+      - name: Build books.json from Drive
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
+        run: python scripts/build_index.py
+
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain books.json)" ]; then
+            git config user.name "library-bot"
+            git config user.email "library-bot@users.noreply.github.com"
+            git add books.json
+            git commit -m "Update library index"
+            git push
+          else
+            echo "No changes"
+          fi
