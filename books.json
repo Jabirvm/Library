@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:02:26Z",
+  "updated": "2026-12-17T20:27:07Z",
   "shelves": [
     {
       "name": "Books",
@@ -418,6 +418,1907 @@
       ]
     },
     {
+      "name": "cartoon guide",
+      "books": [
+        {
+          "title": "CARTOON GUIDE TO THE ENVIRONMENT",
+          "link": "https://drive.google.com/file/d/1DhlZf4uKgMnfTTA5iaP8i4-9okzEkNK9/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The Cartoon Guide to Algebra ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1Y9WnLQyX3SWOCvYDGrxHA_sVhsnf4VWn/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The Cartoon Guide to Calculus ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1QKdWX6QPWv4T4DhR6Xr-P1QElVqS0trQ/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The cartoon guide to chemistry   ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1qC-0sRFqwHDAsusHKDQ-_-amcum7302m/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The Cartoon Guide to Genetics (Updated Edition) ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/17ePTKDXPpp95lkmndJp79wJmwwFAzlYt/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The cartoon guide to statistics ( PDFDrive.com )",
+          "link": "https://drive.google.com/file/d/1BYFf-aLd5okzLD8MG8MKvY1_qMhyvt3L/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The_Cartoon_Guide_To_Physics",
+          "link": "https://drive.google.com/file/d/11psN1Idohkx9MB3CeE0f9RWaYSpD3VCU/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Exam Guides",
+      "shelves": [
+        {
+          "name": "Career endeavor",
+          "books": [
+            {
+              "title": "1. CED Mathematical Physics",
+              "link": "https://drive.google.com/file/d/1W-jZOhO4HuzDUk-Fg7usFtZ3VIZDXZZR/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "2. CED Mechanics",
+              "link": "https://drive.google.com/file/d/1qtlRuEw7xAhJklCdFNQ5mW4tuao4px9A/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "3. CED Oscillations, Waves & Optics",
+              "link": "https://drive.google.com/file/d/1jEcnIeuNowiC3lh1givJDDqXylct2wZU/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "4. CED Electrity and Magnetism",
+              "link": "https://drive.google.com/file/d/1Jxuj97PXLLts0vGCl0MVdKywRBdA9bj9/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "5. CED Kinetic Theory of Gases & Thermodynamics",
+              "link": "https://drive.google.com/file/d/1FwiK7yC2-07on_grLRhcIYQV-fxS0sK4/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "6. CED Modern Physics",
+              "link": "https://drive.google.com/file/d/18KGQm_qyDDtef0VByYEEaIvCVjzeCier/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "7. CED Solid State Physics & Electronics",
+              "link": "https://drive.google.com/file/d/1HqqmdZc5orxhgnGrlmJ5W99l5oI9IJrO/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "CU",
+          "books": [
+            {
+              "title": "JMI 2017",
+              "link": "https://drive.google.com/file/d/1ZYEhYqLU0S4KSFNeF7_2I-WQxjBOLCDV/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JMI 2018",
+              "link": "https://drive.google.com/file/d/1WxpF6w-ft2z9JAhPP1zzkoyLZk4VmymB/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc AstroPhysics 2012 PU",
+              "link": "https://drive.google.com/file/d/1c6L0VN4HnWz0EKjMpdPDhpjL2OJdijLL/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc Physics 2010 UoH",
+              "link": "https://drive.google.com/file/d/1eg8rmrBbIN8GIU2k0lgqUxqE9nwaN_u_/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc Physics 2011 (2)",
+              "link": "https://drive.google.com/file/d/1an28AiBN75fcbuSQNjvz-0a45-m5ocH6/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc Physics 2011 UoH",
+              "link": "https://drive.google.com/file/d/1O6uHFI-7wP_WuF9F-asMMPmExfjd7tX7/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc Physics 2012 UoH",
+              "link": "https://drive.google.com/file/d/1z_H95kHztntywkxUi1CpufMqaHFKQN7f/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc Physics 2013 UoH",
+              "link": "https://drive.google.com/file/d/18IAv1m2ALW-830lw3CZ-dzDY9piHYbag/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc Physics 2015 UoH",
+              "link": "https://drive.google.com/file/d/1eHSKLArd3zNu22LilGkEzwS-UfXyAYWx/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc Physics 2016 UoH",
+              "link": "https://drive.google.com/file/d/1fAxSV5WgYMZtDPK7LIjxkwShUvMEMLUM/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc Physics 2017 UoH",
+              "link": "https://drive.google.com/file/d/1pNq_K1e5MAsC4KWmlE2_FA_u0PccaiZ2/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc Physics 2018 UoH",
+              "link": "https://drive.google.com/file/d/13vvfzbuaZukWlxJfLRUxOq5im4qHR2Zt/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc.__Integ__Physics_2011",
+              "link": "https://drive.google.com/file/d/1KqMIQm8LKVCffesBemHYBfeyNHN-A74i/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.Sc._Physics_2016",
+              "link": "https://drive.google.com/file/d/1xZ7YbE3GXRwKgpkQjIKb-EPUBtbm_J9J/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.SC.PHYSICS",
+              "link": "https://drive.google.com/file/d/1n6xa0Bm9gsYFKqUnwsJfnTzMTb5Cc7CM/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "M.SC.PHYSICS 2016.",
+              "link": "https://drive.google.com/file/d/1mHwfJ4Efedz9UakY0acJWvJe46gIrhc4/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "MSC",
+              "link": "https://drive.google.com/file/d/1XJ9m1TIO76Z-nfsUwp43tAJwSLMeTZL1/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Msc 2009",
+              "link": "https://drive.google.com/file/d/1_krYmXihMJm6ufXjuIOYSogPRlQz5ulu/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Msc 2012",
+              "link": "https://drive.google.com/file/d/1hucvahOTXWnwfLrvdzMRyh1EnkN98RPg/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Msc 2013",
+              "link": "https://drive.google.com/file/d/15NHZ7CwBS4MCyZigWfA9gMQ8DVavEvhl/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Msc 2013.",
+              "link": "https://drive.google.com/file/d/1x1tGWs0RTgPte8aAmtPh1gXALfh9T4b0/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Msc physics 1",
+              "link": "https://drive.google.com/file/d/1JpsJ0Gfqfhwv4BDqN7au1M1jwivHUryi/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Msc physics 2",
+              "link": "https://drive.google.com/file/d/11qYCXuAFbSvTR5f_UDMouiE_Ykpd8V1A/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "MSc Physics 2014",
+              "link": "https://drive.google.com/file/d/17sUvGawJ_7_MiT0O3g6M9oS-jui23jqm/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Msc QP",
+              "link": "https://drive.google.com/file/d/1NLEWqnu-nCBTX5ojaRe9P-P2r52TEcAV/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Part A series B",
+              "link": "https://drive.google.com/file/d/1EpEsrZ0o0mdWQk9BdQH0kEqK7_n1zRme/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Part A seriesA",
+              "link": "https://drive.google.com/file/d/12UVhdVfCaGJMGJcgf00lEogPF7TD7cnG/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Ph.D PU_2015",
+              "link": "https://drive.google.com/file/d/1fvqAikoqlCwG_Y0whKRu2r5OpdO8vd0K/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Ph.D_Physics_2015",
+              "link": "https://drive.google.com/file/d/1uOunJcAfAThXdPY7eKuzE4N5njCHIZOS/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Physics PG _Final_",
+              "link": "https://drive.google.com/file/d/1qUUcdfZMMMI1tlOLVooUP9QQNQD4DWrt/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Physics_2019_model_qp",
+              "link": "https://drive.google.com/file/d/1iuEwnpwdBuS1rihuwmRPPXoma_B5yB1z/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Physics_2019_model_qp-1",
+              "link": "https://drive.google.com/file/d/1YkA31-liRZHbuqnRv4jBMeFj1ZG9qyNF/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PU 2016",
+              "link": "https://drive.google.com/file/d/1Q72dm0E6-bpu3JeJi2YUmP27Tb9kcmZt/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PU M.Sc. Physics 2012",
+              "link": "https://drive.google.com/file/d/1PovBUPOf1IUY5oVSsGbrJo2YALSzYcjl/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PU M.Sc. Physics 2013",
+              "link": "https://drive.google.com/file/d/1MAYxRiCCXjiUveYza4wRAvTOrvbmTHZ-/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PU M.Sc. Physics 2015",
+              "link": "https://drive.google.com/file/d/12rLQEgqp0b2VVMSmyb9FsQTsVkvbfuuZ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PU M.Sc. Physics 2016",
+              "link": "https://drive.google.com/file/d/1Qvi88U25DZPY1IIIE8P61prYpQ8M4zgI/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PU M.Sc. Physics 2017",
+              "link": "https://drive.google.com/file/d/1uuq69QM1g4iTk7iDPJ5xY0dY8r5pHOSi/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PU M.Sc. Physics 2018",
+              "link": "https://drive.google.com/file/d/1n-UhJsFl3_5GaA2NOOAScd5dxJk49gui/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PU M.Sc_Physics_2010",
+              "link": "https://drive.google.com/file/d/1OXkT_Dpui9kay-3T7272ZtEXYOlQOKXV/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PU M.Sc_Physics_Integ__2010",
+              "link": "https://drive.google.com/file/d/1ilgP_7lLTxM5rDX4UNOgcyQFmuGKkj2Y/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "UOC 2019 model",
+              "link": "https://drive.google.com/file/d/1Y5B2ZTqj_Sox9GLQkG-hbqIPEo_Z4CGn/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "fiziks",
+          "shelves": [
+            {
+              "name": "atomic and molecular physics",
+              "books": [
+                {
+                  "title": "(a) Electron Spin",
+                  "link": "https://drive.google.com/file/d/14Pxdue31vNYcTBVLKMSj7KjSzywiuKP4/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(b) Orbital and Spin Magnetic Moment",
+                  "link": "https://drive.google.com/file/d/1SsjBtUt_MUu_-yxy3GzszWnrQHmRfFsw/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "a.Atomic Spectra",
+                  "link": "https://drive.google.com/file/d/18DypyTOFUWHNedz8GqTbmg6aM-l0-Av_/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "b.Spectrum of hydrogen atom",
+                  "link": "https://drive.google.com/file/d/1tU8f5PUcu6eBBeZ38qgsLnm-OL-yhL6y/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "c. Bohr Model of Hydrogen Atom",
+                  "link": "https://drive.google.com/file/d/18WKYJgOpB_hr6vmCBB624zy3XWR9m6iZ/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                }
+              ]
+            },
+            {
+              "name": "electronics",
+              "books": [
+                {
+                  "title": "(a) Metals, Semiconductors, and Insulators",
+                  "link": "https://drive.google.com/file/d/1Obzd_FpzbRfNi6O3pTIoVGGHoFrAMqJx/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(b) Direct and Indirect Semiconductors",
+                  "link": "https://drive.google.com/file/d/1yvOVsDnr2Sid0TuSmZLMHOnWfl8Sq4eZ/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(c) Electrons and Holes",
+                  "link": "https://drive.google.com/file/d/1WkZX6ABpa2b9S77fBdfBpiDJvArypePD/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(d) Intrinsic Material",
+                  "link": "https://drive.google.com/file/d/1UNVkZ936v_8mFkMY4LjW8Vc2hIpgeDN0/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(e) Extrinsic Material",
+                  "link": "https://drive.google.com/file/d/1E-9xUl1QEOEknkaK065nVL_duFeSbKRZ/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(f) The Fermi Level",
+                  "link": "https://drive.google.com/file/d/1_pcXspxqEdnQrie2u3ntjRBF2VzrStev/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(g) Electron and Hole Concentrations at Equilibrium",
+                  "link": "https://drive.google.com/file/d/1MiOf1pKGEZ1vIe_9ltzlc-lBZGBRIlXb/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(h) Temperature Dependence of Carrier Concentrations",
+                  "link": "https://drive.google.com/file/d/1eMYVY4EpoukcfV-cxkFNvq_xJB6yA9x_/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(i) Compensation and Space Charge Neutrality",
+                  "link": "https://drive.google.com/file/d/1OWQVWL-9tvL6_EFEK4gtlqq-Wc255m4u/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(j) Drift Current (Conductivity and Mobility)",
+                  "link": "https://drive.google.com/file/d/1gzZgF1id4l3FQYZZCkMY0bprHZFj-AjY/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(k) Diffusion Current",
+                  "link": "https://drive.google.com/file/d/1wxAVv5sic7_QdeIXV0wxhaRrOYITSYYS/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(l) Einstein Relationship",
+                  "link": "https://drive.google.com/file/d/1kyrUeZVnZmpwYpHYCIrWU5wgyNN9DRGo/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(m) Effects of Temperature and Doping on Mobility",
+                  "link": "https://drive.google.com/file/d/1WJXiTYpPIcCd4Y4h1Yux40Y_MHloiZMV/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(n) The Potential Variation within a Graded Semiconductor",
+                  "link": "https://drive.google.com/file/d/1MHVeKu0qXeaSHae0wUEjNH6EbNgzSIVl/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1a. KVL and KCL",
+                  "link": "https://drive.google.com/file/d/1QpHiYLTQANIjv8luVswRdOCmD7xQo7XP/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1b. Superposition Theorem",
+                  "link": "https://drive.google.com/file/d/1fymUwuH4f6sXAdatsvGSvoar9NWSVKhi/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1e. Maximum Power Transfer Theorem",
+                  "link": "https://drive.google.com/file/d/1quHSr1ldXjtLlIjAaqsNEl5B-qfvaAr5/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1f. Wheatstone Bridge Circuit",
+                  "link": "https://drive.google.com/file/d/10SRhZcSOAJtoWaxf1FB0ifAMylHIsdT2/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "Electronics_Sample Material",
+                  "link": "https://drive.google.com/file/d/1aL-auqA7fsvqZnwoERINLUp6PMuVL1a1/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                }
+              ]
+            },
+            {
+              "name": "electrostatics",
+              "books": [
+                {
+                  "title": "(b) Gauss Law",
+                  "link": "https://drive.google.com/file/d/118zi0Ot7n91I_JH81TTwBXPSUQkm3uTY/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(c) Electric Potential",
+                  "link": "https://drive.google.com/file/d/12QAeHIzwukfc71Hy-5JyvWcIvpvtEKFA/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(d) Laplace and Poisson Equations",
+                  "link": "https://drive.google.com/file/d/1vsYFRJ9IYBu6AGj_M4VZH3393w7XUHrx/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(e) Work and Energy in Electrostatics",
+                  "link": "https://drive.google.com/file/d/1yHolGM3yEzEbLj-aUD2XuHEjk469ZyYd/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(f) Basic Properties of Conductors",
+                  "link": "https://drive.google.com/file/d/1S2gm3kWH-YtE7vHPX3uuK383EWSLImuS/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(g) Electric Dipoles",
+                  "link": "https://drive.google.com/file/d/1q12uIQbUQR_JN_jIM3-8sOY_IVe7ddBt/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(h) Polarization and Bound Charges",
+                  "link": "https://drive.google.com/file/d/1J0yr3FLHMvirnIFUylIFqVSnGOoL7OnE/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(i) Gauss Law in Presence of Dielectrics (The Electric Displacement)",
+                  "link": "https://drive.google.com/file/d/1lh7q1aQep9-xNcScWW60rx-wdYGshnz3/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(j) Linear Dielectrics (Susceptibility, Permittivity, Dielectric Constant)",
+                  "link": "https://drive.google.com/file/d/1mfm3NSD0RhfzGotraBzc9v5QAtYF_VfY/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1.Coulomb Law and Superposition Principle",
+                  "link": "https://drive.google.com/file/d/159rPqs-CZAbwFzLoYDyeW33-GGMU4MdQ/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "Electricity and Magnetism_Sample Material",
+                  "link": "https://drive.google.com/file/d/1uO1Dm97fClYm794nbwBLGWiVvGJpKrtL/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "Electromagnetic Theory_Sample Material",
+                  "link": "https://drive.google.com/file/d/1Ah-xTtCSNfrbVs3IZRd4LHa3NXyRrGL8/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                }
+              ]
+            },
+            {
+              "name": "kinetic theory",
+              "books": [
+                {
+                  "title": "(a) Andrews Experiment on Carbon Dioxide",
+                  "link": "https://drive.google.com/file/d/1u0RBqm4gkGExwjZ8KRFH3sXOZ-UPtbQq/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(a) Basic Assumptions of Kinetic Theory of Gases",
+                  "link": "https://drive.google.com/file/d/1k13d0xqm3u-TBqj1Hp2TiDocW6jzOZR9/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(a) Density of State",
+                  "link": "https://drive.google.com/file/d/1mrvDbX4SkAtvdyWbG9CEd9qh2QC89BuX/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(a) Distribtuion of Distinguishable Particle in Quantum State",
+                  "link": "https://drive.google.com/file/d/1Lfe3SNZNrpQuJtue6vSf3-N-DDRpOETI/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(a) Mean Free Path",
+                  "link": "https://drive.google.com/file/d/1KYBpMh_URFfJ2m_2N9y4NbzBAQZC7mR9/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(b) Calculation of Pressure Exerted by an Ideal Gas",
+                  "link": "https://drive.google.com/file/d/1mUvO8cOURgggwZxd1-ZVOgrT_na0u60q/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(b) Density of State in Three Dimension",
+                  "link": "https://drive.google.com/file/d/1q5h71vwgh-04DB3ZkwBWLw9PzgA7vIY2/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(b) Maxwell Boltzmann Energy Distribution",
+                  "link": "https://drive.google.com/file/d/1IUnUOVhM4vuXcX-OZCUw6uvGXGKRW78W/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(b) Survival Equation",
+                  "link": "https://drive.google.com/file/d/1Wh-OklkQtb6PC4nGhS3Vy2Dq9I72cuDh/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(b) Van der Waals Equation of State",
+                  "link": "https://drive.google.com/file/d/1u9_NKooAht0q6ZybhmD77XBUET2A0fYO/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(c) Average , RMS, Most Probable Energy",
+                  "link": "https://drive.google.com/file/d/1nPpIVHPAus5q9IgibEc3QRg5SZkFowTv/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(c) Basic of Transport Phenomenon",
+                  "link": "https://drive.google.com/file/d/1RmhYzeaXIPIP0m_XXprC1J053izEeI6J/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(c) Critical Points for van der Walls Gases",
+                  "link": "https://drive.google.com/file/d/1UDoyPOrWaIplpYGHAdW3qDtcLWlByAJ0/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(c) Density of State in Two Dimension",
+                  "link": "https://drive.google.com/file/d/1nQZ4IPtnaKOARejxKze3JHQ30R9Lsjz2/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(c) Ideal Gas Law",
+                  "link": "https://drive.google.com/file/d/1v1WMzYW049sNshIUVE_yF0GHf7u5ywM_/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(d) Density of State in One Dimension",
+                  "link": "https://drive.google.com/file/d/1L2oGdEf_kXvUjR07ffQHTgquLpU3-8uv/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(d) Kinetic Interpretation of Temperature",
+                  "link": "https://drive.google.com/file/d/1VO6crYLSJX4PGiVwdcP0s21tgvASVrUJ/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(d) Maxwell-Boltzmann Velocity Distribution",
+                  "link": "https://drive.google.com/file/d/1ZgxLL4pGwEewklEBo_NKqlEv5u2oN8cW/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(e) Average, RMS and Most Probable Speed",
+                  "link": "https://drive.google.com/file/d/1_e_RJom3gLakKb5FLY5sthZa41ZnsJ3c/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                }
+              ]
+            },
+            {
+              "name": "mathematical physics",
+              "books": [
+                {
+                  "title": "Mathematical Methods_Sample Material",
+                  "link": "https://drive.google.com/file/d/1CHyFOgQc7mBkvCi71HkDbtaskBWS3Yoe/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "Mathematical Physics_Sample Material",
+                  "link": "https://drive.google.com/file/d/1xg9SufMA9mXcNaCH_K5FJZcrrc6KK2KC/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                }
+              ],
+              "shelves": [
+                {
+                  "name": "vector analysis",
+                  "books": [
+                    {
+                      "title": "1a.Vector Operations",
+                      "link": "https://drive.google.com/file/d/131Bu4_cqKZpwon2er-ctk23e-t-bUiSe/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "1b.Vector Algebra-Component Form",
+                      "link": "https://drive.google.com/file/d/1hejNu0h-qKS_tr97WQjZHtjEzhsa4O3g/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "1c.Triple Products",
+                      "link": "https://drive.google.com/file/d/1Az76w8MdGFp3mF0c4M36aZOMw-QXLz-g/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "2a.Cartesian Coordinate System",
+                      "link": "https://drive.google.com/file/d/1UZ9nOsfji5jrExERIGQvyZS8W9yOXlzV/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "2b.Spherical Polar Coordinate System",
+                      "link": "https://drive.google.com/file/d/1MMY-gSbu2JqFoCgx9S04T6-GLnsnRog7/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "2c.Cylindrical Polar Coordinate System",
+                      "link": "https://drive.google.com/file/d/1cTdOueAEJgPYkRwuEwxZulJ7TlMzTrv7/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "2d.Transformation of a Vector from Cartesian to Spherical Polar",
+                      "link": "https://drive.google.com/file/d/1PkWkGlfQkcWJl4QSx3ii5n4I8C8SgGmC/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "2e.Transformation of a Vector from Cartesian to Cylindrical Coordinate",
+                      "link": "https://drive.google.com/file/d/1WDFx5fx7twKqDRiVIdzsJzOroTMB8gDx/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "3a. Gradient",
+                      "link": "https://drive.google.com/file/d/18jCN2DsrzZRE-eiSNr7A8j8iUbAIE3A3/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "3b. The Divergence",
+                      "link": "https://drive.google.com/file/d/1f7HEBu1FYIw9vR6GyBb_btwLt_wGd5OS/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "3c. The Curl",
+                      "link": "https://drive.google.com/file/d/1I5NZRG1AZ-gYcYOuV--XnrP7K4viMwAW/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "3d. Product Rules",
+                      "link": "https://drive.google.com/file/d/16tMl-O-wF4A90fc2EklkHGtCQ_10W-mW/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "3e. Second Derivatives",
+                      "link": "https://drive.google.com/file/d/14-8gaqUlDqD2cjbolrlUdGTUIUXsUuIt/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "4(a). Line Integrals",
+                      "link": "https://drive.google.com/file/d/1avm1a9mga1UbX36orqR54su-7Jv0yTkh/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "4(b). Surface Integrals",
+                      "link": "https://drive.google.com/file/d/16PRnV--_vDZABV09nw9hVwt_8cGSTPPB/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "4(c). Volume Integrals",
+                      "link": "https://drive.google.com/file/d/1Raeqy9mGteb2DJumStH1D7WpwmYScTxQ/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "4(d). The Fundamental Theorem of Calculus",
+                      "link": "https://drive.google.com/file/d/1Lh3d9rIWwY4She9_91NiPFhpTBxFI1jS/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "4(e). The Fundamental Theorem for Gradients",
+                      "link": "https://drive.google.com/file/d/1KO2e8PpdNDCBOWcSdMQfo2Z6_C67KtrD/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "4(f). The Fundamental Theorem for Divergences",
+                      "link": "https://drive.google.com/file/d/1kUy-hU8E7S278JJMMhw1gXzHZkpviiQ2/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "4(g). The Fundamental Theorem for Curls",
+                      "link": "https://drive.google.com/file/d/1nGmxPv7favyyWMDYZqPlZIsp-W4Otdym/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "5(a). The Three-Dimensional Delta Function",
+                      "link": "https://drive.google.com/file/d/1v1gEFXCX95DUwJAcCgcFDsoxDhYe6QKQ/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "5(b). The One Dimensional Dirac Delta Function",
+                      "link": "https://drive.google.com/file/d/1oHExG6jwe2gFxwdTYVqLj9Gx8rAoRHHT/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    },
+                    {
+                      "title": "6. The Theory of Vector Fields",
+                      "link": "https://drive.google.com/file/d/1fCmXVPRQoco4WTXqazTvZbc8AiT-vNwX/view?usp=drivesdk",
+                      "type": "pdf",
+                      "added": "2026-12-17"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "mechanics",
+              "books": [
+                {
+                  "title": "(a) Position Vector in Two Dimensional Plane",
+                  "link": "https://drive.google.com/file/d/1BfPWJFsBAMjrntia4BCZSDuXinTF5-x6/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(b) Velocity and Acceleration in Polar Coordinate",
+                  "link": "https://drive.google.com/file/d/1hXhT85vHm-N_WFLF7CFFq-vljQMoS8cj/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(c) Circular Motion",
+                  "link": "https://drive.google.com/file/d/1lRi8e4KpvbFSqIl_h2dKGrDCcvsuqNkQ/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "a.Newtons law",
+                  "link": "https://drive.google.com/file/d/1JZDZWYUkDPsnHq87XqmyUkU7auBiB5D0/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "b.Pseduo force",
+                  "link": "https://drive.google.com/file/d/1uZ-65m9m8_Hv7NiHyxEbP2I6d0ck6jIp/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "c.Friction",
+                  "link": "https://drive.google.com/file/d/1QBKRLKdOe1klKwknxtUmLXYrjMhjYu4T/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "Classical Mechanics_Sample Material",
+                  "link": "https://drive.google.com/file/d/1la14Cw6Ro3_NW_ZaudrCnEbhlrGe4Nz0/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "d.Free body Diagarm",
+                  "link": "https://drive.google.com/file/d/12STf8GXiDCgiBZbkWd-Q205TyfsWyran/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                }
+              ]
+            },
+            {
+              "name": "modren physics",
+              "books": [
+                {
+                  "title": "1 (a) Basic Definition of Black Body Radiation",
+                  "link": "https://drive.google.com/file/d/1g-Oa_g9ZSfUw_zSSBy6n5rC1B0sy6v6E/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1 (b) Stefans Law and Wiens Displacement Law",
+                  "link": "https://drive.google.com/file/d/17RUmZLTTI925ILTAG3DD4o9R6lQOhmPN/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1 (c) Rayleigh and Jeans Theory",
+                  "link": "https://drive.google.com/file/d/1XwSs3IbRVXtVAQUalFsiMO2GhnfoAD8O/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1 (e) Plancks Theory of Radiation",
+                  "link": "https://drive.google.com/file/d/15WoijbzeKWg9ms6f6v9HawMy4iLnXn7P/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "Quantum Mechanics_Sample Material",
+                  "link": "https://drive.google.com/file/d/1zJA9CAkEcVzFpPdW_eZ5Emst3LVi3lb1/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                }
+              ]
+            },
+            {
+              "name": "nuclear physics",
+              "books": [
+                {
+                  "title": "(a) Liquid Drop Model of Nucleus",
+                  "link": "https://drive.google.com/file/d/1iIT_0qHQ4lQASmKmyiv1CBraJuu4x5DH/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(b) Most Stable Nuclei Among Members of Isobaric Family",
+                  "link": "https://drive.google.com/file/d/1zRVIneNahpG3cZ7FlaahebNnNuBrNYOb/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(c) Mass Parabolas",
+                  "link": "https://drive.google.com/file/d/1ScsriFHSrWIEtWfW7c1bi9MR3spABTTf/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(d) Beta- Decay Stability",
+                  "link": "https://drive.google.com/file/d/1uzqYdNz5tlV8NxgKh6rtJOAes9RXxWig/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(e) Shell Model of Nucleus",
+                  "link": "https://drive.google.com/file/d/1ywtygKMkruLzv1rTU0FbbarpEYtNR6sZ/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(f) Prediction of Angular Momentum and Nuclear Ground Stat",
+                  "link": "https://drive.google.com/file/d/1kaSbm6KO6i46Fvt2VDYGcbKBOMiddC_w/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1a. Basic Nuclear Properties-Introduction",
+                  "link": "https://drive.google.com/file/d/1szauJE9Ru9YV64E_73EguiBWp9w5i4qn/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1b. Size and Density",
+                  "link": "https://drive.google.com/file/d/19uFpyXIegoMpM0za2349FoxDRLDMvLJw/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1c. Spin and Magnetic Moment",
+                  "link": "https://drive.google.com/file/d/1ooxdNpE8P_q8JFVNV3x72nE-rI1rHSYu/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1d. Angular Momentum of Nucleus",
+                  "link": "https://drive.google.com/file/d/1E4sGtJAkZAhAXoGYcVqWG7tvXKUKJO-d/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1e. Stable Nuclei",
+                  "link": "https://drive.google.com/file/d/1LL7xPKD48Epfa0rSedgvP9g5XHm40GzB/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1f. Binding Energy",
+                  "link": "https://drive.google.com/file/d/1-NcFsTUwBxHNXcDFwDGKhzlIGGwouWfE/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "1g. Parity",
+                  "link": "https://drive.google.com/file/d/1DFBhVjnsRcR1t-bpKYvz3gXrsaMtAXgV/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "Nuclear Physics_Sample Material",
+                  "link": "https://drive.google.com/file/d/1pv8mHZyjGZz4igyRzoUZlLT5588V8-N_/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "Nuclear Physics_Sample Material(1)",
+                  "link": "https://drive.google.com/file/d/1jk8yDL4jbwddfZ-PFmfIb7OHzg5jKfnZ/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                }
+              ]
+            },
+            {
+              "name": "SHM",
+              "books": [
+                {
+                  "title": "(a) Description of Simple Harmonic Oscillation",
+                  "link": "https://drive.google.com/file/d/11r6tilPioIJnjdBjs3PD8sIZ8ENhku84/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(b) The Basic Mass Loaded Spring System",
+                  "link": "https://drive.google.com/file/d/1EA-FR1oT5cUrYHJU7BH7r_2L-Sgib5-C/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(c) Simple Pendulum",
+                  "link": "https://drive.google.com/file/d/11y_kmvYlJVCfT9cLLlhilM-hkXB1oLL7/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(d) Compound Pendulum",
+                  "link": "https://drive.google.com/file/d/1EwgrSb9Ohlqe6WrxyPJXQmOVpVkFlXNJ/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "(e) The Torsional Pendulum",
+                  "link": "https://drive.google.com/file/d/1xsl-Vizc84tYNj6A_T6cdlL4pGL_ZYj_/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "Optics_Sample Material",
+                  "link": "https://drive.google.com/file/d/198ntw6DrRe0jq48XQVJHw-wIvpV9MCcz/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "Waves and Oscilations_Sample Material",
+                  "link": "https://drive.google.com/file/d/1aJRmkemGMvvZbr1kVS4vbvQuYJXXjVRU/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                }
+              ]
+            },
+            {
+              "name": "solid state",
+              "books": [
+                {
+                  "title": "1.Space Lattice",
+                  "link": "https://drive.google.com/file/d/14ZunZt42UqXg5kIhzo3QZlgVw9mSHpxT/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                },
+                {
+                  "title": "Solid State_Sample Material",
+                  "link": "https://drive.google.com/file/d/1hltpvEOVp-9ObnbYhE4nENHKg361Gc5_/view?usp=drivesdk",
+                  "type": "pdf",
+                  "added": "2026-12-17"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "GATE",
+          "books": [
+            {
+              "title": "GATE-2008",
+              "link": "https://drive.google.com/file/d/1wnmkAh4ETzgeVlYJdeYHsCSCARWVlmRk/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2009",
+              "link": "https://drive.google.com/file/d/1BQ78Y0jceGoRUrGKyZQMYpaPqFY3EieR/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2010",
+              "link": "https://drive.google.com/file/d/1Mor2cNatJ8fMdbKH9hgBnECY6sEB0mm6/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2011",
+              "link": "https://drive.google.com/file/d/1wXkQl_pybVYsakUEFAf6UOta52LSgaYO/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2012",
+              "link": "https://drive.google.com/file/d/16FkniWJnsY7Eo02NZVcONqa4uad5gvr_/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2013",
+              "link": "https://drive.google.com/file/d/1cxrbICyZZuvii2aHAGLfJjfLJ4bSE7Kn/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2014",
+              "link": "https://drive.google.com/file/d/1kcxxbXkDvGBUYJBha5SVLpeQ1HGSjfnu/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2015",
+              "link": "https://drive.google.com/file/d/1dGegn612sDvryuM6-FMzFLOcLCYZBbqN/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2016",
+              "link": "https://drive.google.com/file/d/1el4cj1WTh-LpqLzB0ivvOQ-148fzBGjb/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2017",
+              "link": "https://drive.google.com/file/d/1TqaGp_AziyiqtajWtuoTd0Sc83-IjB5O/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2018",
+              "link": "https://drive.google.com/file/d/1VGtohGBT0ywtVF1lyjc9Y5Djikc0yOm7/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2019",
+              "link": "https://drive.google.com/file/d/1_YRSWfBImRg7-UlV7ssHGclya5WmWUqd/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2020",
+              "link": "https://drive.google.com/file/d/1bgDe9PgIwR3c72QG0D62-KwIYQicf7B9/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2021",
+              "link": "https://drive.google.com/file/d/1Kd9h2SeTw4U7KpeMn3kNs9AodfSYhH2a/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GATE-2022",
+              "link": "https://drive.google.com/file/d/1uEwRqXOeCUNnUJ5TYGU4-ifCU_p1LY6S/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "GS",
+          "books": [
+            {
+              "title": "career endaevour tifr 2015",
+              "link": "https://drive.google.com/file/d/1S4x6IMa2ExRavcM2aIkJdhrLrzmvE8rD/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2010-QP-PHY",
+              "link": "https://drive.google.com/file/d/1LHeJDIgMBermxw_aNMYZWZHJAY4o199p/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2011_QP_Physics",
+              "link": "https://drive.google.com/file/d/1DqkF2is6chX99JNqO8emp_dtPiZLFID2/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2012_QP_PHY_X",
+              "link": "https://drive.google.com/file/d/13jZi1uo59Vpcty4zHVmb4zpgGwdVXw0a/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2012_QP_PHY_Y",
+              "link": "https://drive.google.com/file/d/186EZOf5MBIMeYcJ3hsBPE_Oygo2HWYF6/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2013_QP_PHY_X",
+              "link": "https://drive.google.com/file/d/1VetcS8WzJS1LzaSXhGABdUMr81KgrsPm/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2013_QP_PHY_Y",
+              "link": "https://drive.google.com/file/d/1Qul-zqxXtD2T6rdPHCVwvr0l7aX5OP1v/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2014_QP_PHY_X",
+              "link": "https://drive.google.com/file/d/192FSGIu12DRPsPyw6wzCtoQplFB_dXmp/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2014_QP_PHY_Y",
+              "link": "https://drive.google.com/file/d/1xJbMhLszGGhzivTPkmh9G5v5T9G5TlUo/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2015_QP_PHY_X",
+              "link": "https://drive.google.com/file/d/1OShxbU4SwiNSxnni9kreccFrIdLrpS3v/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2015_QP_PHY_X(1)",
+              "link": "https://drive.google.com/file/d/10qLxx20ryUMpI9v-u8hUR93saeWh_v1k/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2016_QP_PHY_X",
+              "link": "https://drive.google.com/file/d/1AjpyZKETu6hdIptGapLnFvIJXZOuaxY_/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2016_QP_PHY_Y",
+              "link": "https://drive.google.com/file/d/11MhGgH04jS032AYN7pvFPdRaogK3vbbw/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2017_QP_PHY_X",
+              "link": "https://drive.google.com/file/d/1KXkPK1o_D9yZRXjeyVa9WvtuJgC-XMbk/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2017_QP_PHY_Y",
+              "link": "https://drive.google.com/file/d/1jJPxiqZfCQtNoLGaGEjdA3hnKvoY1lde/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2018_PHY_X",
+              "link": "https://drive.google.com/file/d/1knx76nMTHyYSqdvmcmYvxzNqVAnsDZbU/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2018_PHY_Y",
+              "link": "https://drive.google.com/file/d/18R9bKcpkT4Rpkmzlj68ru2NZ2fr_oEGs/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2019_QP_PHY_IPHD",
+              "link": "https://drive.google.com/file/d/115UzAe0iqHN8zeOdUWXJhpIGYjpnt4fo/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2020_QP_PHY",
+              "link": "https://drive.google.com/file/d/1xxjbXbdbFoix57SrQSX82rhG3ErZHpCC/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2020_QP_PHY ",
+              "link": "https://drive.google.com/file/d/1Dwq29gHM8MUWGZ7qStnEVCf1tXrL0Ia_/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "GS2022_QP_PHY ",
+              "link": "https://drive.google.com/file/d/121UyaSKVAOfeG6VNPUFV35grley-ORNa/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Reference-Books-for-CSIR-NET-JRF-GATE-TIFR-JEST-Examination",
+              "link": "https://drive.google.com/file/d/17rFWfptlLtB73DDXMisp1OPYlL5EbSVU/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "TIFR 2010-2018",
+              "link": "https://drive.google.com/file/d/1wR9A-0aiaCt14tdF17ZUVZeYcAl5cmn4/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "TIFR 2012-2018",
+              "link": "https://drive.google.com/file/d/1nIiTPCl3OzLaVa4uJ75iH6Bu6Hc5fIff/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "TIFR GS-2018 PHY",
+              "link": "https://drive.google.com/file/d/18LaDjipYjQLaimKxoX1Mcp1DNy-s8OBn/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "TIFR phd",
+              "link": "https://drive.google.com/file/d/1MZQIHzzKirWP1MznNi2ZRfKEIBXZ2qMo/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "JAM",
+          "books": [
+            {
+              "title": "Application_for_JAM_2018_19_coaching",
+              "link": "https://drive.google.com/file/d/11U-gPNLBCEa68OdYyCHuTDqroHmiB86y/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Electricity and Magnetism Sample",
+              "link": "https://drive.google.com/file/d/143HQqgXIxd4XulSrD1lIEt265ugyEdkU/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "IIT JAM",
+              "link": "https://drive.google.com/file/d/1PyLiHDR88-6lsuxVvI_jWALa9fNuchRd/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "IIT Jam Career Endaevour",
+              "link": "https://drive.google.com/file/d/1d2dk4rtLsXfeTxFW3Mohem59Uu4YF314/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM 019",
+              "link": "https://drive.google.com/file/d/1IYpEkawP0_6OWBZwaFYNU1aM5VXHVvfs/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM 17",
+              "link": "https://drive.google.com/file/d/1TIBfrq4szJVBTJ0WPOtf_McFCwdpclfC/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM 2014",
+              "link": "https://drive.google.com/file/d/1BVVFAPln56O-YZAFToMuS3L5o7p5dsaq/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM 2015",
+              "link": "https://drive.google.com/file/d/1ja6rp8CUmPbcfCNt2iRGl3knyrLrfIbM/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM 2016",
+              "link": "https://drive.google.com/file/d/1xKKj8DlxQWIPWzLHv42xgrJEfHYW5N5D/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM 2016 Queston Paper with solution",
+              "link": "https://drive.google.com/file/d/1_gtUkUH-tD3PEgodtOwW5y7Xrv05Xjud/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM 2017 syllabus",
+              "link": "https://drive.google.com/file/d/1mvMVLC6qIflJmvLkYapf1-sKJInVekMH/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM 2018 with Solution",
+              "link": "https://drive.google.com/file/d/1zVj43-vpjrtd-s1E1nWKwDMrmOmQxdKe/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Jam 2018.",
+              "link": "https://drive.google.com/file/d/151J2gni1cauiwpmkijlSwPPNrIXOKNZ2/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM 2019 syllabus",
+              "link": "https://drive.google.com/file/d/1bN6n6bYUtOA2KI4Bl2Z5u3QcfhhVOT4_/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM 2020",
+              "link": "https://drive.google.com/file/d/1GcVnvEWm7TrleyI0LrN17wnqok5ZLcQz/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM model",
+              "link": "https://drive.google.com/file/d/1ucN-Cu-5N1iH2u58HisvsaI3AgagM3Uf/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Jam Modern Physics 2005-2018",
+              "link": "https://drive.google.com/file/d/1vgf3GcfE5slJxthq1mTF46k4AGh6i33g/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM Physics - Study Plan Eduncle (Preparation In 6 Months)",
+              "link": "https://drive.google.com/file/d/1SZYJWMHRmN1cmdIfFRzDnjxv_Vo-0IsY/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM subject wise paper-2005-2018",
+              "link": "https://drive.google.com/file/d/1zUFM27hUscVqm4RoSUL0qvCGwF725rPN/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM Test Paper Sample",
+              "link": "https://drive.google.com/file/d/16DcY8Df02k8CYnAMXszu8G1SPLyqR4bB/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM Test Paper Sample-Solution",
+              "link": "https://drive.google.com/file/d/1GwzPvoteUmGP89Pzap-rzMAxx17zqpVK/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM theory",
+              "link": "https://drive.google.com/file/d/1vS0mh7a4-bGJmUHB2trbxmUyo1sYqbDi/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM year wisepaper-2005-2018",
+              "link": "https://drive.google.com/file/d/19d097mchrbLvECVWJaRB-f-EOc51OcJA/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JAM-2019_Brochure",
+              "link": "https://drive.google.com/file/d/1LJ7zvhu2BJU0G5QiTnmhvgZjsPc8A6NZ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Jam-qn-paper-2005-2018",
+              "link": "https://drive.google.com/file/d/1NdLqFKzKFjwetNBImCYONc7qQDwBUVIn/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Jam-qn-paper-2005-2018 .",
+              "link": "https://drive.google.com/file/d/1O4_vpMgdk-54o8y-Wpfld6qtQes6DMrz/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Jam-questions-paper-2005-2018",
+              "link": "https://drive.google.com/file/d/1b7p0dYgpP4qqH1KbN0HqZEc9o3ZVwf6E/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PH 2013",
+              "link": "https://drive.google.com/file/d/1yibfWsdvM6VW5n-CWjKivXQGtowMiAcU/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PH-A-JAM-2017 ANS KEY",
+              "link": "https://drive.google.com/file/d/1UeI05zI2KeSBkWJwBNfkbS57bpOBJfyO/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PH-JAM-2016",
+              "link": "https://drive.google.com/file/d/1muWXadZ90UutUWxYDobpaHibyJPUbbrc/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PH-JAM-2017",
+              "link": "https://drive.google.com/file/d/1z4X0usOvhKLykysMlj7tAYKLA2FHCwKx/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "PH-JAM-2018",
+              "link": "https://drive.google.com/file/d/1MrdjDv5kyGdrEeZIT64ldNytD990erjS/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "JEST",
+          "books": [
+            {
+              "title": "1. Mathematical Physics JEST 2012-2017",
+              "link": "https://drive.google.com/file/d/1h9OpNRvzUUf2Y0e1_5ZRYV4aO4wYYXUr/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "1.Content_Mathematical Physics",
+              "link": "https://drive.google.com/file/d/1kxfbSVhI_j55D6XRPG0Q4WxbFPUjdncC/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "10. Optics  JEST 2012-2017",
+              "link": "https://drive.google.com/file/d/1zX9a3dtShkOGEl84cDQQANBRIjOztWcc/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "2. Classical Mechanics JEST 2012-2017",
+              "link": "https://drive.google.com/file/d/1zObb_dYanB0bLoBgWLAVh5OKw2EbAgAm/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "2.Content_ Mechanics",
+              "link": "https://drive.google.com/file/d/1A9dIbuBGxZdEN2rUziT2CaV6RG8Gk6iF/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "3. Electromagnetic Theory JEST 2012-2017",
+              "link": "https://drive.google.com/file/d/1i9XaUdLBxDPyrJw8rBzLBtnKT483giCq/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "3. Electromagnetic Theory JEST 2012-2017-1",
+              "link": "https://drive.google.com/file/d/1sVevmgfz8oQjD2c5ePtmJi0p38pgaLIu/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "3.Content_Waves and Optics",
+              "link": "https://drive.google.com/file/d/1wrNT0KEAV_CbWtCmtx07RtuU_65YBZ0t/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "4. JEST Question Paper 2015",
+              "link": "https://drive.google.com/file/d/1Ar-tbsMBm5t9jOOipM6gh3QJeGjABAIp/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "4. Quantum Mechanics JEST 2012-2017",
+              "link": "https://drive.google.com/file/d/1vuc2XeTVMapcOSKvoQ0Yax7BggQUNcqJ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "4.Content_Electricity and Magnetism",
+              "link": "https://drive.google.com/file/d/19xZqV2Zdjyvgv1wXNLiahP8nebSCjcqv/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "5. Thermodynamics JEST 2012-2017",
+              "link": "https://drive.google.com/file/d/19LhcV1Zok9r9MaAJekEHL9XFQ88ZAGWm/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "5.Content_Thermal and Statmech",
+              "link": "https://drive.google.com/file/d/1a2NZLO9u3qLKhk5P0DYkEnLKZ8uh5zGH/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "6. Electronics JEST 2012-2017",
+              "link": "https://drive.google.com/file/d/1WJyT9EZIVcwfvCA6trKulG1Af9w5TXuq/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "6.Content_Modern Physics",
+              "link": "https://drive.google.com/file/d/1aiYk6_cvoVWHMfEMo9KVe7i81q9r70Ew/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "7. Solid State Physics",
+              "link": "https://drive.google.com/file/d/14VA1OHhu9I8nJQmfrX9E57VHbMVJpgHC/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "7.Content_Electronics and Solid State Physics - Copy",
+              "link": "https://drive.google.com/file/d/1WUpTfH3dbi3ifrAmYSW838tPgxla7u6q/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "8. Atomic and Molecular Physics JEST 2012-2017",
+              "link": "https://drive.google.com/file/d/1TzI4kSgxezI_8qZV_Jf34wwSOxs26-L7/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "9. Nuclear JEST 2012-2017",
+              "link": "https://drive.google.com/file/d/1iRjazWNj4n2JpTy_FbPInRqS3Ho9F8s0/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JEST  2022",
+              "link": "https://drive.google.com/file/d/16NdfKDvLLRYAP__9a-OlhFEUgigr0QBJ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Jest 2012.",
+              "link": "https://drive.google.com/file/d/1y1eND6NuaeoE2jcjsy2Rk-GnwirmlZb6/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JEST 2013.",
+              "link": "https://drive.google.com/file/d/1dzWmmM28Dk0W4A-8Pw41DI9YZxOyEC58/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JEST 2014.",
+              "link": "https://drive.google.com/file/d/1kq3paO0Le5b09yd03p-TMXjGcYY_oL8H/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JEST 2016.",
+              "link": "https://drive.google.com/file/d/1LopY4cWG0v3jJock0i0Aoqxx3wc4uqA-/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JEST 2017",
+              "link": "https://drive.google.com/file/d/1rbp-K6rjx-wz_1LsjC-nY7Us2j_XY0vg/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JEST 2017.",
+              "link": "https://drive.google.com/file/d/1wsMW_NHBVZs9Jzf_5BINFI2jAMtrnXme/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JEST 2019 Solution",
+              "link": "https://drive.google.com/file/d/1kyczz9LcCCchzt9xKcBBCYAA1R148So7/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JEST 2020 Queston Paper",
+              "link": "https://drive.google.com/file/d/13pU651egMBE4PxUc3y1E_J28eP4HGZQT/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Jest sample2017",
+              "link": "https://drive.google.com/file/d/1zxppBcicXBzdA4YP6obPB5-rrqq3HZkJ/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Jest-2012-2016-merged",
+              "link": "https://drive.google.com/file/d/1n0_KbJTyvHk_iJwfTrV5DRjNgzTDRR3q/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "Jest-questions-paper-2012-2018",
+              "link": "https://drive.google.com/file/d/1d1DhaKpa3hmFBlYOe9RBl1ef2bB--Pzu/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JEST-Syllabus2019",
+              "link": "https://drive.google.com/file/d/1tpUIc31n3klMsfKz_oluy_S0kaATxyyl/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JEST2012-2016 sub wise",
+              "link": "https://drive.google.com/file/d/15QxUWL7rwMUKv5BVhnNA47Qx8pNfm8FH/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "JEST2012-2018",
+              "link": "https://drive.google.com/file/d/1sDoyd_WFrANcfb9LUXhne8Hnu-C0pDgB/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "syllabus_for_JEST2017",
+              "link": "https://drive.google.com/file/d/1GT-RMWUOuLnsze2C-V4BWBIGmYO_raxW/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "name": "NET",
+          "books": [
+            {
+              "title": "NET_DEC-2012",
+              "link": "https://drive.google.com/file/d/1N2ozjEENojhocW9DzvDoHbYeitpeGjd6/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_DEC-2013",
+              "link": "https://drive.google.com/file/d/1IKxjqgMUn1-6JU_3sXXg9LH-8KWMR2Li/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_DEC-2014",
+              "link": "https://drive.google.com/file/d/1cFfXWypukFfXN9VZIeS0MRofQosEl-Ep/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_DEC-2015",
+              "link": "https://drive.google.com/file/d/1TTq_-yA_X0-zRt_mdYoA32JY5JV5XAgM/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_DEC-2016",
+              "link": "https://drive.google.com/file/d/1Gdr_ds8ezx5Bk27EMdkQJmPkDars2H2E/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_DEC-2017",
+              "link": "https://drive.google.com/file/d/1S4lLbmLocpSCIptKWPLGE--66s2TPQjn/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_DEC-2018",
+              "link": "https://drive.google.com/file/d/1jiYmWh_LA7AnPbvNcbp9A5p3wCtEUHH8/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_DEC-2019",
+              "link": "https://drive.google.com/file/d/1pNjJy4aK4lEW0avlzQp8Fk2s7sjPhwOG/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_Feb-2022",
+              "link": "https://drive.google.com/file/d/1WDp57Xol6t6RMWKjSKy3LEkbl9EytGQ6/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_FEB-2022",
+              "link": "https://drive.google.com/file/d/1j3qccOBJBQ13Od4K1Q9TmE5SsylyvgPe/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_JUN-2013",
+              "link": "https://drive.google.com/file/d/1MA71V6A0hy7xYHeB-gEg99KNt8zmzi-4/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_JUN-2014",
+              "link": "https://drive.google.com/file/d/1tZJ5GwLyhwn4TlhzfQrWsBkUlscF5t0h/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_JUN-2015",
+              "link": "https://drive.google.com/file/d/1iJOian2QGdstMa1A4ideNJnlXE4aoHX6/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_JUN-2016",
+              "link": "https://drive.google.com/file/d/1opDPN7c5E4XNaJAX941HvXyYpKcu4R-X/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_JUN-2017",
+              "link": "https://drive.google.com/file/d/19JYfphbMBP3Ri70LvNI71XW4s-wKMbaP/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_JUN-2018",
+              "link": "https://drive.google.com/file/d/1RuTLO9Ahq3kq-1reidgB5MDOxR01Rhzq/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_JUN-2019",
+              "link": "https://drive.google.com/file/d/1mFN_MFnW6xrXmYAmULEzhM1ZugtkF7gS/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            },
+            {
+              "title": "NET_NOV-2020",
+              "link": "https://drive.google.com/file/d/1RubFsgZhN_b92RpiFxQPv-sZb6BQ06S9/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-17"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Miscellaneous",
       "books": [
         {
@@ -627,18 +2528,6 @@
         {
           "title": "Origin and evolution of life on erath",
           "link": "https://drive.google.com/file/d/1UHHXUBbhmbYTDCKwHbzrwzqdTCqk9ZSK/view?usp=drivesdk",
-          "type": "pdf",
-          "added": "2026-12-17"
-        },
-        {
-          "title": "parliament-questions-contacts-16-jan-2017",
-          "link": "https://drive.google.com/file/d/1H_LetnAoDxUHQFSAYPTDE59xJ2_DobrX/view?usp=drivesdk",
-          "type": "pdf",
-          "added": "2026-12-17"
-        },
-        {
-          "title": "PDF",
-          "link": "https://drive.google.com/file/d/1PQ-A6s1uDHOByKTV-OX5VjZzFRbfkw74/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
