@@ -3,18 +3,16 @@
     {
       "name": "Physics",
       "books": [
-        { "title": "Astronomical_Python_An_introduction", "link": "https://drive.google.com/file/d/16T1g3dHHPjWoeqhY1uu7EKKdoxl57Uyw/view?usp=sharing" },
-        { "title": "Galactic_Astronomy_Binney_Merrifield", "link": "https://drive.google.com/file/d/1F24IbupHDLWCrcT6p6R_uGSqhPv0i4U5/view?usp=drive_link" },
-        { "title": "fdfdsf", "link": "https://drive.google.com/file/d/16T1g3dHHPjWoeqhY1uu7EKKdoxl57Uyw/view?usp=sharing" },
-        { "title": "dfdff", "link": "https://drive.google.com/file/d/1F24IbupHDLWCrcT6p6R_uGSqhPv0i4U5/view?usp=drive_link" },
-        { "title": "ffgfdggfgfg", "link": "https://drive.google.com/file/d/16T1g3dHHPjWoeqhY1uu7EKKdoxl57Uyw/view?usp=sharing" },
-        { "title": "ghgghhhhg", "link": "https://drive.google.com/file/d/1F24IbupHDLWCrcT6p6R_uGSqhPv0i4U5/view?usp=drive_link" }
+        { "title": "Example Physics Book", "link": "https://drive.google.com/file/d/ID1/view", "type": "pdf", "added": "2026-11-02" },
+        { "title": "My Physics Notes", "link": "https://drive.google.com/file/d/ID2/view", "type": "slides", "added": "2026-12-12" },
+        { "title": "Optics Lab Manual", "link": "https://drive.google.com/file/d/ID3/view", "type": "doc", "added": "2026-10-20" }
       ]
     },
     {
-      "name": "Python",
+      "name": "Mathematics",
       "books": [
-        { "title": "RADIATIVE PROCESSES", "link": "https://drive.google.com/file/d/1WLW5_cgdqj1620D3A_iToqmfGpUgYDpt/view?usp=drive_link" }
+        { "title": "Example Maths Book", "link": "https://drive.google.com/file/d/ID4/view", "type": "pdf", "added": "2026-09-15" },
+        { "title": "Calculus Revision Slides", "link": "https://drive.google.com/file/d/ID5/view", "type": "slides", "added": "2026-12-15" }
       ]
     }
   ]
