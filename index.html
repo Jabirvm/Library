@@ -74,6 +74,10 @@ dialog h3{margin:0 0 6px;font-size:1.2rem;overflow-wrap:anywhere}
 dialog p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
 .acts{display:flex;gap:8px;flex-wrap:wrap}
 .acts a{padding:9px 16px;border-radius:6px;background:var(--on);color:var(--on-text);text-decoration:none}
+.sub{margin:22px 0 0 14px;padding-left:14px;border-left:3px solid var(--line)}
+.shelf.sub h2{font-size:1rem}
+.linkbtn{all:unset;cursor:pointer;color:var(--muted);text-decoration:underline;font-size:.9rem}
+.linkbtn:focus-visible{outline:3px solid #e0a43a;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -82,6 +86,7 @@ dialog p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
     <div>
       <h1>My Library</h1>
       <p class="count" id="count"></p>
+      <button id="refresh" class="linkbtn" type="button">Check for new books</button>
     </div>
     <div class="tools">
       <input id="q" type="search" placeholder="Search ( / )" aria-label="Search books">
@@ -131,10 +136,22 @@ function sorted(books){
     : x.title.localeCompare(y.title));
 }
 function mk(tag, text, cls){ const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+function walk(node, path){
+  const p = path.concat(node.name);
+  (node.books || []).forEach(b => { b._shelf = p.join(' / '); });
+  (node.shelves || []).forEach(s => walk(s, p));
+}
+function flat(node){ return [].concat(node.books || [], ...(node.shelves || []).map(flat)); }
+function prune(node, term, okT, hit){
+  const h = hit || (!!term && node.name.toLowerCase().includes(term));
+  const books = (node.books || []).filter(b => okT(b) && (!term || h || b.title.toLowerCase().includes(term)));
+  const shelves = (node.shelves || []).map(s => prune(s, term, okT, h)).filter(Boolean);
+  return books.length || shelves.length ? { name: node.name, books, shelves } : null;
+}
 
-function pullOut(b, shelf){
+function pullOut(b){
   pull.replaceChildren();
-  const meta = [shelf, TYPES[b.type], b.added && 'added ' + b.added].filter(Boolean).join(', ');
+  const meta = [b._shelf, TYPES[b.type], b.added && 'added ' + b.added].filter(Boolean).join(', ');
   const open = mk('a', 'Open book');
   open.href = b.link; open.target = '_blank'; open.rel = 'noopener noreferrer';
   open.addEventListener('click', () => { opened(b.link); pull.close(); });
@@ -150,7 +167,7 @@ function pullOut(b, shelf){
   pull.showModal();
 }
 
-function bookEl(b, mode, shelf){
+function bookEl(b, mode){
   const a = mk('a', b.title);
   a.href = b.link; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.title = b.title;
   if (mode === 'shelves'){
@@ -161,7 +178,7 @@ function bookEl(b, mode, shelf){
     a.style.background = 'hsl(' + (h % 360) + ' 32% var(--spine-l))';
     a.addEventListener('click', e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey){ opened(b.link); return; }
-      e.preventDefault(); pullOut(b, shelf);
+      e.preventDefault(); pullOut(b);
     });
   } else {
     a.addEventListener('click', () => opened(b.link));
@@ -169,12 +186,12 @@ function bookEl(b, mode, shelf){
   return a;
 }
 
-function body(books, shelf){
+function body(books){
   if (view === 'list'){
     const ul = mk('ul', '', 'list');
     books.forEach(b => {
       const li = document.createElement('li');
-      li.append(bookEl(b, 'list', shelf));
+      li.append(bookEl(b, 'list'));
       if (TYPES[b.type]) li.append(mk('span', TYPES[b.type], 'tag'));
       if (isNew(b)) li.append(mk('span', 'New', 'tag newtag'));
       const st = mk('button', favs.includes(b.link) ? '★' : '☆', 'star');
@@ -188,32 +205,41 @@ function body(books, shelf){
     return ul;
   }
   const row = mk('div', '', 'row');
-  books.forEach(b => row.append(bookEl(b, 'shelves', shelf)));
+  books.forEach(b => row.append(bookEl(b, 'shelves')));
   return row;
 }
 
-function shelfEl(name, books, id, forceOpen){
-  const sec = mk('section', '', 'shelf'); sec.id = id;
-  const open = forceOpen || !collapsed[name];
+function shelfEl(node, path, id, forceOpen){
+  const key = path.join('/');
+  const sec = mk('section', '', 'shelf' + (path.length > 1 ? ' sub' : ''));
+  if (id) sec.id = id;
+  const open = forceOpen || !collapsed[key];
+  const n = flat(node).length;
   const btn = mk('button');
   btn.type = 'button';
   btn.setAttribute('aria-expanded', String(open));
-  btn.append(mk('span', '▾', 'caret'), name,
-    mk('small', books.length + (books.length === 1 ? ' book' : ' books')));
-  btn.addEventListener('click', () => { collapsed[name] = open; store.set('lib.collapsed', collapsed); render(); });
+  btn.append(mk('span', '▾', 'caret'), node.name, mk('small', n + (n === 1 ? ' book' : ' books')));
+  btn.addEventListener('click', () => { collapsed[key] = open; store.set('lib.collapsed', collapsed); render(); });
   const h2 = document.createElement('h2'); h2.append(btn); sec.append(h2);
-  if (open) sec.append(body(books, name));
+  if (open){
+    const direct = node.keep ? node.books : sorted(node.books || []);
+    if (direct.length) sec.append(body(direct));
+    (node.shelves || []).forEach(s => sec.append(shelfEl(s, path.concat(s.name), null, forceOpen)));
+  }
   return sec;
 }
 
 function render(){
   const term = q.value.trim().toLowerCase();
-  const all = data.shelves.flatMap(s => s.books || []);
+  const all = data.shelves.flatMap(flat);
   const present = Object.keys(TYPES).filter(t => all.some(b => b.type === t));
   if (tf !== 'all' && !present.includes(tf)) tf = 'all';
   const okT = b => tf === 'all' || b.type === tf;
 
-  document.getElementById('count').textContent = all.length + ' books on ' + data.shelves.length + ' shelves';
+  let info = all.length + ' books on ' + data.shelves.length + ' shelves';
+  const d = new Date(data.updated || '');
+  if (!isNaN(d)) info += ', updated ' + d.toLocaleDateString(undefined, { day:'numeric', month:'short', year:'numeric' });
+  document.getElementById('count').textContent = info;
   ['Shelves', 'List'].forEach(n =>
     document.getElementById('v' + n).setAttribute('aria-pressed', String(view === n.toLowerCase())));
   sortEl.value = sort;
@@ -233,17 +259,16 @@ function render(){
   if (!term){
     const byLink = new Map(all.map(b => [b.link, b]));
     const fav = favs.map(l => byLink.get(l)).filter(b => b && okT(b));
-    if (fav.length){ shown++; root.append(shelfEl('Favorites', sorted(fav), 'shelf-fav')); }
+    if (fav.length){ shown++; root.append(shelfEl({ name:'Favorites', books:fav }, ['Favorites'], 'shelf-fav')); }
     const rec = recent.map(l => byLink.get(l)).filter(b => b && okT(b));
-    if (rec.length){ shown++; root.append(shelfEl('Recently opened', rec, 'shelf-recent')); }
+    if (rec.length){ shown++; root.append(shelfEl({ name:'Recently opened', books:rec, keep:true }, ['Recently opened'], 'shelf-recent')); }
   }
   data.shelves.forEach((s, i) => {
-    const books = (s.books || []).filter(b => okT(b) &&
-      (!term || b.title.toLowerCase().includes(term) || s.name.toLowerCase().includes(term)));
-    if (!books.length) return;
+    const node = prune(s, term, okT, false);
+    if (!node) return;
     shown++;
     const id = 'shelf-' + i;
-    root.append(shelfEl(s.name, sorted(books), id, !!term));
+    root.append(shelfEl(node, [s.name], id, !!term));
     const c = mk('button', s.name); c.type = 'button';
     c.addEventListener('click', () => {
       if (collapsed[s.name]){ collapsed[s.name] = false; store.set('lib.collapsed', collapsed); render(); }
@@ -256,7 +281,7 @@ function render(){
 
 fetch('books.json', { cache: 'no-cache' })
   .then(r => { if (!r.ok) throw new Error('books.json not found'); return r.json(); })
-  .then(j => { data = j; render(); })
+  .then(j => { data = j; data.shelves.forEach(s => walk(s, [])); render(); })
   .catch(e => {
     root.replaceChildren(mk('p', 'Could not load books.json (' + e.message + '). Check that it sits next to index.html and is valid JSON.', 'err'));
   });
@@ -269,6 +294,15 @@ document.getElementById('theme').addEventListener('click', () => {
   const el = document.documentElement;
   const dark = el.dataset.theme ? el.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
   el.dataset.theme = dark ? 'light' : 'dark';
+});
+document.getElementById('refresh').addEventListener('click', () => {
+  const m = location.hostname.match(/^([^.]+)\.github\.io$/);
+  const repo = location.pathname.split('/')[1];
+  if (m && repo){
+    window.open('https://github.com/' + m[1] + '/' + repo + '/actions/workflows/update-index.yml', '_blank', 'noopener');
+  } else {
+    alert('Open your repository on GitHub, go to Actions, choose "Update library index" and press Run workflow.');
+  }
 });
 window.addEventListener('focus', () => { if (!q.value && !pull.open) render(); });
 document.addEventListener('keydown', e => {

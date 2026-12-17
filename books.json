@@ -1,11 +1,25 @@
 {
+  "updated": "2026-12-18T09:00:00Z",
   "shelves": [
+    {
+      "name": "Exam",
+      "shelves": [
+        { "name": "GATE", "books": [
+          { "title": "GATE Previous Year Papers", "link": "https://drive.google.com/file/d/ID6/view", "type": "pdf", "added": "2026-12-14" },
+          { "title": "GATE Formula Sheet", "link": "https://drive.google.com/file/d/ID7/view", "type": "pdf", "added": "2026-10-01" } ] },
+        { "name": "JEE", "shelves": [
+          { "name": "Physics", "books": [
+            { "title": "JEE Physics Mechanics Notes", "link": "https://drive.google.com/file/d/ID8/view", "type": "slides", "added": "2026-11-20" } ] } ],
+          "books": [ { "title": "JEE Main Syllabus", "link": "https://drive.google.com/file/d/ID9/view", "type": "pdf", "added": "2026-09-05" } ] },
+        { "name": "NET", "books": [
+          { "title": "NET Paper 1 Guide", "link": "https://drive.google.com/file/d/ID10/view", "type": "epub", "added": "2026-08-12" } ] }
+      ]
+    },
     {
       "name": "Physics",
       "books": [
         { "title": "Example Physics Book", "link": "https://drive.google.com/file/d/ID1/view", "type": "pdf", "added": "2026-11-02" },
-        { "title": "My Physics Notes", "link": "https://drive.google.com/file/d/ID2/view", "type": "slides", "added": "2026-12-12" },
-        { "title": "Optics Lab Manual", "link": "https://drive.google.com/file/d/ID3/view", "type": "doc", "added": "2026-10-20" }
+        { "title": "My Physics Notes", "link": "https://drive.google.com/file/d/ID2/view", "type": "slides", "added": "2026-12-12" }
       ]
     },
     {
