@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Book Shelf</title>
+<title>My Library</title>
 <style>
 :root{
   --wall:#dde5e0; --ink:#1d2b27; --muted:#55645f; --plank:#8b5e3c; --plank-edge:#6d4528;
@@ -41,8 +41,9 @@ button[aria-pressed="true"]{background:var(--on);color:var(--on-text);border-col
 .caret{display:inline-block;width:.8em;transition:transform .15s;color:var(--muted)}
 button[aria-expanded="false"] .caret{transform:rotate(-90deg)}
 .shelf h2 small{color:var(--muted);font-weight:400;font-size:.95rem}
-.row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:3px;padding:0 10px;min-height:60px;
-  border-bottom:14px solid var(--plank);box-shadow:0 5px 0 var(--plank-edge)}
+/* every wrapped line is exactly 232px tall, followed by a 20px gap that holds its plank */
+.row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:20px 3px;padding:0 10px 20px;
+  background:repeating-linear-gradient(to bottom,transparent 0 232px,var(--plank) 232px 246px,var(--plank-edge) 246px 252px)}
 .spine{display:block;flex:none;text-decoration:none;color:var(--spine-text);
   writing-mode:vertical-rl;padding:12px 4px;font-size:.86rem;font-weight:600;
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
@@ -104,7 +105,7 @@ dialog p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
 <div class="wrap">
   <header>
     <div>
-      <h1>Book Shelf</h1>
+      <h1>My Library</h1>
       <p class="count" id="count"></p>
       <button id="refresh" class="linkbtn" type="button">Check for new books</button>
     </div>
@@ -200,7 +201,9 @@ function bookEl(b, mode){
     const h = hash(b.title);
     a.className = 'spine' + (isNew(b) ? ' new' : '');
     a.style.width = (34 + h % 17) + 'px';
-    a.style.height = (150 + (h >> 4) % 70) + 'px';
+    const ht = 150 + (h >> 4) % 70;
+    a.style.height = ht + 'px';
+    a.style.marginTop = (232 - ht) + 'px';
     a.style.background = 'hsl(' + (h % 360) + ' 32% var(--spine-l))';
     a.addEventListener('click', e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey){ opened(b.link); return; }
