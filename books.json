@@ -1,32 +1,327 @@
 {
-  "updated": "2026-12-18T09:00:00Z",
+  "updated": "2026-12-17T19:47:14Z",
   "shelves": [
     {
-      "name": "Exam",
-      "shelves": [
-        { "name": "GATE", "books": [
-          { "title": "GATE Previous Year Papers", "link": "https://drive.google.com/file/d/ID6/view", "type": "pdf", "added": "2026-12-14" },
-          { "title": "GATE Formula Sheet", "link": "https://drive.google.com/file/d/ID7/view", "type": "pdf", "added": "2026-10-01" } ] },
-        { "name": "JEE", "shelves": [
-          { "name": "Physics", "books": [
-            { "title": "JEE Physics Mechanics Notes", "link": "https://drive.google.com/file/d/ID8/view", "type": "slides", "added": "2026-11-20" } ] } ],
-          "books": [ { "title": "JEE Main Syllabus", "link": "https://drive.google.com/file/d/ID9/view", "type": "pdf", "added": "2026-09-05" } ] },
-        { "name": "NET", "books": [
-          { "title": "NET Paper 1 Guide", "link": "https://drive.google.com/file/d/ID10/view", "type": "epub", "added": "2026-08-12" } ] }
-      ]
-    },
-    {
-      "name": "Physics",
+      "name": "Miscellaneous",
       "books": [
-        { "title": "Example Physics Book", "link": "https://drive.google.com/file/d/ID1/view", "type": "pdf", "added": "2026-11-02" },
-        { "title": "My Physics Notes", "link": "https://drive.google.com/file/d/ID2/view", "type": "slides", "added": "2026-12-12" }
-      ]
-    },
-    {
-      "name": "Mathematics",
-      "books": [
-        { "title": "Example Maths Book", "link": "https://drive.google.com/file/d/ID4/view", "type": "pdf", "added": "2026-09-15" },
-        { "title": "Calculus Revision Slides", "link": "https://drive.google.com/file/d/ID5/view", "type": "slides", "added": "2026-12-15" }
+        {
+          "title": "advanced-physicsprize2019",
+          "link": "https://drive.google.com/file/d/1oHsX_MD_Og9--b7xIvoQpZCynJSmqmEr/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Alma discovery of dust belt arnd prxma centauri",
+          "link": "https://drive.google.com/file/d/1f0QqI75KDfo8rwTwRsfwHAZastSr-v4O/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "ANTIMATTER PROPULSION for interstellar travel.",
+          "link": "https://drive.google.com/file/d/15ghDNkWmNovTv3Hcy4wxNGFUxC5b_bqE/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Asteroid mission NASA",
+          "link": "https://drive.google.com/file/d/1rVqDmvErkzaxuDQGJe8kVEERJ3XWewuh/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "astronaut _FAQ",
+          "link": "https://drive.google.com/file/d/1jxlbamIDnBHp90ceuddzu5FGvtB9W6Rx/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Astrophotography!",
+          "link": "https://drive.google.com/file/d/1oRQF_KvACaUNhiHK0flhF0rr6PDnCce7/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "astrophys",
+          "link": "https://drive.google.com/file/d/1escWmXOBhJhNr2cZqrf4QkQR5CWTBK5t/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "BH entropy and soft hair",
+          "link": "https://drive.google.com/file/d/1SUt805P_I9NpJs4BjOql_SBZVyqSAygN/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "BH math NASA",
+          "link": "https://drive.google.com/file/d/1u4bi50h9pb-e-gA2NTsDCpiNIycMKCMP/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "BH_lecturenotes",
+          "link": "https://drive.google.com/file/d/1me4Frm39VRgNsflPsIiE0Z23GrzBmYFt/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Big bang",
+          "link": "https://drive.google.com/file/d/19v7RUl1j49PWgpcIOgswvi8IwiEpaVfT/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Big bang theory of early universe",
+          "link": "https://drive.google.com/file/d/13G5DExjBQ8oI_44-pXq737Sshsemeclq/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "BigBangTheory",
+          "link": "https://drive.google.com/file/d/15lX2RscXiOtYWHr7fqQjAjVm0NeF4UUL/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Black hole theory",
+          "link": "https://drive.google.com/file/d/1jeMES41gDBsoeeuwVDaLihQXuL769mlW/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Chandra shekar limit",
+          "link": "https://drive.google.com/file/d/1LIUz_LsukPZI8usTHIaLmPJlC39lsxyy/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Chandrayaan-1",
+          "link": "https://drive.google.com/file/d/1eBwp8uV1EDCnK0Ry_-xCQ0E-urx6sX3A/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Chromosphere - Wikipedia",
+          "link": "https://drive.google.com/file/d/19S_o8IXP-qdxxqpRZt1ovrQAKHO-QBRZ/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Cosmic Censorship",
+          "link": "https://drive.google.com/file/d/1t0EgBd73d2iIj4zjZrPZA2Eho8HLPmx8/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "ECG sudarshan",
+          "link": "https://drive.google.com/file/d/1Y47iJmv5EEulAry3VKUEyjVFpWneKyxc/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "EPR paradox",
+          "link": "https://drive.google.com/file/d/122uGXa84AjnJNh0OJEMO_ys86brxZoZM/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Estimation of size and mass of BH",
+          "link": "https://drive.google.com/file/d/1CEkd3eHBzoXBlCBU3TQRk4cSXA_k139_/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Eta Aquariids - Wikipedia",
+          "link": "https://drive.google.com/file/d/1Ij9qiRPDmXlbNzgj_uMa4z6cTkt8kpsz/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Evolutionof universe",
+          "link": "https://drive.google.com/file/d/1HHcMeyjR0cnhF6nxqkIX4BueOBUZmLnl/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "exploring BH",
+          "link": "https://drive.google.com/file/d/1iz5O0U-EGhsvI7pykszAN3zyhr_9qa9r/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "From big bang to bigbounce",
+          "link": "https://drive.google.com/file/d/1ahq4YafjOzq8bTKjpf60d87i5qEtr7O7/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Galaxy paper cutting",
+          "link": "https://drive.google.com/file/d/17IqL9N9mmsZ0Ip8qkmKYJvDlCTc0olmV/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "ISRO future missions",
+          "link": "https://drive.google.com/file/d/1U9JM7c-YaPaayUxYSyYIZLByM4y_nlK_/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "ligo GW",
+          "link": "https://drive.google.com/file/d/1logN_CnL6zyT4CEMHNBu4dXQj8MpqNAs/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Lock and key paradox",
+          "link": "https://drive.google.com/file/d/1A8dL2Kz_OyTAW0moQ2MoUHUR9dXUPY39/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "M theory model of big crunch & big bang",
+          "link": "https://drive.google.com/file/d/1QwxAfDAYSS6ZLJZppbd5QmjrRHaXEtQ0/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Mass of a stellar BH",
+          "link": "https://drive.google.com/file/d/1-eo1Inaer9_eO5AmVLNrpSLvnUMA47eX/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Misconceptions abt big bang",
+          "link": "https://drive.google.com/file/d/1ir2rHjBmLC0p9G-_A6eCgxU7xtKeukrz/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Multiverse theory",
+          "link": "https://drive.google.com/file/d/1gkomhdpaCpOaxDZNcHosMLVm7G-apWHR/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Once and future moon",
+          "link": "https://drive.google.com/file/d/1TtFL3himQXmfOnREsBPnBqckPT-JYPcb/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Origin and evolution of life on erath",
+          "link": "https://drive.google.com/file/d/1UHHXUBbhmbYTDCKwHbzrwzqdTCqk9ZSK/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "parliament-questions-contacts-16-jan-2017",
+          "link": "https://drive.google.com/file/d/1H_LetnAoDxUHQFSAYPTDE59xJ2_DobrX/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "PDF",
+          "link": "https://drive.google.com/file/d/1PQ-A6s1uDHOByKTV-OX5VjZzFRbfkw74/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Planetary satellites",
+          "link": "https://drive.google.com/file/d/1g7_2A-z9pXupHs_yZsUMJVrFQ0AmB5Zk/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "PSLV C 43",
+          "link": "https://drive.google.com/file/d/1ApNEndzhaXqPFG0ZKOqB9VMk489xRplD/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "PSLV-C44 Broucher",
+          "link": "https://drive.google.com/file/d/1AN1-rYb6weyckjCG-e4UmZ2ZU6pacYVF/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "sagan-carl",
+          "link": "https://drive.google.com/file/d/1Iu2fYdpkBRX6-tw15RnPJLbufglERMfS/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Solar prominence - Wikipedia",
+          "link": "https://drive.google.com/file/d/1_89MkRlel6yWv_KG0HDast4Y3rHYBg8z/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "SpaceCareers_SpaceAwareness_Booklet_red",
+          "link": "https://drive.google.com/file/d/1W5Uw5Ihjx4E0YVmTOK2qQ7CScpSyRVGM/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Star_temperatures",
+          "link": "https://docs.google.com/presentation/d/1b4XipnufoSkfwRYlX8owI6A8Ed03uE_i/edit?usp=drivesdk&ouid=114106659366489921147&rtpof=true&sd=true",
+          "type": "slides",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Steady state theory",
+          "link": "https://drive.google.com/file/d/1titFNLVkH96-an9UsFGcrRJ2dNfAiWzT/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Steady state theory of universe",
+          "link": "https://drive.google.com/file/d/1JO00efgB1ri9hFVLR0HFBTfUO92RR4Qt/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Str and evolution ofm universe",
+          "link": "https://drive.google.com/file/d/1CCcsQ-fkuKnejuE2fwnNSJsksClKVwI5/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Tensors  NASA",
+          "link": "https://drive.google.com/file/d/1UpR-OiYldlp2SeHtQDkGqf-GZ8SOUraK/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "The BigRip",
+          "link": "https://drive.google.com/file/d/1-z_rjy0uuV60iOJjfvQgB1hzLpiXp8y7/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Thermal protection system",
+          "link": "https://drive.google.com/file/d/1gnU2H1YvSmTC3XVFUyGVyuNkcLnf-n4C/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "TIFR",
+          "link": "https://docs.google.com/presentation/d/1Qo_5F0rvhoCLx9krEiMT210HdJvyOlC1/edit?usp=drivesdk&ouid=114106659366489921147&rtpof=true&sd=true",
+          "type": "slides",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "wormhole",
+          "link": "https://drive.google.com/file/d/1sH3YzC39YgyyBGh91HPvsnDPiqVRjrik/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Zero Article 39_Hundred years of GRT",
+          "link": "https://drive.google.com/file/d/1_ladNtL0e907cf6aCsYJ-rYq7p6_uotx/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        }
       ]
     }
   ]
