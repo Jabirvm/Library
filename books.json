@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:40:58Z",
+  "updated": "2026-12-18T17:24:36Z",
   "shelves": [
     {
       "name": "Cartoon guide",
@@ -11,31 +11,31 @@
           "added": "2026-12-17"
         },
         {
-          "title": "The Cartoon Guide to Algebra ( PDFDrive.com )",
+          "title": "The Cartoon Guide to Algebra",
           "link": "https://drive.google.com/file/d/1Y9WnLQyX3SWOCvYDGrxHA_sVhsnf4VWn/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "The Cartoon Guide to Calculus ( PDFDrive.com )",
+          "title": "The Cartoon Guide to Calculus",
           "link": "https://drive.google.com/file/d/1QKdWX6QPWv4T4DhR6Xr-P1QElVqS0trQ/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "The cartoon guide to chemistry   ( PDFDrive.com )",
+          "title": "The cartoon guide to chemistry",
           "link": "https://drive.google.com/file/d/1qC-0sRFqwHDAsusHKDQ-_-amcum7302m/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "The Cartoon Guide to Genetics (Updated Edition) ( PDFDrive.com )",
+          "title": "The Cartoon Guide to Genetics",
           "link": "https://drive.google.com/file/d/17ePTKDXPpp95lkmndJp79wJmwwFAzlYt/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "The cartoon guide to statistics ( PDFDrive.com )",
+          "title": "The cartoon guide to statistics",
           "link": "https://drive.google.com/file/d/1BYFf-aLd5okzLD8MG8MKvY1_qMhyvt3L/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
@@ -2840,7 +2840,7 @@
           "added": "2026-12-17"
         },
         {
-          "title": "Head First Python  A Brain-Friendly Guide ( PDFDrive.com )",
+          "title": "Head First Python  A Brain-Friendly Guide",
           "link": "https://drive.google.com/file/d/1gYQ-LklWedwZ8qfYow9Llp9R2mKbK632/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
@@ -2852,7 +2852,7 @@
           "added": "2026-12-17"
         },
         {
-          "title": "Python Crash Course.pdf ( PDFDrive.com )",
+          "title": "Python Crash Course",
           "link": "https://drive.google.com/file/d/1rjMAljiHNfVw6ibHJujTWi0JIez1EOGx/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
@@ -2893,25 +2893,19 @@
       "name": "QFT",
       "books": [
         {
-          "title": "-Proceedings of Symposia in Pure Mathematics 083- Hisham Sati, Hisham Sati, Urs Schreiber (ed.) - Mathematical Foundations of Quantum Field Theory and Perturbative String Theory (2011, American Mathematical Society) - libgen.lc",
-          "link": "https://drive.google.com/file/d/1an1_mLJmHa4Q6J_VSTGS1rh23kBA9buF/view?usp=drivesdk",
-          "type": "pdf",
-          "added": "2026-12-17"
-        },
-        {
-          "title": "An Introduction To Quantum Field Theory by Michael E. Peskin, Dan V. Schroeder (z-lib.org)",
+          "title": "An Introduction To Quantum Field Theory by Michael E. Peskin, Dan V. Schroeder",
           "link": "https://drive.google.com/file/d/1eLPMg6waFEll39M10aABsGm4R_VzoETP/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "Condensed Matter Field Theory, Second Edition by Altland Alexander, Simons Ben D. (z-lib.org)",
+          "title": "Condensed Matter Field Theory, Second Edition by Altland Alexander, Simons Ben D",
           "link": "https://drive.google.com/file/d/1wbtPDcVnPnOy6lnZdWZ3BUIiUC9fWn6R/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "F-a-d-d-e-e-v - Mathematical Aspects of the Three-Body Problem in the Quantum Scattering Theory (1965, AMACOM) - libgen.lc(2)",
+          "title": "F-a-d-d-e-e-v - Mathematical Aspects of the Three-Body Problem in the Quantum Scattering Theory (1965, AMACOM)",
           "link": "https://drive.google.com/file/d/1_oCllQ6zGQWLveSju3JJ_lF0FHYGeDe8/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
@@ -2925,6 +2919,12 @@
         {
           "title": "James Glimm, Arthur Jaffe (auth.) - Quantum Physics_ A Functional Integral Point of View-Springer US (1981)",
           "link": "https://drive.google.com/file/d/1kx67nULr-SmtCAef8jbS6w1Wf7D84xeh/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Proceedings of Symposia in Pure Mathematics 083- Hisham Sati, Hisham Sati, Urs Schreiber (ed.) - Mathematical Foundations of Quantum Field Theory and Perturbative String Theory (2011, American Mathematical Society)",
+          "link": "https://drive.google.com/file/d/1an1_mLJmHa4Q6J_VSTGS1rh23kBA9buF/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
@@ -2959,13 +2959,13 @@
           "added": "2026-12-17"
         },
         {
-          "title": "Quantum Theory of Many-Particle Systems by Alexander L. Fetter, John Dirk Walecka, Physics (z-lib.org)",
+          "title": "Quantum Theory of Many-Particle Systems by Alexander L. Fetter, John Dirk Walecka, Physics",
           "link": "https://drive.google.com/file/d/1Dyq79li5y0ifiv2lWevMqV95KZvyScaS/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         },
         {
-          "title": "Stephen Parrott (auth.) - Relativistic Electrodynamics and Differential Geometry (1987, Springer-Verlag New York) - libgen.lc",
+          "title": "Stephen Parrott (auth.) - Relativistic Electrodynamics and Differential Geometry (1987, Springer-Verlag New York)",
           "link": "https://drive.google.com/file/d/183i3V3QF7JMziIFPkj-kNr7nkYOQwGgZ/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
@@ -3094,7 +3094,7 @@
               "added": "2026-12-17"
             },
             {
-              "title": "raj-kumar-atomic-molecular-spectra_-laser-ilovepdf-compressed",
+              "title": "raj-kumar-atomic-molecular-spectra_-laser",
               "link": "https://drive.google.com/file/d/1PFDbaUMEpYeuNg-NUxDjxjcoSdpmvVot/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3151,7 +3151,7 @@
               "added": "2026-12-17"
             },
             {
-              "title": "Electronic Devices and Circuit Theory - Boylestad and Nashelsky (1)",
+              "title": "Electronic Devices and Circuit Theory - Boylestad and Nashelsky",
               "link": "https://drive.google.com/file/d/1nWOJ_C5xhfxmaj_S1Z_y-AlLG6jXvF-w/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3333,13 +3333,13 @@
           "name": "optics waves and oscillations",
           "books": [
             {
-              "title": "ajoy ghatak optics.pdf ( PDFDrive.com )",
+              "title": "ajoy ghatak optics",
               "link": "https://drive.google.com/file/d/1zmS0Lgpq65l3SASvw0GEfvx_2HnVYmA-/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
             },
             {
-              "title": "Vibrations and Waves (The M.I.T. Introductory Physics Series)   ( PDFDrive.com )",
+              "title": "Vibrations and Waves (The M.I.T. Introductory Physics Series)",
               "link": "https://drive.google.com/file/d/11hNNfOBjLOxhWFYl7ttT2tKOtOEjzjXI/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3439,7 +3439,7 @@
               "added": "2026-12-17"
             },
             {
-              "title": "3000 Solved Problems in Calculus ( PDFDrive.com )",
+              "title": "3000 Solved Problems in Calculus",
               "link": "https://drive.google.com/file/d/1Svuw-TsMWpVYUMDMfpVR0Jd342mN8Z3S/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3451,7 +3451,7 @@
               "added": "2026-12-17"
             },
             {
-              "title": "A Guide to Physics Problems, Part 1_ Mechanics, Relativity, and Electrodynamics  (The Language of Science) (Pt. 1) ( PDFDrive.com )",
+              "title": "A Guide to Physics Problems, Part 1_ Mechanics, Relativity, and Electrodynamics  (The Language of Science) (Pt. 1)",
               "link": "https://drive.google.com/file/d/1-d9w2lbAJgF4kwDoLeBNcdUD91ZtTpSi/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3463,13 +3463,13 @@
               "added": "2026-12-17"
             },
             {
-              "title": "Feynman's Tips on Physics_ Reflections, Advise, Insights, Practice, A Problem-Solving Supplement to the Feynman Lectures on Physics ( PDFDrive.com )",
+              "title": "Feynman's Tips on Physics_ Reflections, Advise, Insights, Practice, A Problem-Solving Supplement to the Feynman Lectures on Physics",
               "link": "https://drive.google.com/file/d/1ve5xOc-D550xBpa-mwUoXqxweLD5OWvF/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
             },
             {
-              "title": "Introduction to Classical Mechanics with Problems and Solutions ( PDFDrive.com )",
+              "title": "Introduction to Classical Mechanics with Problems and Solutions",
               "link": "https://drive.google.com/file/d/1lcqYlllS2i5nQ5s_wGF2TKvUQXz5Z2HQ/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3481,7 +3481,7 @@
               "added": "2026-12-17"
             },
             {
-              "title": "Physics Olympiad - Basic To Advanced Exercises ( PDFDrive.com )",
+              "title": "Physics Olympiad - Basic To Advanced Exercises",
               "link": "https://drive.google.com/file/d/1ed0-NORLgCzaN7JPa-cDdr_I_jFyFAdG/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3493,25 +3493,25 @@
               "added": "2026-12-17"
             },
             {
-              "title": "Problems and solutions on electromagnetism_ major American University Ph.D. qualifying questions and solutions ( PDFDrive.com )",
+              "title": "Problems and solutions on electromagnetism_ major American University Ph.D. qualifying questions and solutions",
               "link": "https://drive.google.com/file/d/156CgOeUcx1-T0mAXCikI3HV_JwNc9xcG/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
             },
             {
-              "title": "Problems and Solutions on MECHANICS_ Major American Universities Ph. D. Qualifying Questions and Solutions ( PDFDrive.com )",
+              "title": "Problems and Solutions on MECHANICS_ Major American Universities Ph. D. Qualifying Questions and Solutions",
               "link": "https://drive.google.com/file/d/1aywb-xDnuS0L4iqGeVdEDUvjSLwhhtKA/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
             },
             {
-              "title": "Problems and Solutions on Optics_ Major American Universities Ph. D. Qualifying Questions and Solutions ( PDFDrive.com )",
+              "title": "Problems and Solutions on Optics_ Major American Universities Ph. D. Qualifying Questions and Solutions",
               "link": "https://drive.google.com/file/d/1NL4IM8FuKRY6rDApo1UZPh__7_3SFroZ/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
             },
             {
-              "title": "Problems and Solutions on Quantum Mechanics  ( PDFDrive.com )",
+              "title": "Problems and Solutions on Quantum Mechanics",
               "link": "https://drive.google.com/file/d/1Dpzdpa2BGDgqXe6C6_lPnl7TOQI6Q3LI/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3523,7 +3523,7 @@
               "added": "2026-12-17"
             },
             {
-              "title": "Problems and Solutions onTHERMAL AND STATI_ Major American Universities Ph. D. Qualifying Questions and Solutions ( PDFDrive.com )",
+              "title": "Problems and Solutions onTHERMAL AND STATI_ Major American Universities Ph. D. Qualifying Questions and Solutions",
               "link": "https://drive.google.com/file/d/1FUotZ6D3yndzSx1uCCvKXnCo7AAtv9_W/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3535,19 +3535,19 @@
               "added": "2026-12-17"
             },
             {
-              "title": "Schaum's 3,000 Solved Problems in Physics ( PDFDrive.com )",
+              "title": "Schaum's 3,000 Solved Problems in Physics",
               "link": "https://drive.google.com/file/d/1FstpRDTovMxxsgi3UpzHjVndULj0WeIh/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
             },
             {
-              "title": "Solutions to I.E. Irodov's problems in general physics. Volume 1 ( PDFDrive.com )",
+              "title": "Solutions to I.E. Irodov's problems in general physics. Volume 1",
               "link": "https://drive.google.com/file/d/1Jkf60UbE2_X7IG6klkZeCs2UxP27H3uc/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
             },
             {
-              "title": "Solutions to I.E. Irodov's problems in general physics. Volume 2, Waves, optics, modern physics ( PDFDrive.com )",
+              "title": "Solutions to I.E. Irodov's problems in general physics. Volume 2, Waves, optics, modern physics",
               "link": "https://drive.google.com/file/d/1j8-pnt2ylHAQ9Ii0t0cOSd5J_8uGuiBY/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3576,7 +3576,7 @@
               "added": "2026-12-17"
             },
             {
-              "title": "Fundamentals of statistical and thermal physics ( PDFDrive.com )",
+              "title": "Fundamentals of statistical and thermal physics",
               "link": "https://drive.google.com/file/d/1IbIc3sJOcuiR4BZa_Dwkt9FTc6DS5Zti/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3588,7 +3588,7 @@
               "added": "2026-12-17"
             },
             {
-              "title": "Heat and themodynamics By Mark Waldo Zemansky,Richard Dittman ( PDFDrive.com )",
+              "title": "Heat and themodynamics By Mark Waldo Zemansky,Richard Dittman",
               "link": "https://drive.google.com/file/d/1s1xcDcPvcMJoW6dWcdkIWZDZbtv-3-_Z/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
