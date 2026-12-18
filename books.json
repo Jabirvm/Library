@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:49:08Z",
+  "updated": "2026-12-18T06:44:40Z",
   "shelves": [
     {
       "name": "Cartoon guide",
@@ -512,6 +512,23 @@
         {
           "title": "QFT ex sheet",
           "link": "https://drive.google.com/file/d/1wkEmcVQuZ2oNhDKBIR9Yw6_AKP6m0DGh/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Dummies",
+      "books": [
+        {
+          "title": "Python for Data Science For Dummies",
+          "link": "https://drive.google.com/file/d/1mZdxf3n53edmEao3W8b1i0NsJO0k7ALR/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-17"
+        },
+        {
+          "title": "Python_for_Dummies_(2006)",
+          "link": "https://drive.google.com/file/d/17P018ho6XfpMnxEFhpIQ-VY9dfoeXUn_/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
         }
@@ -2805,7 +2822,13 @@
       "name": "Python",
       "books": [
         {
-          "title": "Beginning Programming with Python for Dummies ( PDFDrive.com )",
+          "title": "Astronomical_Python_An_introduction_-_Imad_Pasha",
+          "link": "https://drive.google.com/file/d/1qNC6l7_J_j6oNp5R2kMMGjrDIffB0dyh/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-18"
+        },
+        {
+          "title": "Beginning Programming with Python for Dummies",
           "link": "https://drive.google.com/file/d/1XY8soh95VqJNl4lDsN0CGEYeSV-H2r7m/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
@@ -2835,10 +2858,10 @@
           "added": "2026-12-17"
         },
         {
-          "title": "Python for Data Science For Dummies ( PDFDrive.com )",
-          "link": "https://drive.google.com/file/d/1mZdxf3n53edmEao3W8b1i0NsJO0k7ALR/view?usp=drivesdk",
+          "title": "Python Data Science Handbook (VanderPlas, Jake)",
+          "link": "https://drive.google.com/file/d/1MOJWN2Dkhu65oU7SEGFIs02TKj6UMDVx/view?usp=drivesdk",
           "type": "pdf",
-          "added": "2026-12-17"
+          "added": "2026-12-18"
         },
         {
           "title": "python-practice-book",
@@ -2847,16 +2870,22 @@
           "added": "2026-12-17"
         },
         {
-          "title": "Python_for_Dummies_(2006)",
-          "link": "https://drive.google.com/file/d/17P018ho6XfpMnxEFhpIQ-VY9dfoeXUn_/view?usp=drivesdk",
+          "title": "PythonForAstronomers_Textbook",
+          "link": "https://drive.google.com/file/d/1sypko9NiDfR9G1Cy6hPpLjE7_5B5ft0x/view?usp=drivesdk",
           "type": "pdf",
-          "added": "2026-12-17"
+          "added": "2026-12-18"
         },
         {
           "title": "PythonProgrammingFundamentals",
           "link": "https://drive.google.com/file/d/1ehQMyfH8WE3kvJfJBfYpFkdT9ZzjP3q5/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
+        },
+        {
+          "title": "scientific-visualization-python-matplotlib",
+          "link": "https://drive.google.com/file/d/1VnEjYf5GVLr_cDXMYEoiCJjSZdlecsGy/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-18"
         }
       ]
     },
