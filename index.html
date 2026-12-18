@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Book Shelf</title>
-<script>try{var t=JSON.parse(localStorage.getItem('lib.theme'));if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="logo.png">
 <style>
@@ -14,18 +13,18 @@
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme]){
+  :root:not([data-theme="light"]){
     --wall:#121c19; --ink:#e6eee9; --muted:#93a39c; --plank:#6b4a31; --plank-edge:#4a3220;
     --field:#1b2925; --line:#30423c; --spine-l:38%; --on:#e6eee9; --on-text:#121c19; color-scheme:dark;
   }
 }
-:root[data-theme="midnight"]{
+:root[data-theme="dark"]{
   --wall:#121c19; --ink:#e6eee9; --muted:#93a39c; --plank:#6b4a31; --plank-edge:#4a3220;
   --field:#1b2925; --line:#30423c; --spine-l:38%; --on:#e6eee9; --on-text:#121c19; color-scheme:dark;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:radial-gradient(900px 520px at 12% -6%,var(--glow),transparent 62%) no-repeat var(--wall);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5;min-height:100vh}
+body{background:var(--wall);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5;min-height:100vh}
 .wrap{max-width:1000px;margin:0 auto;padding:28px 18px 60px}
 header{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
 h1{font-size:2rem;margin:0;font-weight:700;letter-spacing:-.01em}
@@ -69,7 +68,7 @@ select{padding:7px 10px;border:1px solid var(--line);border-radius:6px;backgroun
 .list li a{flex:1}
 .tag{font-size:.75rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 5px;white-space:nowrap}
 .tag.newtag{color:#8a5a00;border-color:#e0a43a}
-:root[data-theme="midnight"] .tag.newtag{color:#e0a43a}
+:root[data-theme="dark"] .tag.newtag{color:#e0a43a}
 .star{border:0;background:none;padding:4px 6px;font-size:1.15rem;color:var(--muted)}
 .star[aria-pressed="true"]{background:none;color:#e0a43a;border:0}
 dialog{border:1px solid var(--line);border-radius:8px;background:var(--field);color:var(--ink);padding:22px;max-width:420px;width:calc(100% - 36px);font-family:inherit}
@@ -105,16 +104,7 @@ dialog p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
 .brand{display:flex;align-items:center;gap:14px}
 .logo{width:54px;height:54px;flex:none}
 
-:root{--glow:transparent}
-:root[data-theme="midnight"]{--glow:rgba(255,190,90,.14)}
-:root[data-theme="sepia"]{
-  --wall:#efe4cf; --ink:#3b2f22; --muted:#76664f; --plank:#9a6b3f; --plank-edge:#764d28;
-  --field:#f8f0e0; --line:#d5c4a5; --spine-l:44%; --on:#3b2f22; --on-text:#f8f0e0; color-scheme:light;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme]){--glow:rgba(255,190,90,.14)}
-  :root:not([data-theme]) .tag.newtag{color:#e0a43a}
-}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tag.newtag{color:#e0a43a}}
 /* books you can pull off the shelf */
 .spine{position:relative;padding:14px 4px 16px;transform-origin:50% 100%;transition:transform .18s ease,box-shadow .18s ease}
 .spine::before,.spine::after{content:"";position:absolute;left:0;right:0;height:3px;background:rgba(255,222,140,.8)}
@@ -124,16 +114,38 @@ dialog p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
 .anim .spine{animation:rise .45s ease backwards;animation-delay:calc(var(--i,0)*22ms)}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}}
 @media (prefers-reduced-motion:reduce){.anim .spine{animation:none}.spine:hover,.spine:focus-visible{transform:none}}
-/* shelf icons and the continue card */
-.tile{position:relative}
-.ico{position:absolute;top:10px;right:12px;font-size:1.5rem;line-height:1}
-.cont{display:flex;align-items:center;gap:16px;background:var(--field);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:28px}
-.cspine{width:30px;height:64px;flex:none;border-radius:3px;border-left:3px solid rgba(255,255,255,.28)}
-.cont>div{flex:1;min-width:0}
-.cont small{display:block;color:var(--muted)}
-.cont strong{display:block;font-size:1.05rem;overflow-wrap:anywhere}
-.cont span{color:var(--muted);font-size:.9rem}
-.btnlink{padding:9px 16px;border-radius:6px;background:var(--on);color:var(--on-text);text-decoration:none}
+
+/* the 3D book */
+dialog::backdrop{background:rgba(0,0,0,.62);backdrop-filter:blur(3px)}
+#pull h3,#pull p{text-align:center}
+#pull .acts{justify-content:center}
+.stage{position:relative;height:340px;perspective:1100px;display:flex;align-items:center;justify-content:center;touch-action:none;cursor:grab;border-radius:8px}
+.stage:active{cursor:grabbing}
+.stage::after{content:"";position:absolute;bottom:14px;left:50%;width:170px;height:18px;margin-left:-85px;border-radius:50%;background:rgba(0,0,0,.4);filter:blur(8px);z-index:-1}
+.fly,.sway,.book3d{transform-style:preserve-3d}
+.fly{animation:fly .8s cubic-bezier(.2,.8,.2,1) backwards}
+.sway{animation:sway 7s ease-in-out infinite}
+.held .sway{animation:none}
+@keyframes fly{from{opacity:0;transform:translateY(140px) translateZ(-350px) scale(.5) rotateY(-80deg)}}
+@keyframes sway{0%,100%{transform:rotateY(-9deg)}50%{transform:rotateY(9deg)}}
+.book3d{position:relative;width:var(--w);height:var(--h)}
+.face{position:absolute;top:0;left:0;backface-visibility:hidden}
+.f-front,.f-back{width:var(--w);height:var(--h)}
+.f-front{transform:translateZ(calc(var(--d)/2));background:linear-gradient(135deg,hsl(var(--hue) 36% 40%),hsl(var(--hue) 36% 27%));
+  border-radius:3px 8px 8px 3px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+  padding:30px 24px;text-align:center;color:#fff;box-shadow:inset 7px 0 9px -5px rgba(0,0,0,.45)}
+.f-front strong{position:relative;font-size:1.15rem;line-height:1.25;overflow-wrap:anywhere;max-height:150px;overflow:hidden}
+.f-front small{position:relative;letter-spacing:.14em;text-transform:uppercase;font-size:.7rem;opacity:.85}
+.frame{position:absolute;inset:12px;border:2px solid rgba(255,222,140,.7);border-radius:2px}
+.f-back{transform:translateZ(calc(var(--d)/-2)) rotateY(180deg);background:hsl(var(--hue) 36% 24%);border-radius:8px 3px 3px 8px}
+.f-spine,.f-pages{width:var(--d);height:var(--h)}
+.f-spine{left:calc(var(--d)/-2);transform:rotateY(-90deg);background:hsl(var(--hue) 36% 31%);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.f-spine span{writing-mode:vertical-rl;color:#fff;font-size:.8rem;font-weight:600;max-height:calc(var(--h) - 28px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.f-pages{left:calc(var(--w) - var(--d)/2);transform:rotateY(90deg);background:repeating-linear-gradient(to right,#f6efdc 0 2px,#dccfae 2px 3px)}
+.f-top,.f-bottom{width:var(--w);height:var(--d);background:repeating-linear-gradient(to bottom,#f6efdc 0 2px,#dccfae 2px 3px)}
+.f-top{top:calc(var(--d)/-2);transform:rotateX(90deg)}
+.f-bottom{top:calc(var(--h) - var(--d)/2);transform:rotateX(-90deg)}
+@media (prefers-reduced-motion:reduce){.fly,.sway{animation:none}}
 </style>
 </head>
 <body>
@@ -148,7 +160,7 @@ dialog p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
       <input id="q" type="search" placeholder="Search ( / )" aria-label="Search books">
       <button id="vShelves" type="button">Shelves</button>
       <button id="vList" type="button">List</button>
-      <select id="theme" aria-label="Theme"><option value="">Auto</option><option value="sage">Sage</option><option value="midnight">Midnight</option><option value="sepia">Sepia</option></select>
+      <button id="theme" type="button">Theme</button>
     </div>
   </header>
   <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
@@ -213,9 +225,41 @@ function find(path){
 
 function pullOut(b){
   pull.replaceChildren();
+  const h = hash(b.title);
+  const face = (cls, kids) => { const f = mk('div', '', 'face ' + cls); (kids || []).forEach(k => f.append(k)); return f; };
+  const book = mk('div', '', 'book3d');
+  book.style.cssText = '--w:190px;--h:270px;--d:' + (34 + h % 24) + 'px;--hue:' + (h % 360);
+  book.append(
+    face('f-front', [mk('i', '', 'frame'), mk('strong', b.title), mk('small', TYPES[b.type] || '')]),
+    face('f-back'), face('f-spine', [mk('span', b.title)]),
+    face('f-pages'), face('f-top'), face('f-bottom'));
+  const sway = mk('div', '', 'sway'); sway.append(book);
+  const fly = mk('div', '', 'fly'); fly.append(sway);
+  const stage = mk('div', '', 'stage'); stage.tabIndex = 0;
+  stage.setAttribute('aria-label', 'Book. Drag, or use the arrow keys, to turn it.');
+  stage.append(fly);
+  let ry = -30, rx = 8, px = 0, py = 0, drag = false;
+  const spin = () => { book.style.transform = 'rotateX(' + rx + 'deg) rotateY(' + ry + 'deg)'; };
+  spin();
+  stage.addEventListener('pointerdown', e => {
+    drag = true; px = e.clientX; py = e.clientY; stage.classList.add('held');
+    try { stage.setPointerCapture(e.pointerId); } catch(err) {}
+  });
+  stage.addEventListener('pointermove', e => {
+    if (!drag) return;
+    ry += (e.clientX - px) * .6; rx = Math.max(-40, Math.min(40, rx - (e.clientY - py) * .4));
+    px = e.clientX; py = e.clientY; spin();
+  });
+  ['pointerup', 'pointercancel'].forEach(t => stage.addEventListener(t, () => { drag = false; }));
+  stage.addEventListener('keydown', e => {
+    const k = { ArrowLeft:[-15, 0], ArrowRight:[15, 0], ArrowUp:[0, 8], ArrowDown:[0, -8] }[e.key];
+    if (!k) return;
+    e.preventDefault(); stage.classList.add('held');
+    ry += k[0]; rx = Math.max(-40, Math.min(40, rx + k[1])); spin();
+  });
   const meta = [b._shelf, TYPES[b.type], b.added && 'added ' + b.added].filter(Boolean).join(', ');
   const open = mk('a', 'Open book');
-  open.href = b.link; open.target = '_blank'; open.rel = 'noopener noreferrer';
+  open.href = b.link; open.target = '_blank'; open.rel = 'noopener noreferrer'; open.autofocus = true;
   open.addEventListener('click', () => { opened(b.link); pull.close(); });
   const fav = mk('button', favs.includes(b.link) ? 'Remove from favorites' : 'Add to favorites');
   fav.type = 'button';
@@ -225,7 +269,7 @@ function pullOut(b){
   close.addEventListener('click', () => pull.close());
   const acts = mk('div', '', 'acts');
   acts.append(open, fav, close);
-  pull.append(mk('h3', b.title), mk('p', meta), acts);
+  pull.append(stage, mk('h3', b.title), mk('p', meta), acts);
   pull.showModal();
 }
 
@@ -240,13 +284,11 @@ function bookEl(b, mode){
     a.style.height = ht + 'px';
     a.style.marginTop = (232 - ht) + 'px';
     a.style.background = 'hsl(' + (h % 360) + ' 32% var(--spine-l))';
-    a.addEventListener('click', e => {
-      if (e.ctrlKey || e.metaKey || e.shiftKey){ opened(b.link); return; }
-      e.preventDefault(); pullOut(b);
-    });
-  } else {
-    a.addEventListener('click', () => opened(b.link));
   }
+  a.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey){ opened(b.link); return; }
+    e.preventDefault(); pullOut(b);
+  });
   return a;
 }
 
@@ -289,23 +331,6 @@ function paged(books, showShelf){
   return frag;
 }
 
-const ICONS = [[/phys/i,'⚛️'],[/math|calc|algebra|statistic/i,'📐'],[/\b(exam|net|gate|jee|neet|upsc|ssc)\b/i,'🎯'],
-  [/chem/i,'🧪'],[/bio|zoolog|botan/i,'🧬'],[/econ|commerce|account|financ/i,'📈'],[/comput|program|coding|software|\bdata\b/i,'💻'],
-  [/hist/i,'📜'],[/geo/i,'🌍'],[/engl|lang|liter|hindi/i,'✍️'],[/\blaw\b|legal/i,'⚖️'],[/medic|health|anat/i,'🩺'],[/note|slide|lecture/i,'📝']];
-function ico(name){
-  const m = ICONS.find(x => x[0].test(name));
-  const e = mk('span', m ? m[1] : '📚', 'ico'); e.setAttribute('aria-hidden', 'true'); return e;
-}
-function cont(b){
-  const c = mk('section', '', 'cont'), h = hash(b.title);
-  const sp = mk('div', '', 'cspine'); sp.style.background = 'hsl(' + (h % 360) + ' 32% var(--spine-l))';
-  const t = document.createElement('div');
-  t.append(mk('small', 'Continue where you left off'), mk('strong', b.title), mk('span', b._shelf));
-  const a = mk('a', 'Open', 'btnlink');
-  a.href = b.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
-  a.addEventListener('click', () => opened(b.link));
-  c.append(sp, t, a); return c;
-}
 function tile(node, path){
   const a = mk('a', '', 'tile'); a.href = href(path);
   const mini = mk('div', '', 'mini');
@@ -316,7 +341,7 @@ function tile(node, path){
     mini.append(i);
   });
   const n = flat(node).length, k = (node.shelves || []).length;
-  a.append(ico(node.name), mini, mk('strong', node.name),
+  a.append(mini, mk('strong', node.name),
     mk('small', n + (n === 1 ? ' book' : ' books') + (k ? ', ' + k + (k === 1 ? ' sub-shelf' : ' sub-shelves') : '')));
   return a;
 }
@@ -382,11 +407,10 @@ function render(){
 
   if (!path.length){
     const byLink = new Map(all.map(b => [b.link, b]));
-    const rec = recent.map(l => byLink.get(l)).filter(b => b && okT(b));
     const fav = favs.map(l => byLink.get(l)).filter(b => b && okT(b));
-    if (rec.length) root.append(cont(rec[0]));
     if (fav.length) strip('Favorites', sorted(fav));
-    if (rec.length > 1) strip('Recently opened', rec.slice(1));
+    const rec = recent.map(l => byLink.get(l)).filter(b => b && okT(b));
+    if (rec.length) strip('Recently opened', rec);
     if (data.shelves.length) root.append(mk('h2', 'Shelves', 'h'), tiles(data.shelves, []));
     else root.append(mk('p', 'No books to show here yet.', 'empty'));
     return;
@@ -428,12 +452,10 @@ q.addEventListener('input', () => { limit = PAGE; render(); });
 sortEl.addEventListener('change', () => { sort = sortEl.value; store.set('lib.sort', sort); limit = PAGE; render(); });
 document.getElementById('vShelves').addEventListener('click', () => { view = 'shelves'; store.set('lib.view', view); render(); });
 document.getElementById('vList').addEventListener('click', () => { view = 'list'; store.set('lib.view', view); render(); });
-const themeSel = document.getElementById('theme');
-themeSel.value = store.get('lib.theme', '') || '';
-themeSel.addEventListener('change', () => {
-  const t = themeSel.value, el = document.documentElement;
-  if (t) el.dataset.theme = t; else delete el.dataset.theme;
-  store.set('lib.theme', t);
+document.getElementById('theme').addEventListener('click', () => {
+  const el = document.documentElement;
+  const dark = el.dataset.theme ? el.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  el.dataset.theme = dark ? 'light' : 'dark';
 });
 document.getElementById('refresh').addEventListener('click', () => {
   const m = location.hostname.match(/^([^.]+)\.github\.io$/);
