@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Book Shelf</title>
+<script>try{var t=JSON.parse(localStorage.getItem('lib.theme'));if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="logo.png">
 <style>
@@ -13,18 +14,18 @@
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
+  :root:not([data-theme]){
     --wall:#121c19; --ink:#e6eee9; --muted:#93a39c; --plank:#6b4a31; --plank-edge:#4a3220;
     --field:#1b2925; --line:#30423c; --spine-l:38%; --on:#e6eee9; --on-text:#121c19; color-scheme:dark;
   }
 }
-:root[data-theme="dark"]{
+:root[data-theme="midnight"]{
   --wall:#121c19; --ink:#e6eee9; --muted:#93a39c; --plank:#6b4a31; --plank-edge:#4a3220;
   --field:#1b2925; --line:#30423c; --spine-l:38%; --on:#e6eee9; --on-text:#121c19; color-scheme:dark;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:var(--wall);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5;min-height:100vh}
+body{background:radial-gradient(900px 520px at 12% -6%,var(--glow),transparent 62%) no-repeat var(--wall);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5;min-height:100vh}
 .wrap{max-width:1000px;margin:0 auto;padding:28px 18px 60px}
 header{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
 h1{font-size:2rem;margin:0;font-weight:700;letter-spacing:-.01em}
@@ -68,7 +69,7 @@ select{padding:7px 10px;border:1px solid var(--line);border-radius:6px;backgroun
 .list li a{flex:1}
 .tag{font-size:.75rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 5px;white-space:nowrap}
 .tag.newtag{color:#8a5a00;border-color:#e0a43a}
-:root[data-theme="dark"] .tag.newtag{color:#e0a43a}
+:root[data-theme="midnight"] .tag.newtag{color:#e0a43a}
 .star{border:0;background:none;padding:4px 6px;font-size:1.15rem;color:var(--muted)}
 .star[aria-pressed="true"]{background:none;color:#e0a43a;border:0}
 dialog{border:1px solid var(--line);border-radius:8px;background:var(--field);color:var(--ink);padding:22px;max-width:420px;width:calc(100% - 36px);font-family:inherit}
@@ -103,6 +104,36 @@ dialog p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
 @media (prefers-reduced-motion:reduce){.tile{transition:none}}
 .brand{display:flex;align-items:center;gap:14px}
 .logo{width:54px;height:54px;flex:none}
+
+:root{--glow:transparent}
+:root[data-theme="midnight"]{--glow:rgba(255,190,90,.14)}
+:root[data-theme="sepia"]{
+  --wall:#efe4cf; --ink:#3b2f22; --muted:#76664f; --plank:#9a6b3f; --plank-edge:#764d28;
+  --field:#f8f0e0; --line:#d5c4a5; --spine-l:44%; --on:#3b2f22; --on-text:#f8f0e0; color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme]){--glow:rgba(255,190,90,.14)}
+  :root:not([data-theme]) .tag.newtag{color:#e0a43a}
+}
+/* books you can pull off the shelf */
+.spine{position:relative;padding:14px 4px 16px;transform-origin:50% 100%;transition:transform .18s ease,box-shadow .18s ease}
+.spine::before,.spine::after{content:"";position:absolute;left:0;right:0;height:3px;background:rgba(255,222,140,.8)}
+.spine::before{top:5px}
+.spine::after{bottom:6px}
+.spine:hover,.spine:focus-visible{transform:translateY(-14px) rotate(-3deg);box-shadow:0 10px 14px -6px rgba(0,0,0,.45);z-index:2}
+.anim .spine{animation:rise .45s ease backwards;animation-delay:calc(var(--i,0)*22ms)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@media (prefers-reduced-motion:reduce){.anim .spine{animation:none}.spine:hover,.spine:focus-visible{transform:none}}
+/* shelf icons and the continue card */
+.tile{position:relative}
+.ico{position:absolute;top:10px;right:12px;font-size:1.5rem;line-height:1}
+.cont{display:flex;align-items:center;gap:16px;background:var(--field);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:28px}
+.cspine{width:30px;height:64px;flex:none;border-radius:3px;border-left:3px solid rgba(255,255,255,.28)}
+.cont>div{flex:1;min-width:0}
+.cont small{display:block;color:var(--muted)}
+.cont strong{display:block;font-size:1.05rem;overflow-wrap:anywhere}
+.cont span{color:var(--muted);font-size:.9rem}
+.btnlink{padding:9px 16px;border-radius:6px;background:var(--on);color:var(--on-text);text-decoration:none}
 </style>
 </head>
 <body>
@@ -117,7 +148,7 @@ dialog p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
       <input id="q" type="search" placeholder="Search ( / )" aria-label="Search books">
       <button id="vShelves" type="button">Shelves</button>
       <button id="vList" type="button">List</button>
-      <button id="theme" type="button">Theme</button>
+      <select id="theme" aria-label="Theme"><option value="">Auto</option><option value="sage">Sage</option><option value="midnight">Midnight</option><option value="sepia">Sepia</option></select>
     </div>
   </header>
   <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
@@ -146,7 +177,7 @@ let view = store.get('lib.view', 'shelves');
 let recent = store.get('lib.recent', []);
 let favs = store.get('lib.favs', []);
 let sort = store.get('lib.sort', 'az');
-let tf = 'all', letter = 'all', limit = PAGE;
+let tf = 'all', letter = 'all', limit = PAGE, anim = true;
 
 function hash(s){ let h = 0; for (const c of s) h = (h*31 + c.charCodeAt(0)) >>> 0; return h; }
 function isNew(b){ const t = Date.parse(b.added || ''); return !!t && Date.now() - t < 14 * 864e5; }
@@ -239,7 +270,7 @@ function body(books, showShelf){
     return ul;
   }
   const row = mk('div', '', 'row');
-  books.forEach(b => row.append(bookEl(b, 'shelves')));
+  books.forEach((b, i) => { const e = bookEl(b, 'shelves'); e.style.setProperty('--i', Math.min(i, 24)); row.append(e); });
   return row;
 }
 
@@ -258,6 +289,23 @@ function paged(books, showShelf){
   return frag;
 }
 
+const ICONS = [[/phys/i,'⚛️'],[/math|calc|algebra|statistic/i,'📐'],[/\b(exam|net|gate|jee|neet|upsc|ssc)\b/i,'🎯'],
+  [/chem/i,'🧪'],[/bio|zoolog|botan/i,'🧬'],[/econ|commerce|account|financ/i,'📈'],[/comput|program|coding|software|\bdata\b/i,'💻'],
+  [/hist/i,'📜'],[/geo/i,'🌍'],[/engl|lang|liter|hindi/i,'✍️'],[/\blaw\b|legal/i,'⚖️'],[/medic|health|anat/i,'🩺'],[/note|slide|lecture/i,'📝']];
+function ico(name){
+  const m = ICONS.find(x => x[0].test(name));
+  const e = mk('span', m ? m[1] : '📚', 'ico'); e.setAttribute('aria-hidden', 'true'); return e;
+}
+function cont(b){
+  const c = mk('section', '', 'cont'), h = hash(b.title);
+  const sp = mk('div', '', 'cspine'); sp.style.background = 'hsl(' + (h % 360) + ' 32% var(--spine-l))';
+  const t = document.createElement('div');
+  t.append(mk('small', 'Continue where you left off'), mk('strong', b.title), mk('span', b._shelf));
+  const a = mk('a', 'Open', 'btnlink');
+  a.href = b.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
+  a.addEventListener('click', () => opened(b.link));
+  c.append(sp, t, a); return c;
+}
 function tile(node, path){
   const a = mk('a', '', 'tile'); a.href = href(path);
   const mini = mk('div', '', 'mini');
@@ -268,7 +316,7 @@ function tile(node, path){
     mini.append(i);
   });
   const n = flat(node).length, k = (node.shelves || []).length;
-  a.append(mini, mk('strong', node.name),
+  a.append(ico(node.name), mini, mk('strong', node.name),
     mk('small', n + (n === 1 ? ' book' : ' books') + (k ? ', ' + k + (k === 1 ? ' sub-shelf' : ' sub-shelves') : '')));
   return a;
 }
@@ -309,6 +357,7 @@ function render(){
   }
 
   root.replaceChildren(); crumbs.replaceChildren();
+  root.classList.toggle('anim', anim); anim = false;
 
   if (term){
     const res = sorted(all.filter(b => okT(b) &&
@@ -333,10 +382,11 @@ function render(){
 
   if (!path.length){
     const byLink = new Map(all.map(b => [b.link, b]));
-    const fav = favs.map(l => byLink.get(l)).filter(b => b && okT(b));
-    if (fav.length) strip('Favorites', sorted(fav));
     const rec = recent.map(l => byLink.get(l)).filter(b => b && okT(b));
-    if (rec.length) strip('Recently opened', rec);
+    const fav = favs.map(l => byLink.get(l)).filter(b => b && okT(b));
+    if (rec.length) root.append(cont(rec[0]));
+    if (fav.length) strip('Favorites', sorted(fav));
+    if (rec.length > 1) strip('Recently opened', rec.slice(1));
     if (data.shelves.length) root.append(mk('h2', 'Shelves', 'h'), tiles(data.shelves, []));
     else root.append(mk('p', 'No books to show here yet.', 'empty'));
     return;
@@ -368,20 +418,22 @@ function render(){
 
 fetch('books.json', { cache: 'no-cache' })
   .then(r => { if (!r.ok) throw new Error('books.json not found'); return r.json(); })
-  .then(j => { data = j; data.shelves.forEach(s => walk(s, [])); render(); })
+  .then(j => { data = j; data.shelves.forEach(s => walk(s, [])); anim = true; render(); })
   .catch(e => {
     root.replaceChildren(mk('p', 'Could not load books.json (' + e.message + '). Check that it sits next to index.html and is valid JSON.', 'err'));
   });
 
-window.addEventListener('hashchange', () => { limit = PAGE; letter = 'all'; window.scrollTo(0, 0); render(); });
+window.addEventListener('hashchange', () => { anim = true; limit = PAGE; letter = 'all'; window.scrollTo(0, 0); render(); });
 q.addEventListener('input', () => { limit = PAGE; render(); });
 sortEl.addEventListener('change', () => { sort = sortEl.value; store.set('lib.sort', sort); limit = PAGE; render(); });
 document.getElementById('vShelves').addEventListener('click', () => { view = 'shelves'; store.set('lib.view', view); render(); });
 document.getElementById('vList').addEventListener('click', () => { view = 'list'; store.set('lib.view', view); render(); });
-document.getElementById('theme').addEventListener('click', () => {
-  const el = document.documentElement;
-  const dark = el.dataset.theme ? el.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-  el.dataset.theme = dark ? 'light' : 'dark';
+const themeSel = document.getElementById('theme');
+themeSel.value = store.get('lib.theme', '') || '';
+themeSel.addEventListener('change', () => {
+  const t = themeSel.value, el = document.documentElement;
+  if (t) el.dataset.theme = t; else delete el.dataset.theme;
+  store.set('lib.theme', t);
 });
 document.getElementById('refresh').addEventListener('click', () => {
   const m = location.hostname.match(/^([^.]+)\.github\.io$/);
