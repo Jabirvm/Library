@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:44:40Z",
+  "updated": "2026-12-18T13:40:58Z",
   "shelves": [
     {
       "name": "Cartoon guide",
@@ -3192,7 +3192,7 @@
               "added": "2026-12-17"
             },
             {
-              "title": "Mathematical Methods for Physicists (7th Ed)(gnv64) ( PDFDrive.com )",
+              "title": "Mathematical Methods for Physicists (7th Ed)(gnv64)",
               "link": "https://drive.google.com/file/d/1y-ZCd0n1Tg97TooAFx0l3tfGjajgu-9X/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
@@ -3202,6 +3202,12 @@
               "link": "https://drive.google.com/file/d/1WqEYzes3-dx72cTgNLzf2bKSSDPUARFD/view?usp=drivesdk",
               "type": "pdf",
               "added": "2026-12-17"
+            },
+            {
+              "title": "Mathematical Physics - A Modern Introduction To It's Foundations",
+              "link": "https://drive.google.com/file/d/1yDzP2HnqPuuO7lkPC0GLPbbtbUu-TOzx/view?usp=drivesdk",
+              "type": "pdf",
+              "added": "2026-12-18"
             },
             {
               "title": "Mathematical-Physics by  BD Guptha",
