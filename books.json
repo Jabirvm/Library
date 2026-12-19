@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:24:36Z",
+  "updated": "2026-12-19T20:29:27Z",
   "shelves": [
     {
       "name": "Cartoon guide",
@@ -2397,6 +2397,65 @@
               "added": "2026-12-17"
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "Galaxy",
+      "books": [
+        {
+          "title": "An introduction to modern astrophysics{Carroll B.W., Ostlie D.A.}(2007)",
+          "link": "https://drive.google.com/file/d/1MajvtfiD5kqy8CmuEZDJXVcmd9YnOwVy/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-19"
+        },
+        {
+          "title": "Asymmetries in spiral galaxies rhm",
+          "link": "https://drive.google.com/file/d/1lC5Uu7rSdNtkod9wACpDwPfHFHtq2d_E/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-19"
+        },
+        {
+          "title": "Chris Kitchin (auth.) - Galaxies in Turmoil_ The Active and Starburst Galaxies and the Black Holes",
+          "link": "https://drive.google.com/file/d/1ZIuq25GP7GFOoKhX6v8AHrGn0Qu-hzCi/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-19"
+        },
+        {
+          "title": "Galactic Dynamics, James Binney (2ed., )",
+          "link": "https://drive.google.com/file/d/1q02CrBgYIHS0LfcRF5FLqU4W96PAsh-J/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-19"
+        },
+        {
+          "title": "Galactic_Astronomy_Binney_Merrifield_1998",
+          "link": "https://drive.google.com/file/d/1IsxNZNN2A4qsySTnvcIVpUIkNEufpCZM/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-19"
+        },
+        {
+          "title": "galaxy formation and evolution",
+          "link": "https://drive.google.com/file/d/1mmJNJHXsWPb8AD78tWDfum9fOKjJqDJg/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-19"
+        },
+        {
+          "title": "Galaxy Formation Malcolm S. Longair",
+          "link": "https://drive.google.com/file/d/10w-dbhJj4KMfbqxVSCExMZhFM4I5u9d-/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-19"
+        },
+        {
+          "title": "IAU 153 galactic bulges",
+          "link": "https://drive.google.com/file/d/1C3q3xrDv5nSX6q6qRW5AqQE81UDpBrxH/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-19"
+        },
+        {
+          "title": "stellar kinmetics in disk galaxies joris gerssen",
+          "link": "https://drive.google.com/file/d/16KBLU58OHdh2-31v1C-S1ht-hkg-kT9u/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-19"
         }
       ]
     },
