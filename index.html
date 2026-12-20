@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Book Shelf</title>
+<title>My Library</title>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="logo.png">
 <style>
@@ -146,13 +146,35 @@ dialog::backdrop{background:rgba(0,0,0,.62);backdrop-filter:blur(3px)}
 .f-top{top:calc(var(--d)/-2);transform:rotateX(90deg)}
 .f-bottom{top:calc(var(--h) - var(--d)/2);transform:rotateX(-90deg)}
 @media (prefers-reduced-motion:reduce){.fly,.sway{animation:none}}
+
+/* links */
+.spine.link{outline:2px dashed rgba(255,255,255,.55);outline-offset:-6px}
+.islink .frame{border-style:dashed}
+.f-front span{position:relative;font-size:.85rem;opacity:.92;overflow-wrap:anywhere;max-height:72px;overflow:hidden}
+.linksbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 22px;padding:12px 14px;background:var(--field);border:1px solid var(--line);border-radius:8px}
+.linksbar p{margin:0;flex-basis:100%;color:var(--muted)}
+.linksbar p.msg,#addDlg .msg{color:#c2492f}
+:root[data-theme="dark"] .linksbar p.msg,:root[data-theme="dark"] #addDlg .msg{color:#e8806a}
+.krow{display:flex;gap:8px;flex:1;min-width:240px}
+.krow input,.fld input,.fld select{flex:1;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--wall);color:var(--ink);font:inherit;font-size:1rem}
+.primary{background:var(--on);color:var(--on-text);border-color:var(--on)}
+.fld{display:block;margin-bottom:12px}
+.fld[hidden]{display:none}
+.fld span{display:block;font-size:.9rem;color:var(--muted);margin-bottom:4px}
+#addDlg h3{margin:0 0 14px;font-size:1.2rem}
+#addDlg .msg{min-height:1.3em;margin:0 0 10px;font-size:.9rem}
+#addDlg .hint{color:var(--muted);margin:0 0 12px;font-size:.9rem}
+.danger{color:#c2492f;border-color:#c2492f}
+.rm:hover,.rm:focus-visible{color:#c2492f}
+:root[data-theme="dark"] .danger,:root[data-theme="dark"] .rm:hover{color:#e8806a;border-color:#e8806a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .danger,:root:not([data-theme="light"]) .linksbar p.msg,:root:not([data-theme="light"]) #addDlg .msg{color:#e8806a}:root:not([data-theme="light"]) .danger{border-color:#e8806a}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
     <div class="brand"><svg class="logo" viewBox="0 0 128 128" aria-hidden="true"><rect x="1" y="1" width="126" height="126" rx="27" fill="#1d3b34" stroke="#3d6a5d" stroke-width="2"/><g><rect x="25" y="42" width="14" height="50" rx="2" fill="#e07a5f"/><rect x="41" y="28" width="12" height="64" rx="2" fill="#f2cc8f"/><rect x="55" y="48" width="16" height="44" rx="2" fill="#81b29a"/><rect x="73" y="34" width="12" height="58" rx="2" fill="#5b8bd0"/><rect x="87" y="40" width="15" height="52" rx="2" fill="#c77dba"/></g><g fill="#fff" opacity=".28"><rect x="25" y="50" width="14" height="2"/><rect x="25" y="56" width="14" height="2"/><rect x="41" y="36" width="12" height="2"/><rect x="41" y="42" width="12" height="2"/><rect x="55" y="56" width="16" height="2"/><rect x="55" y="62" width="16" height="2"/><rect x="73" y="42" width="12" height="2"/><rect x="73" y="48" width="12" height="2"/><rect x="87" y="48" width="15" height="2"/><rect x="87" y="54" width="15" height="2"/></g><rect x="14" y="92" width="100" height="8" rx="2" fill="#c58b57"/><rect x="14" y="100" width="100" height="6" rx="2" fill="#8a5a33"/></svg><div>
-      <h1>Book Shelf</h1>
+      <h1>My Library</h1>
       <p class="count" id="count"></p>
       <button id="refresh" class="linkbtn" type="button">Check for new books</button>
     </div></div>
@@ -171,6 +193,7 @@ dialog::backdrop{background:rgba(0,0,0,.62);backdrop-filter:blur(3px)}
   <main id="shelves"><p class="empty">Loading shelves…</p></main>
 </div>
 <dialog id="pull"></dialog>
+<dialog id="addDlg"></dialog>
 <script>
 const root = document.getElementById('shelves');
 const crumbs = document.getElementById('crumbs');
@@ -182,14 +205,16 @@ const store = {
   get(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
   set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
-const TYPES = { pdf:'PDF', slides:'Slides', doc:'Docs', sheet:'Excel', epub:'EPUB', djvu:'DjVu', zip:'ZIP' };
+const TYPES = { pdf:'PDF', slides:'Slides', doc:'Docs', sheet:'Excel', epub:'EPUB', djvu:'DjVu', zip:'ZIP', link:'Link' };
 const PAGE = 40;
+const LINKS_API = '';  // paste your Apps Script web app address between the quotes
 let data = { shelves: [] };
 let view = store.get('lib.view', 'shelves');
 let recent = store.get('lib.recent', []);
 let favs = store.get('lib.favs', []);
 let sort = store.get('lib.sort', 'az');
 let tf = 'all', letter = 'all', limit = PAGE, anim = true;
+let linksState = LINKS_API ? 'loading' : 'nosetup', linksMsg = '', linksData = [], adminKey = '';
 
 function hash(s){ let h = 0; for (const c of s) h = (h*31 + c.charCodeAt(0)) >>> 0; return h; }
 function isNew(b){ const t = Date.parse(b.added || ''); return !!t && Date.now() - t < 14 * 864e5; }
@@ -223,14 +248,238 @@ function find(path){
   return node;
 }
 
+function host(u){ try { return new URL(u).hostname.replace(/^www\./, ''); } catch(e){ return u; } }
+
+function api(body){
+  return fetch(LINKS_API, { method:'POST', headers:{ 'Content-Type':'text/plain;charset=utf-8' },
+    body: JSON.stringify(Object.assign({ key: store.get('lib.key', ''), admin: adminKey }, body)) })
+    .then(r => r.text())
+    .then(t => { let j; try { j = JSON.parse(t); } catch(e){ throw new Error('unexpected reply from the links service'); }
+      if (j.error) throw new Error(j.error); return j; });
+}
+
+function loadLinks(){
+  if (!LINKS_API){ linksState = 'nosetup'; return Promise.resolve(); }
+  if (!store.get('lib.key', '')){ linksState = 'locked'; return Promise.resolve(); }
+  linksState = 'loading'; render();
+  return api({ action:'list' })
+    .then(j => { linksData = j.links || []; linksState = 'ready'; linksMsg = ''; })
+    .catch(e => {
+      linksData = [];
+      if (/key/i.test(e.message)){ store.set('lib.key', ''); linksState = 'locked'; linksMsg = 'That key was not accepted.'; }
+      else { linksState = 'error'; linksMsg = 'Could not reach the links service (' + e.message + ').'; }
+    });
+}
+
+function buildLinks(){
+  data.shelves = data.shelves.filter(s => !s.virtual);
+  let L = data.shelves.find(s => s.name === 'Links');
+  if (L) L.shelves = (L.shelves || []).filter(x => !x.fromLinks);
+  else { L = { name:'Links', books:[], shelves:[], virtual:true }; data.shelves.push(L); }
+  L.shelves = L.shelves || [];
+  const ensure = parts => {
+    let list = L.shelves, node = null;
+    parts.forEach(n => {
+      node = list.find(x => x.fromLinks && x.name === n);
+      if (!node){ node = { name:n, books:[], shelves:[], fromLinks:true }; list.push(node); }
+      list = node.shelves;
+    });
+    return node;
+  };
+  linksData.forEach(l => {
+    const parts = String(l.shelf || '').split('/').map(x => x.trim()).filter(Boolean);
+    if (!parts.length) return;
+    const url = String(l.url || '');
+    if (!url){ ensure(parts); return; }                       // an empty shelf
+    if (!/^https?:\/\//i.test(url)) return;                   // ignore unsafe links
+    ensure(parts).books.push({ title:l.title, link:url, type:'link', added:String(l.added || '').slice(0, 10), id:l.id });
+  });
+  const order = list => { list.sort((a, b) => a.name.localeCompare(b.name)); list.forEach(x => order(x.shelves || [])); };
+  order(L.shelves);
+  walk(L, []);
+}
+
+function linksBar(path){
+  const bar = mk('div', '', 'linksbar');
+  if (linksState === 'nosetup'){
+    bar.append(mk('p', 'Links is not connected yet. Paste your Apps Script web app address into LINKS_API near the top of index.html.'));
+    return bar;
+  }
+  if (linksState === 'loading'){ bar.append(mk('p', 'Loading links…')); return bar; }
+  if (linksState === 'locked'){
+    if (linksMsg) bar.append(mk('p', linksMsg, 'msg'));
+    bar.append(mk('p', 'Enter your key to see and add links on this device.'));
+    const row = mk('div', '', 'krow');
+    const inp = mk('input'); inp.type = 'password'; inp.placeholder = 'Your key'; inp.autocomplete = 'off';
+    const go = mk('button', 'Unlock', 'primary'); go.type = 'button';
+    const run = () => {
+      const k = inp.value.trim(); if (!k) return;
+      store.set('lib.key', k); linksMsg = '';
+      loadLinks().then(() => { buildLinks(); render(); });
+    };
+    go.addEventListener('click', run);
+    inp.addEventListener('keydown', e => { if (e.key === 'Enter') run(); });
+    row.append(inp, go); bar.append(row);
+    return bar;
+  }
+  if (linksState === 'error'){
+    bar.append(mk('p', linksMsg, 'msg'));
+    const t = mk('button', 'Try again'); t.type = 'button';
+    t.addEventListener('click', () => loadLinks().then(() => { buildLinks(); render(); }));
+    bar.append(t);
+    return bar;
+  }
+  const add = mk('button', '+ Add link', 'primary'); add.type = 'button';
+  add.addEventListener('click', () => openAdd(path.slice(1).join('/')));
+  const sub = mk('button', '+ New sub-shelf'); sub.type = 'button';
+  sub.addEventListener('click', () => openShelf(path.slice(1)));
+  const lock = mk('button', 'Lock this device', 'linkbtn'); lock.type = 'button';
+  lock.addEventListener('click', () => { store.set('lib.key', ''); adminKey = ''; linksData = []; linksState = 'locked'; buildLinks(); render(); });
+  const here = find(path);
+  const own = mk('button', adminKey ? 'Lock delete' : 'Unlock delete', 'linkbtn'); own.type = 'button';
+  own.addEventListener('click', () => { if (adminKey){ adminKey = ''; render(); } else openOwner(); });
+  bar.append(add, sub);
+  if (adminKey && path.length > 1 && here && here.fromLinks){
+    const del = mk('button', 'Delete this shelf', 'danger'); del.type = 'button';
+    del.addEventListener('click', () => deleteShelf(path));
+    bar.append(del);
+  }
+  bar.append(own, lock);
+  if (view === 'shelves' && adminKey && here && flat(here).length) bar.append(mk('p', 'Tip: switch to List view to get a ✕ button on every link.'));
+  return bar;
+}
+
+function openAdd(pre){
+  const L = data.shelves.find(s => s.name === 'Links');
+  const names = [];
+  const collect = (list, base) => list.forEach(x => {
+    if (x.fromLinks){ const p = base.concat(x.name); names.push(p.join('/')); collect(x.shelves || [], p); }
+  });
+  collect((L && L.shelves) || [], []);
+  const dlg = document.getElementById('addDlg');
+  dlg.replaceChildren();
+  const fld = (label, el) => { const w = mk('label', '', 'fld'); w.append(mk('span', label), el); return w; };
+  const sel = mk('select');
+  names.forEach(n => sel.append(new Option(n.split('/').join(' / '), n)));
+  sel.append(new Option('New shelf…', '__new__'));
+  const nn = mk('input'); nn.placeholder = 'e.g. Physics videos'; nn.maxLength = 60;
+  const title = mk('input'); title.placeholder = 'e.g. Thermodynamics full course'; title.maxLength = 120;
+  const url = mk('input'); url.placeholder = 'https://…'; url.inputMode = 'url'; url.autocapitalize = 'off';
+  sel.value = names.includes(pre) ? pre : (names.length ? names[0] : '__new__');
+  const nnField = fld('New shelf name', nn);
+  const sync = () => { nnField.hidden = sel.value !== '__new__'; };
+  sel.addEventListener('change', sync); sync();
+  const msg = mk('p', '', 'msg');
+  const save = mk('button', 'Save link', 'primary'); save.type = 'submit';
+  const cancel = mk('button', 'Cancel'); cancel.type = 'button';
+  cancel.addEventListener('click', () => dlg.close());
+  const acts = mk('div', '', 'acts'); acts.append(save, cancel);
+  const f = document.createElement('form');
+  f.append(mk('h3', 'Add a link'), fld('Shelf', sel), nnField, fld('Link name', title), fld('Link', url), msg, acts);
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    let shelf = sel.value === '__new__' ? nn.value.replace(/\//g, '-').trim() : sel.value;
+    if (sel.value === '__new__'){ const same = names.find(n => n.toLowerCase() === shelf.toLowerCase()); if (same) shelf = same; }
+    const t = title.value.trim(); let u = url.value.trim();
+    if (u && !/^[a-z][a-z0-9+.-]*:/i.test(u)) u = 'https://' + u;
+    if (!shelf || !t || !u){ msg.textContent = 'Please fill in the shelf, the link name and the link.'; return; }
+    if (!/^https?:\/\//i.test(u)){ msg.textContent = 'The link must start with http:// or https://'; return; }
+    save.disabled = true; msg.textContent = 'Saving…';
+    api({ action:'add', shelf, title:t, url:u })
+      .then(() => loadLinks())
+      .then(() => { buildLinks(); render(); dlg.close(); })
+      .catch(err => { save.disabled = false; msg.textContent = 'Could not save: ' + err.message; });
+  });
+  dlg.append(f); dlg.showModal();
+}
+
+function openShelf(parent){
+  const dlg = document.getElementById('addDlg');
+  dlg.replaceChildren();
+  const inp = mk('input'); inp.placeholder = 'e.g. Algebra'; inp.maxLength = 60;
+  const lab = mk('label', '', 'fld'); lab.append(mk('span', 'Name'), inp);
+  const msg = mk('p', '', 'msg');
+  const save = mk('button', 'Create sub-shelf', 'primary'); save.type = 'submit';
+  const cancel = mk('button', 'Cancel'); cancel.type = 'button';
+  cancel.addEventListener('click', () => dlg.close());
+  const acts = mk('div', '', 'acts'); acts.append(save, cancel);
+  const f = document.createElement('form');
+  f.append(mk('h3', 'New sub-shelf'), mk('p', 'It will be created inside: ' + ['Links'].concat(parent).join(' / '), 'hint'), lab, msg, acts);
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const name = inp.value.replace(/\//g, '-').trim();
+    if (!name){ msg.textContent = 'Please type a name.'; return; }
+    save.disabled = true; msg.textContent = 'Saving…';
+    api({ action:'addShelf', shelf: parent.concat(name).join('/') })
+      .then(() => loadLinks())
+      .then(() => { buildLinks(); render(); dlg.close(); })
+      .catch(err => { save.disabled = false; msg.textContent = 'Could not save: ' + err.message; });
+  });
+  dlg.append(f); dlg.showModal();
+}
+
+function openOwner(){
+  const dlg = document.getElementById('addDlg');
+  dlg.replaceChildren();
+  const inp = mk('input'); inp.type = 'password'; inp.autocomplete = 'off'; inp.placeholder = 'Delete passcode';
+  const lab = mk('label', '', 'fld'); lab.append(mk('span', 'Delete passcode'), inp);
+  const msg = mk('p', '', 'msg');
+  const save = mk('button', 'Unlock delete', 'primary'); save.type = 'submit';
+  const cancel = mk('button', 'Cancel'); cancel.type = 'button';
+  cancel.addEventListener('click', () => dlg.close());
+  const acts = mk('div', '', 'acts'); acts.append(save, cancel);
+  const f = document.createElement('form');
+  f.append(mk('h3', 'Unlock delete'),
+    mk('p', 'Only the owner has this passcode. Delete buttons stay hidden until it is entered, and hide again when you reload the page.', 'hint'),
+    lab, msg, acts);
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!inp.value) { msg.textContent = 'Please type the passcode.'; return; }
+    save.disabled = true; msg.textContent = 'Checking…';
+    api({ action:'checkAdmin', admin:inp.value })
+      .then(() => { adminKey = inp.value; render(); dlg.close(); })
+      .catch(err => { save.disabled = false; msg.textContent = err.message; });
+  });
+  dlg.append(f); dlg.showModal();
+}
+
+function removeLink(b){
+  if (!confirm('Remove "' + b.title + '" from your Links?')) return;
+  api({ action:'delete', id:b.id }).then(() => loadLinks()).then(() => { buildLinks(); render(); })
+    .catch(e => { if (/passcode/i.test(e.message)){ adminKey = ''; render(); } alert('Could not remove it: ' + e.message); });
+}
+
+function deleteShelf(path){
+  const node = find(path), n = node ? flat(node).length : 0;
+  let subs = 0;
+  const count = x => (x.shelves || []).forEach(y => { subs++; count(y); });
+  if (node) count(node);
+  const label = path.slice(1).join(' / ');
+  if (!confirm('Delete the shelf "' + label + '" and everything inside it (' + n + (n === 1 ? ' link' : ' links') + ', ' +
+      subs + (subs === 1 ? ' sub-shelf' : ' sub-shelves') + ')? This cannot be undone.')) return;
+  api({ action:'deleteShelf', shelf:path.slice(1).join('/') })
+    .then(() => loadLinks())
+    .then(() => {
+      buildLinks();
+      const p = path.slice(0, -1);
+      while (p.length > 1 && !find(p)) p.pop();      // nearest shelf that still exists
+      location.hash = href(p);
+      render();
+    })
+    .catch(e => { if (/passcode/i.test(e.message)){ adminKey = ''; render(); } alert('Could not delete the shelf: ' + e.message); });
+}
+
 function pullOut(b){
   pull.replaceChildren();
   const h = hash(b.title);
   const face = (cls, kids) => { const f = mk('div', '', 'face ' + cls); (kids || []).forEach(k => f.append(k)); return f; };
   const book = mk('div', '', 'book3d');
   book.style.cssText = '--w:190px;--h:270px;--d:' + (34 + h % 24) + 'px;--hue:' + (h % 360);
+  if (b.type === 'link') book.classList.add('islink');
   book.append(
-    face('f-front', [mk('i', '', 'frame'), mk('strong', b.title), mk('small', TYPES[b.type] || '')]),
+    face('f-front', b.type === 'link'
+      ? [mk('i', '', 'frame'), mk('strong', b.title), mk('span', host(b.link)), mk('small', 'Link')]
+      : [mk('i', '', 'frame'), mk('strong', b.title), mk('small', TYPES[b.type] || '')]),
     face('f-back'), face('f-spine', [mk('span', b.title)]),
     face('f-pages'), face('f-top'), face('f-bottom'));
   const sway = mk('div', '', 'sway'); sway.append(book);
@@ -258,7 +507,7 @@ function pullOut(b){
     ry += k[0]; rx = Math.max(-40, Math.min(40, rx + k[1])); spin();
   });
   const meta = [b._shelf, TYPES[b.type], b.added && 'added ' + b.added].filter(Boolean).join(', ');
-  const open = mk('a', 'Open book');
+  const open = mk('a', b.type === 'link' ? 'Open link' : 'Open book');
   open.href = b.link; open.target = '_blank'; open.rel = 'noopener noreferrer'; open.autofocus = true;
   open.addEventListener('click', () => { opened(b.link); pull.close(); });
   const fav = mk('button', favs.includes(b.link) ? 'Remove from favorites' : 'Add to favorites');
@@ -268,7 +517,18 @@ function pullOut(b){
   close.type = 'button';
   close.addEventListener('click', () => pull.close());
   const acts = mk('div', '', 'acts');
-  acts.append(open, fav, close);
+  acts.append(open, fav);
+  if (b.type === 'link' && b.id && adminKey){
+    const del = mk('button', 'Remove link'); del.type = 'button';
+    del.addEventListener('click', () => {
+      if (!confirm('Remove "' + b.title + '" from your Links?')) return;
+      del.disabled = true;
+      api({ action:'delete', id:b.id }).then(() => loadLinks()).then(() => { buildLinks(); render(); pull.close(); })
+        .catch(e => { del.disabled = false; if (/passcode/i.test(e.message)){ adminKey = ''; render(); } alert('Could not remove it: ' + e.message); });
+    });
+    acts.append(del);
+  }
+  acts.append(close);
   pull.append(stage, mk('h3', b.title), mk('p', meta), acts);
   pull.showModal();
 }
@@ -278,7 +538,7 @@ function bookEl(b, mode){
   a.href = b.link; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.title = b.title;
   if (mode === 'shelves'){
     const h = hash(b.title);
-    a.className = 'spine' + (isNew(b) ? ' new' : '');
+    a.className = 'spine' + (isNew(b) ? ' new' : '') + (b.type === 'link' ? ' link' : '');
     a.style.width = (34 + h % 17) + 'px';
     const ht = 150 + (h >> 4) % 70;
     a.style.height = ht + 'px';
@@ -307,6 +567,12 @@ function body(books, showShelf){
       st.setAttribute('aria-label', 'Favorite: ' + b.title);
       st.addEventListener('click', () => { toggleFav(b.link); render(); });
       li.append(st);
+      if (b.type === 'link' && b.id && adminKey){
+        const x = mk('button', '✕', 'star rm'); x.type = 'button'; x.title = 'Remove link';
+        x.setAttribute('aria-label', 'Remove link: ' + b.title);
+        x.addEventListener('click', () => removeLink(b));
+        li.append(x);
+      }
       ul.append(li);
     });
     return ul;
@@ -405,6 +671,8 @@ function render(){
     });
   }
 
+  if (path[0] === 'Links') root.append(linksBar(path));
+
   if (!path.length){
     const byLink = new Map(all.map(b => [b.link, b]));
     const fav = favs.map(l => byLink.get(l)).filter(b => b && okT(b));
@@ -435,14 +703,18 @@ function render(){
       root.append(bar);
     }
     root.append(paged(letter === 'all' ? books : books.filter(b => letterOf(b) === letter), false));
-  } else if (!(node.shelves || []).length){
-    root.append(mk('p', 'Nothing on this shelf yet.', 'empty'));
+  } else if (!(node.shelves || []).length && (path[0] !== 'Links' || linksState === 'ready')){
+    root.append(mk('p', path[0] === 'Links' ? 'Nothing here yet. Use "+ Add link" or "+ New sub-shelf" above.' : 'Nothing on this shelf yet.', 'empty'));
   }
 }
 
 fetch('books.json', { cache: 'no-cache' })
   .then(r => { if (!r.ok) throw new Error('books.json not found'); return r.json(); })
-  .then(j => { data = j; data.shelves.forEach(s => walk(s, [])); anim = true; render(); })
+  .then(j => {
+    data = j; data.shelves.forEach(s => walk(s, [])); anim = true;
+    buildLinks(); render();
+    loadLinks().then(() => { buildLinks(); render(); });
+  })
   .catch(e => {
     root.replaceChildren(mk('p', 'Could not load books.json (' + e.message + '). Check that it sits next to index.html and is valid JSON.', 'err'));
   });
