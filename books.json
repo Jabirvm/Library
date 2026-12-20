@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:29:27Z",
+  "updated": "2026-12-20T16:28:48Z",
   "shelves": [
     {
       "name": "Cartoon guide",
@@ -2724,6 +2724,12 @@
           "link": "https://drive.google.com/file/d/17IqL9N9mmsZ0Ip8qkmKYJvDlCTc0olmV/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-17"
+        },
+        {
+          "title": "George_Polya_How_To_Solve_It_",
+          "link": "https://drive.google.com/file/d/1bhyl-bCk5im3bgUhHjqpbVKNhSHIvOiz/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-20"
         },
         {
           "title": "ISRO future missions",
