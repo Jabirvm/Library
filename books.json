@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:28:48Z",
+  "updated": "2026-12-24T18:18:16Z",
   "shelves": [
     {
       "name": "Cartoon guide",
@@ -2450,6 +2450,12 @@
           "link": "https://drive.google.com/file/d/1C3q3xrDv5nSX6q6qRW5AqQE81UDpBrxH/view?usp=drivesdk",
           "type": "pdf",
           "added": "2026-12-19"
+        },
+        {
+          "title": "RADIATIVE PROCESSES",
+          "link": "https://drive.google.com/file/d/1nTXRM-Y8cqSGR7Sd13UZ_NqY17w_OM67/view?usp=drivesdk",
+          "type": "pdf",
+          "added": "2026-12-24"
         },
         {
           "title": "stellar kinmetics in disk galaxies joris gerssen",
